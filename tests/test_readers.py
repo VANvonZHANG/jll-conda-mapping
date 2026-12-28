@@ -51,7 +51,7 @@ class Requirements(unittest.TestCase):
             read_jll(pin, "c" * 40, lambda url: data[url.split("/")[-1]])
 
 
-def demo_archive():
+def demo_archive(name="demo"):
     archive = io.BytesIO()
     paths = {"paths": [{"_path": "bin/demo", "path_type": "hardlink"}]}
     with zipfile.ZipFile(archive, "w") as package:
@@ -65,7 +65,7 @@ def demo_archive():
                 member.size = len(content)
                 member.mode = 0o755
                 tar.addfile(member, io.BytesIO(content))
-            package.writestr(f"{part}-demo-1-x_0.tar.zst", buf.getvalue())
+            package.writestr(f"{part}-{name}-1-x_0.tar.zst", buf.getvalue())
     return archive.getvalue()
 
 
