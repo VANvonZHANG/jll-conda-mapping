@@ -24,6 +24,7 @@ jobs:
       - run: pixi run --locked qualify
       - run: pixi run --locked projects
       - run: pixi run --locked compare-projects
+      - run: pixi run --locked conda-census
       - name: Verify a signed review inventory against its mapping commit
         env:
           REVIEW_POLICY: ${{ vars.REVIEW_POLICY }}

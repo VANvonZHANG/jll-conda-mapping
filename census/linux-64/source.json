@@ -1,0 +1,39 @@
+{
+  "columns": [
+    "conda_only",
+    "tar_bz2_only",
+    "both"
+  ],
+  "formats": {
+    "conda": {
+      "incomplete": 0,
+      "known_archive_bytes": 6463034893778,
+      "missing_sha256": 0,
+      "missing_size": 0,
+      "removed": 1363,
+      "removed_rows": 0,
+      "revoked": 0,
+      "rows": 525334
+    },
+    "tar.bz2": {
+      "incomplete": 0,
+      "known_archive_bytes": 2829211725083,
+      "missing_sha256": 0,
+      "missing_size": 0,
+      "removed": 1716,
+      "removed_rows": 0,
+      "revoked": 0,
+      "rows": 318966
+    }
+  },
+  "source": {
+    "body_bytes": 62814689,
+    "body_sha256": "49fcb0027818df5f9c7df0d6136f5fe6bdf1a356b5fa2664ff249e5b7d7ee7eb",
+    "json_bytes": 487837118,
+    "json_sha256": "797acf71ba283a340d6f57bb923a16d8f16cc99e44d5dbe51cda9c215f51ea38",
+    "label": "main",
+    "repodata_version": 1,
+    "subdir": "linux-64",
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/repodata.json.zst"
+  }
+}
