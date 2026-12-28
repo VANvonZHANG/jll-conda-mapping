@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JLL product candidates for conda-forge",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "generator", "general_commit", "records"],
+  "properties": {
+    "format": {"const": 1},
+    "generator": {"$ref": "#/$defs/text"},
+    "general_commit": {"$ref": "#/$defs/tree"},
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}, "minItems": 1}
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "tree": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+    "path": {"type": "string", "pattern": "^(?!/|.*(?:^|/)\\.\\.?(?:/|$))[^\\\\\\s]+$"},
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "name", "path"],
+      "properties": {
+        "kind": {"enum": ["library", "executable", "file"]},
+        "name": {"$ref": "#/$defs/text"},
+        "path": {"$ref": "#/$defs/path"},
+        "soname": {"$ref": "#/$defs/text"}
+      }
+    },
+    "jll": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "uuid", "version", "source_tree", "commit", "platform", "artifact", "products"],
+      "properties": {
+        "name": {"type": "string", "pattern": "^[A-Za-z0-9_]+_jll$"},
+        "uuid": {"type": "string", "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"},
+        "version": {"$ref": "#/$defs/text"},
+        "source_tree": {"$ref": "#/$defs/tree"},
+        "commit": {"$ref": "#/$defs/tree"},
+        "platform": {"const": "x86_64-linux-gnu"},
+        "artifact": {"$ref": "#/$defs/text"},
+        "artifact_tree": {"$ref": "#/$defs/tree"},
+        "declaration": {"enum": ["JLL.toml", "wrapper"]},
+        "upstream_version": {"$ref": "#/$defs/text"},
+        "upstream_url": {"$ref": "#/$defs/text"},
+        "upstream_tree": {"$ref": "#/$defs/tree"},
+        "products": {"type": "array", "items": {"$ref": "#/$defs/product"}, "uniqueItems": true},
+        "unresolved": {"$ref": "#/$defs/text"}
+      },
+      "oneOf": [
+        {"required": ["unresolved"], "properties": {"products": {"maxItems": 0}}},
+        {"required": ["artifact_tree", "declaration"], "properties": {"products": {"minItems": 1}, "unresolved": false}}
+      ]
+    },
+    "build": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["channel", "subdir", "name", "version", "build", "sha256", "depends", "url"],
+      "properties": {
+        "channel": {"const": "conda-forge"},
+        "subdir": {"const": "linux-64"},
+        "name": {"$ref": "#/$defs/text"},
+        "version": {"$ref": "#/$defs/text"},
+        "build": {"$ref": "#/$defs/text"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "depends": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+        "url": {"type": "string", "pattern": "^https://conda\\.anaconda\\.org/conda-forge/linux-64/[^/]+\\.conda$"}
+      }
+    },
+    "match": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product", "path", "via"],
+      "properties": {
+        "product": {"$ref": "#/$defs/text"},
+        "path": {"$ref": "#/$defs/path"},
+        "via": {"enum": ["path", "soname"]},
+        "link_target": {"$ref": "#/$defs/text"}
+      }
+    },
+    "provider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["build", "matches", "missing", "coverage"],
+      "properties": {
+        "build": {"$ref": "#/$defs/build"},
+        "matches": {"type": "array", "items": {"$ref": "#/$defs/match"}, "minItems": 1, "uniqueItems": true},
+        "missing": {"type": "array", "items": {"$ref": "#/$defs/text"}, "uniqueItems": true},
+        "coverage": {"enum": ["complete", "partial"]}
+      },
+      "if": {"properties": {"coverage": {"const": "complete"}}},
+      "then": {"properties": {"missing": {"maxItems": 0}}},
+      "else": {"properties": {"missing": {"minItems": 1}}}
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["jll", "status", "providers"],
+      "properties": {
+        "jll": {"$ref": "#/$defs/jll"},
+        "status": {"enum": ["Candidate", "Unknown"]},
+        "providers": {"type": "array", "items": {"$ref": "#/$defs/provider"}, "uniqueItems": true},
+        "reason": {"$ref": "#/$defs/text"}
+      },
+      "if": {"properties": {"status": {"const": "Candidate"}}},
+      "then": {"properties": {"jll": {"required": ["artifact_tree", "declaration"], "properties": {"unresolved": false}}, "providers": {"minItems": 1}, "reason": false}},
+      "else": {"required": ["reason"], "properties": {"providers": {"maxItems": 0}}}
+    }
+  }
+}
