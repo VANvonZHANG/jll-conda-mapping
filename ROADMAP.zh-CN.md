@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-以下是计划。每个单元对应一张开发票和一个带测试的拉取请求。以合入主分支的内容为准。
+A 阶段已合入主分支。当前版本包含 B 阶段的[注册表扫描](docs/registry.md)、[拆包检查](docs/splits.md)和[静态查询](docs/queries.md)。C 至 E 阶段仍在计划中。
 
 ## A. 首次重放
 

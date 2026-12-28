@@ -8,25 +8,28 @@ For example, the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/5
 
 ## Status and scope
 
-The [first sample](sample/candidates.json) covers six JLLs and seven conda-forge builds. Five JLLs have at least one candidate with complete product coverage. HDF5 remains unresolved because the target lacks variant selectors. Full coverage, daily updates, and compatibility reviews are planned.
+Start with the [name table](mappings/v1/conda-forge.json), [exact index](mappings/v1/index.json) and [coverage report](mappings/v1/coverage.json). The [query guide](docs/queries.md) explains JLL, build and product lookups at a pinned revision.
 
-## Replay the sample
+The census covers 1,960 registered JLLs. We scanned all 1,959 eligible recent versions and resolved the product requirements of 972. Across [31 sampled conda-forge builds](docs/channel.md), 18 recent JLLs have candidates. A single build covers every product for 13 of those JLLs. The other five have partial matches. Most channel builds and older JLL versions remain unscanned. Daily updates and compatibility reviews are planned.
+
+## Replay the mappings
 
 On Linux x86-64, run these commands from the repository root with Pixi installed.
 
 ```sh
 pixi run --locked test
 pixi run --locked generate
-git diff --exit-code -- sample/candidates.json
+pixi run --locked views
+git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
-After environment setup, replay uses only [local metadata](sample/inputs.json). A clean checkout produces no diff. See the [collection instructions](sample/README.md) to refresh inputs online and the [JSON Schema](schema/candidates-v1.json) for field definitions.
+After environment setup, replay uses only local metadata. A clean checkout produces no diff. The [registry scan](docs/registry.md), [original sample](sample/README.md) and [additional inventories](docs/channel.md) have separate online refresh commands.
 
 ## Interpret a match
 
 A candidate identifies a possible provider. Even complete file coverage leaves interface and runtime compatibility open. Consumers must check the exact builds, applicable evidence, approvals, and local environment before reuse. This project does not install software or change environments.
 
-The planned public interface is static JSON on GitHub. Read the name index and exact records at the same Git commit, or keep that revision offline. Reading JSON requires no Julia, Python, or Pixi. Contributors use Pixi to run the Python generator.
+The public interface is static JSON on GitHub. Read the name index and exact records at the same Git commit, or keep that revision offline. Reading JSON requires no Julia, Python, or Pixi. Contributors use Pixi to run the Python generator.
 
 ## Sources and license
 
