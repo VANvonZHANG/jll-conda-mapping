@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phase A is on the default branch. Phase B includes a [registry scan](docs/registry.md), [split-provider checks](docs/splits.md) and [static views](docs/queries.md) in this revision. Phases C through E remain planned.
+Phases A and B are on the default branch. This revision includes [incremental refresh and recovery](docs/refresh.md) from phase C. Phases D and E remain planned.
 
 ## A. First replay
 

@@ -32,7 +32,7 @@ class PublishedViews(unittest.TestCase):
         for jll in (self.jll, self.duplicate):
             self.general["packages"][jll["uuid"]] = {k: jll[k] for k in ("name", "version", "source_tree")}
             self.snapshot["scans"][jll["uuid"]] = {"jll": jll}
-        self.extra = {"builds": []}
+        self.extra = {"builds": self.sample["builds"]}
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
@@ -95,6 +95,7 @@ class PublishedViews(unittest.TestCase):
         older = copy.deepcopy(self.jll)
         older["version"] = "0.1.0+0"
         self.sample["jlls"] = [older]
+        self.general["packages"][older["uuid"]]["pinned_trees"] = {older["version"]: older["source_tree"]}
         del self.snapshot["scans"][self.jll["uuid"]]
         self.write()
         counts = json.loads((self.base / "coverage.json").read_text())

@@ -3854,6 +3854,70 @@
           },
           {
             "build": {
+              "build": "ha4b6fd6_1",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0"
+              ],
+              "name": "libglvnd",
+              "sha256": "1679deba9200609815258ab4dcca4101230f9b25d09d89aadd442a727d00fd9d",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libglvnd-1.7.1-ha4b6fd6_1.conda",
+              "version": "1.7.1"
+            },
+            "coverage": "partial",
+            "matches": [
+              {
+                "link_target": "libGLdispatch.so.0.0.0",
+                "path": "lib/libGLdispatch.so.0",
+                "product": "libGLdispatch",
+                "via": "soname"
+              }
+            ],
+            "missing": [
+              "libEGL",
+              "libGL",
+              "libGLESv1_CM",
+              "libGLESv2",
+              "libGLX",
+              "libOpenGL"
+            ]
+          },
+          {
+            "build": {
+              "build": "ha4b6fd6_1",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libglvnd 1.7.1 ha4b6fd6_1",
+                "xorg-libx11 >=1.8.14,<2.0a0"
+              ],
+              "name": "libglx",
+              "sha256": "2704f777b4e0a017a8480950a8e16f2fa4d79c28e0bf52352d2431e28b79318d",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libglx-1.7.1-ha4b6fd6_1.conda",
+              "version": "1.7.1"
+            },
+            "coverage": "partial",
+            "matches": [
+              {
+                "link_target": "libGLX.so.0.0.0",
+                "path": "lib/libGLX.so.0",
+                "product": "libGLX",
+                "via": "soname"
+              }
+            ],
+            "missing": [
+              "libEGL",
+              "libGL",
+              "libGLESv1_CM",
+              "libGLESv2",
+              "libGLdispatch",
+              "libOpenGL"
+            ]
+          },
+          {
+            "build": {
               "build": "ha4b6fd6_5",
               "channel": "conda-forge",
               "depends": [
@@ -3918,6 +3982,38 @@
           },
           {
             "build": {
+              "build": "ha4b6fd6_1",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libglvnd 1.7.1 ha4b6fd6_1"
+              ],
+              "name": "libegl",
+              "sha256": "b8dae8ddf6b6e72581a549d5d581fb8609a6b1ebde28c58034d7c4bcbdcf2539",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libegl-1.7.1-ha4b6fd6_1.conda",
+              "version": "1.7.1"
+            },
+            "coverage": "partial",
+            "matches": [
+              {
+                "link_target": "libEGL.so.1.1.0",
+                "path": "lib/libEGL.so.1",
+                "product": "libEGL",
+                "via": "soname"
+              }
+            ],
+            "missing": [
+              "libGL",
+              "libGLESv1_CM",
+              "libGLESv2",
+              "libGLX",
+              "libGLdispatch",
+              "libOpenGL"
+            ]
+          },
+          {
+            "build": {
               "build": "ha4b6fd6_5",
               "channel": "conda-forge",
               "depends": [
@@ -3945,6 +4041,39 @@
               "libGL",
               "libGLESv1_CM",
               "libGLESv2",
+              "libGLdispatch",
+              "libOpenGL"
+            ]
+          },
+          {
+            "build": {
+              "build": "ha4b6fd6_1",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libglvnd 1.7.1 ha4b6fd6_1",
+                "libglx 1.7.1 ha4b6fd6_1"
+              ],
+              "name": "libgl",
+              "sha256": "fa660daf2975299784661885dbb31007df30433a4d61aaf3500ded37558807a3",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libgl-1.7.1-ha4b6fd6_1.conda",
+              "version": "1.7.1"
+            },
+            "coverage": "partial",
+            "matches": [
+              {
+                "link_target": "libGL.so.1.7.0",
+                "path": "lib/libGL.so.1",
+                "product": "libGL",
+                "via": "soname"
+              }
+            ],
+            "missing": [
+              "libEGL",
+              "libGLESv1_CM",
+              "libGLESv2",
+              "libGLX",
               "libGLdispatch",
               "libOpenGL"
             ]
@@ -4269,6 +4398,6 @@
     }
   },
   "format": 1,
-  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
-  "generator": "0.2.0"
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "generator": "0.3.0"
 }

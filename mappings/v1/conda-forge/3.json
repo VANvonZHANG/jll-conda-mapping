@@ -2058,6 +2058,51 @@
               }
             ],
             "missing": []
+          },
+          {
+            "build": {
+              "build": "hce4e988_1",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "cairo >=1.18.6,<2.0a0",
+                "fontconfig >=2.18.4,<3.0a0",
+                "fonts-conda-ecosystem",
+                "fribidi >=1.0.18,<2.0a0",
+                "libfreetype >=2.15.0",
+                "libfreetype6 >=2.15.0",
+                "libgcc >=15",
+                "libglib >=2.90.2,<3.0a0",
+                "libharfbuzz >=15.2.0"
+              ],
+              "name": "libpango",
+              "sha256": "d2bc133c856c04e54dcee14ee19de56f0df371b1aa24d7f3bf31c07443a90eb1",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libpango-1.58.3-hce4e988_1.conda",
+              "version": "1.58.3"
+            },
+            "coverage": "complete",
+            "matches": [
+              {
+                "link_target": "libpango-1.0.so.0",
+                "path": "lib/libpango-1.0.so",
+                "product": "libpango",
+                "via": "path"
+              },
+              {
+                "link_target": "libpangocairo-1.0.so.0",
+                "path": "lib/libpangocairo-1.0.so",
+                "product": "libpangocairo",
+                "via": "path"
+              },
+              {
+                "link_target": "libpangoft2-1.0.so.0",
+                "path": "lib/libpangoft2-1.0.so",
+                "product": "libpangoft",
+                "via": "path"
+              }
+            ],
+            "missing": []
           }
         ],
         "status": "Candidate"
@@ -4791,6 +4836,6 @@
     }
   },
   "format": 1,
-  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
-  "generator": "0.2.0"
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "generator": "0.3.0"
 }

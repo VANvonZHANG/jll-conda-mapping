@@ -1,0 +1,2911 @@
+{
+  "builds": [
+    {
+      "build": {
+        "build": "hda65f42_10",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=14"
+        ],
+        "name": "bzip2",
+        "sha256": "1a0d382c515ebf55f8ee1f38c8b81bc95af5c2acc42ad53b66bc5df932032f96",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda",
+        "version": "1.0.8"
+      },
+      "files": {
+        "bin/bunzip2": {
+          "executable": true
+        },
+        "bin/bzcat": {
+          "executable": true
+        },
+        "bin/bzcmp": {
+          "link_target": "bzdiff"
+        },
+        "bin/bzdiff": {
+          "executable": true
+        },
+        "bin/bzegrep": {
+          "link_target": "bzgrep"
+        },
+        "bin/bzfgrep": {
+          "link_target": "bzgrep"
+        },
+        "bin/bzgrep": {
+          "executable": true
+        },
+        "bin/bzip2": {
+          "executable": true
+        },
+        "bin/bzip2recover": {
+          "executable": true
+        },
+        "bin/bzless": {
+          "link_target": "bzmore"
+        },
+        "bin/bzmore": {
+          "executable": true
+        },
+        "include/bzlib.h": {
+          "executable": false
+        },
+        "lib/libbz2.a": {
+          "executable": false
+        },
+        "lib/libbz2.so": {
+          "link_target": "libbz2.so.1.0.8"
+        },
+        "lib/libbz2.so.1.0": {
+          "link_target": "libbz2.so.1.0.8"
+        },
+        "lib/libbz2.so.1.0.8": {
+          "executable": true
+        },
+        "share/man/man1/bzcmp.1": {
+          "executable": false
+        },
+        "share/man/man1/bzdiff.1": {
+          "executable": false
+        },
+        "share/man/man1/bzegrep.1": {
+          "executable": false
+        },
+        "share/man/man1/bzfgrep.1": {
+          "executable": false
+        },
+        "share/man/man1/bzgrep.1": {
+          "executable": false
+        },
+        "share/man/man1/bzip2.1": {
+          "executable": false
+        },
+        "share/man/man1/bzless.1": {
+          "executable": false
+        },
+        "share/man/man1/bzmore.1": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha770c72_0",
+        "channel": "conda-forge",
+        "depends": [
+          "libharfbuzz-devel 15.0.0 h23af247_0"
+        ],
+        "name": "harfbuzz",
+        "sha256": "66e49a0888ad60b69766c8a82a4c5b8be0000b1b0d595710ffaba079fd717e5e",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/harfbuzz-15.0.0-ha770c72_0.conda",
+        "version": "15.0.0"
+      },
+      "files": {}
+    },
+    {
+      "build": {
+        "build": "ha770c72_1",
+        "channel": "conda-forge",
+        "depends": [
+          "libharfbuzz-devel 15.2.0 h3ca84f1_1"
+        ],
+        "name": "harfbuzz",
+        "sha256": "a60a9448edf6895c174003a51bb8ca45c97f5fce36fc6e98ce48eaee37b2ca32",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/harfbuzz-15.2.0-ha770c72_1.conda",
+        "version": "15.2.0"
+      },
+      "files": {}
+    },
+    {
+      "build": {
+        "build": "h4c5f8ca_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "krb5 >=1.22.2,<1.23.0a0",
+          "libgcc >=15",
+          "libnghttp2 >=1.71.0,<2.0a0",
+          "libpsl >=0.23.1,<0.24.0a0",
+          "libssh2 >=1.11.1,<2.0a0",
+          "libzlib >=1.3.2,<2.0a0",
+          "openssl >=3.5.9,<4.0a0",
+          "zstd >=1.6.0,<1.7.0a0"
+        ],
+        "name": "libcurl",
+        "sha256": "470718f438e3498039079d33bedfaa1fa2d404d054fc47f5d600512b112c4ebe",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.23.0-h4c5f8ca_1.conda",
+        "version": "8.23.0"
+      },
+      "files": {
+        "bin/curl-config": {
+          "executable": true
+        },
+        "include/curl/curl.h": {
+          "executable": false
+        },
+        "include/curl/curlver.h": {
+          "executable": false
+        },
+        "include/curl/easy.h": {
+          "executable": false
+        },
+        "include/curl/header.h": {
+          "executable": false
+        },
+        "include/curl/mprintf.h": {
+          "executable": false
+        },
+        "include/curl/multi.h": {
+          "executable": false
+        },
+        "include/curl/options.h": {
+          "executable": false
+        },
+        "include/curl/stdcheaders.h": {
+          "executable": false
+        },
+        "include/curl/system.h": {
+          "executable": false
+        },
+        "include/curl/typecheck-gcc.h": {
+          "executable": false
+        },
+        "include/curl/urlapi.h": {
+          "executable": false
+        },
+        "include/curl/websockets.h": {
+          "executable": false
+        },
+        "lib/libcurl.so": {
+          "link_target": "libcurl.so.4.8.0"
+        },
+        "lib/libcurl.so.4": {
+          "link_target": "libcurl.so.4.8.0"
+        },
+        "lib/libcurl.so.4.8.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libcurl.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h4c5f8ca_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "krb5 >=1.22.3,<1.23.0a0",
+          "libgcc >=15",
+          "libnghttp2 >=1.71.0,<2.0a0",
+          "libpsl >=0.23.1,<0.24.0a0",
+          "libssh2 >=1.11.1,<2.0a0",
+          "libzlib >=1.3.2,<2.0a0",
+          "openssl >=3.5.10,<4.0a0",
+          "zstd >=1.6.0,<1.7.0a0"
+        ],
+        "name": "libcurl",
+        "sha256": "17b711741def9240527ec039955382e4207363a6b6a94d1169ac770ed8dffd0a",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.24.0-h4c5f8ca_0.conda",
+        "version": "8.24.0"
+      },
+      "files": {
+        "bin/curl-config": {
+          "executable": true
+        },
+        "include/curl/curl.h": {
+          "executable": false
+        },
+        "include/curl/curlver.h": {
+          "executable": false
+        },
+        "include/curl/easy.h": {
+          "executable": false
+        },
+        "include/curl/header.h": {
+          "executable": false
+        },
+        "include/curl/mprintf.h": {
+          "executable": false
+        },
+        "include/curl/multi.h": {
+          "executable": false
+        },
+        "include/curl/options.h": {
+          "executable": false
+        },
+        "include/curl/stdcheaders.h": {
+          "executable": false
+        },
+        "include/curl/system.h": {
+          "executable": false
+        },
+        "include/curl/typecheck-gcc.h": {
+          "executable": false
+        },
+        "include/curl/urlapi.h": {
+          "executable": false
+        },
+        "include/curl/websockets.h": {
+          "executable": false
+        },
+        "lib/libcurl.so": {
+          "link_target": "libcurl.so.4.8.0"
+        },
+        "lib/libcurl.so.4": {
+          "link_target": "libcurl.so.4.8.0"
+        },
+        "lib/libcurl.so.4.8.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libcurl.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h3e2fecd_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libdeflate",
+        "sha256": "2763640874e9a6b17ab691c079aef9a1e2ad12a22b3239b8e9c16f84675d5575",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libdeflate-1.27-h3e2fecd_0.conda",
+        "version": "1.27"
+      },
+      "files": {
+        "bin/libdeflate-gunzip": {
+          "executable": true
+        },
+        "bin/libdeflate-gzip": {
+          "executable": true
+        },
+        "include/libdeflate.h": {
+          "executable": false
+        },
+        "lib/cmake/libdeflate/libdeflate-config-version.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libdeflate/libdeflate-config.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libdeflate/libdeflate-targets-release.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libdeflate/libdeflate-targets.cmake": {
+          "executable": false
+        },
+        "lib/libdeflate.so": {
+          "link_target": "libdeflate.so.0"
+        },
+        "lib/libdeflate.so.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libdeflate.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h7cc23a3_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15",
+          "libpciaccess >=0.19,<0.20.0a0"
+        ],
+        "name": "libdrm",
+        "sha256": "ea46b0ca0fa16af1f8b329b740e6cd8b4577c5378fa8717b28a885f70668633d",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libdrm-2.4.129-h7cc23a3_0.conda",
+        "version": "2.4.129"
+      },
+      "files": {
+        "include/libdrm/amdgpu.h": {
+          "executable": false
+        },
+        "include/libdrm/amdgpu_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/drm.h": {
+          "executable": false
+        },
+        "include/libdrm/drm_fourcc.h": {
+          "executable": false
+        },
+        "include/libdrm/drm_mode.h": {
+          "executable": false
+        },
+        "include/libdrm/drm_sarea.h": {
+          "executable": false
+        },
+        "include/libdrm/i915_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/intel_aub.h": {
+          "executable": false
+        },
+        "include/libdrm/intel_bufmgr.h": {
+          "executable": false
+        },
+        "include/libdrm/intel_debug.h": {
+          "executable": false
+        },
+        "include/libdrm/mach64_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/mga_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/msm_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nouveau.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/cl0080.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/cl9097.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/class.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/if0002.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/if0003.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/ioctl.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/unpack.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/qxl_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/r128_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/r600_pci_ids.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_bo.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_bo_gem.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_bo_int.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_cs.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_cs_gem.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_cs_int.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_surface.h": {
+          "executable": false
+        },
+        "include/libdrm/savage_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/sis_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/tegra_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/vc4_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/via_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/virtgpu_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/vmwgfx_drm.h": {
+          "executable": false
+        },
+        "include/libsync.h": {
+          "executable": false
+        },
+        "include/xf86drm.h": {
+          "executable": false
+        },
+        "include/xf86drmMode.h": {
+          "executable": false
+        },
+        "lib/libdrm.so": {
+          "link_target": "libdrm.so.2.129.0"
+        },
+        "lib/libdrm.so.2": {
+          "link_target": "libdrm.so.2.129.0"
+        },
+        "lib/libdrm.so.2.129.0": {
+          "executable": true
+        },
+        "lib/libdrm_amdgpu.so": {
+          "link_target": "libdrm_amdgpu.so.1.129.0"
+        },
+        "lib/libdrm_amdgpu.so.1": {
+          "link_target": "libdrm_amdgpu.so.1.129.0"
+        },
+        "lib/libdrm_amdgpu.so.1.129.0": {
+          "executable": true
+        },
+        "lib/libdrm_intel.so": {
+          "link_target": "libdrm_intel.so.1.129.0"
+        },
+        "lib/libdrm_intel.so.1": {
+          "link_target": "libdrm_intel.so.1.129.0"
+        },
+        "lib/libdrm_intel.so.1.129.0": {
+          "executable": true
+        },
+        "lib/libdrm_nouveau.so": {
+          "link_target": "libdrm_nouveau.so.2.129.0"
+        },
+        "lib/libdrm_nouveau.so.2": {
+          "link_target": "libdrm_nouveau.so.2.129.0"
+        },
+        "lib/libdrm_nouveau.so.2.129.0": {
+          "executable": true
+        },
+        "lib/libdrm_radeon.so": {
+          "link_target": "libdrm_radeon.so.1.129.0"
+        },
+        "lib/libdrm_radeon.so.1": {
+          "link_target": "libdrm_radeon.so.1.129.0"
+        },
+        "lib/libdrm_radeon.so.1.129.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libdrm.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_amdgpu.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_intel.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_nouveau.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_radeon.pc": {
+          "executable": false
+        },
+        "share/libdrm/amdgpu.ids": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h7cc23a3_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15",
+          "libpciaccess >=0.19,<0.20.0a0"
+        ],
+        "name": "libdrm",
+        "sha256": "670145ee5beb3babe4cf9870bd41a228542cc8df78a08c3c08f29cae8b6e57df",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libdrm-2.4.134-h7cc23a3_0.conda",
+        "version": "2.4.134"
+      },
+      "files": {
+        "include/libdrm/amdgpu.h": {
+          "executable": false
+        },
+        "include/libdrm/amdgpu_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/drm.h": {
+          "executable": false
+        },
+        "include/libdrm/drm_fourcc.h": {
+          "executable": false
+        },
+        "include/libdrm/drm_mode.h": {
+          "executable": false
+        },
+        "include/libdrm/drm_sarea.h": {
+          "executable": false
+        },
+        "include/libdrm/i915_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/intel_aub.h": {
+          "executable": false
+        },
+        "include/libdrm/intel_bufmgr.h": {
+          "executable": false
+        },
+        "include/libdrm/intel_debug.h": {
+          "executable": false
+        },
+        "include/libdrm/mach64_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/mga_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/msm_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nouveau.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/cl0080.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/cl9097.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/class.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/if0002.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/if0003.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/ioctl.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau/nvif/unpack.h": {
+          "executable": false
+        },
+        "include/libdrm/nouveau_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/qxl_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/r128_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/r600_pci_ids.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_bo.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_bo_gem.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_bo_int.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_cs.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_cs_gem.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_cs_int.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/radeon_surface.h": {
+          "executable": false
+        },
+        "include/libdrm/savage_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/sis_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/tegra_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/vc4_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/via_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/virtgpu_drm.h": {
+          "executable": false
+        },
+        "include/libdrm/vmwgfx_drm.h": {
+          "executable": false
+        },
+        "include/libsync.h": {
+          "executable": false
+        },
+        "include/xf86drm.h": {
+          "executable": false
+        },
+        "include/xf86drmMode.h": {
+          "executable": false
+        },
+        "lib/libdrm.so": {
+          "link_target": "libdrm.so.2.134.0"
+        },
+        "lib/libdrm.so.2": {
+          "link_target": "libdrm.so.2.134.0"
+        },
+        "lib/libdrm.so.2.134.0": {
+          "executable": true
+        },
+        "lib/libdrm_amdgpu.so": {
+          "link_target": "libdrm_amdgpu.so.1.134.0"
+        },
+        "lib/libdrm_amdgpu.so.1": {
+          "link_target": "libdrm_amdgpu.so.1.134.0"
+        },
+        "lib/libdrm_amdgpu.so.1.134.0": {
+          "executable": true
+        },
+        "lib/libdrm_intel.so": {
+          "link_target": "libdrm_intel.so.1.134.0"
+        },
+        "lib/libdrm_intel.so.1": {
+          "link_target": "libdrm_intel.so.1.134.0"
+        },
+        "lib/libdrm_intel.so.1.134.0": {
+          "executable": true
+        },
+        "lib/libdrm_nouveau.so": {
+          "link_target": "libdrm_nouveau.so.2.134.0"
+        },
+        "lib/libdrm_nouveau.so.2": {
+          "link_target": "libdrm_nouveau.so.2.134.0"
+        },
+        "lib/libdrm_nouveau.so.2.134.0": {
+          "executable": true
+        },
+        "lib/libdrm_radeon.so": {
+          "link_target": "libdrm_radeon.so.1.134.0"
+        },
+        "lib/libdrm_radeon.so.1": {
+          "link_target": "libdrm_radeon.so.1.134.0"
+        },
+        "lib/libdrm_radeon.so.1.134.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libdrm.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_amdgpu.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_intel.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_nouveau.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libdrm_radeon.pc": {
+          "executable": false
+        },
+        "share/libdrm/amdgpu.ids": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "pl5321h373387f_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=14",
+          "ncurses",
+          "ncurses >=6.6,<7.0a0"
+        ],
+        "name": "libedit",
+        "sha256": "45301f14f4eb66da57cfaf2d265f3eeee73f8b07e99614ee3afc5b26eea91126",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0.conda",
+        "version": "3.1.20260512"
+      },
+      "files": {
+        "include/editline/readline.h": {
+          "executable": false
+        },
+        "include/histedit.h": {
+          "executable": false
+        },
+        "lib/libedit.so": {
+          "link_target": "libedit.so.0.0.78"
+        },
+        "lib/libedit.so.0": {
+          "link_target": "libedit.so.0.0.78"
+        },
+        "lib/libedit.so.0.0.78": {
+          "executable": true
+        },
+        "lib/pkgconfig/libedit.pc": {
+          "executable": false
+        },
+        "share/man/man3/editline.3": {
+          "executable": false
+        },
+        "share/man/man3/el_deletestr.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_end.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_get.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_getc.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_gets.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_history.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_history_end.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_history_init.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_history_w.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_history_wend.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_history_winit.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_init.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_init_fd.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_insertstr.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_line.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_parse.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_push.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_reset.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_resize.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_set.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_source.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_end.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_init.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_line.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_reset.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_str.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_wend.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_winit.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_wline.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_wreset.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_tok_wstr.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wdeletestr.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wget.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wgetc.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wgets.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_winsertstr.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wline.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wparse.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wpush.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man3/el_wset.3": {
+          "link_target": "editline.3"
+        },
+        "share/man/man5/editrc.5": {
+          "executable": false
+        },
+        "share/man/man7/editline.7": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_5",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglvnd 1.7.0 ha4b6fd6_5"
+        ],
+        "name": "libegl",
+        "sha256": "13d3fde9c1dcf254968cc70652222a43f25d04e69555ccf855553110e753288e",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libegl-1.7.0-ha4b6fd6_5.conda",
+        "version": "1.7.0"
+      },
+      "files": {
+        "lib/libEGL.so.1": {
+          "link_target": "libEGL.so.1.1.0"
+        },
+        "lib/libEGL.so.1.1.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglvnd 1.7.1 ha4b6fd6_1"
+        ],
+        "name": "libegl",
+        "sha256": "b8dae8ddf6b6e72581a549d5d581fb8609a6b1ebde28c58034d7c4bcbdcf2539",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libegl-1.7.1-ha4b6fd6_1.conda",
+        "version": "1.7.1"
+      },
+      "files": {
+        "lib/libEGL.so.1": {
+          "link_target": "libEGL.so.1.1.0"
+        },
+        "lib/libEGL.so.1.1.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_5",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libegl 1.7.0 ha4b6fd6_5",
+          "libgl-devel 1.7.0 ha4b6fd6_5",
+          "xorg-libx11"
+        ],
+        "name": "libegl-devel",
+        "sha256": "fd2794bbcff7e692fb476c17886702702893d074071d429217bad7cfb072abfd",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libegl-devel-1.7.0-ha4b6fd6_5.conda",
+        "version": "1.7.0"
+      },
+      "files": {
+        "include/EGL/egl.h": {
+          "executable": false
+        },
+        "include/EGL/eglext.h": {
+          "executable": false
+        },
+        "include/EGL/eglplatform.h": {
+          "executable": false
+        },
+        "lib/libEGL.so": {
+          "link_target": "libEGL.so.1.1.0"
+        },
+        "lib/pkgconfig/egl.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libegl 1.7.1 ha4b6fd6_1",
+          "libgl-devel 1.7.1 ha4b6fd6_1",
+          "xorg-libx11"
+        ],
+        "name": "libegl-devel",
+        "sha256": "265e7f5e5a1b690d6b8d4d8192b35400f35556e5fa42034e184b07ad25521773",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libegl-devel-1.7.1-ha4b6fd6_1.conda",
+        "version": "1.7.1"
+      },
+      "files": {
+        "include/EGL/egl.h": {
+          "executable": false
+        },
+        "include/EGL/eglext.h": {
+          "executable": false
+        },
+        "include/EGL/eglplatform.h": {
+          "executable": false
+        },
+        "lib/libEGL.so": {
+          "link_target": "libEGL.so.1.1.0"
+        },
+        "lib/pkgconfig/egl.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h280c20c_3",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=14"
+        ],
+        "name": "libev",
+        "sha256": "e4418f68d01a6307c4431b585c71b584f40189877364e542ee87deb777f5e85b",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3.conda",
+        "version": "4.33"
+      },
+      "files": {
+        "include/ev++.h": {
+          "executable": false
+        },
+        "include/ev.h": {
+          "executable": false
+        },
+        "lib/libev.so": {
+          "link_target": "libev.so.4.0.0"
+        },
+        "lib/libev.so.4": {
+          "link_target": "libev.so.4.0.0"
+        },
+        "lib/libev.so.4.0.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hd2095e1_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libexpat",
+        "sha256": "f81a13d80aa62aa6cba1ab54cce5262eea4f2a05979a0c35d0fe979f0ea94600",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda",
+        "version": "2.11.0"
+      },
+      "files": {
+        "lib/libexpat.so.1": {
+          "link_target": "libexpat.so.1.14.0"
+        },
+        "lib/libexpat.so.1.14.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h81df57d_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libffi",
+        "sha256": "c8c7583ef063bc3c430f1d48298e5ad24f796a35c22ed5b14183325825a61106",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda",
+        "version": "3.7.0"
+      },
+      "files": {
+        "include/ffi.h": {
+          "executable": false
+        },
+        "include/ffitarget.h": {
+          "executable": false
+        },
+        "lib/libffi.a": {
+          "executable": false
+        },
+        "lib/libffi.so": {
+          "link_target": "libffi.so.8.4.0"
+        },
+        "lib/libffi.so.8": {
+          "link_target": "libffi.so.8.4.0"
+        },
+        "lib/libffi.so.8.4.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libffi.pc": {
+          "executable": false
+        },
+        "share/info/libffi.info": {
+          "executable": false
+        },
+        "share/man/man3/ffi.3": {
+          "executable": false
+        },
+        "share/man/man3/ffi_call.3": {
+          "executable": false
+        },
+        "share/man/man3/ffi_prep_cif.3": {
+          "executable": false
+        },
+        "share/man/man3/ffi_prep_cif_var.3": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha770c72_0",
+        "channel": "conda-forge",
+        "depends": [
+          "libfreetype6 >=2.15.0"
+        ],
+        "name": "libfreetype",
+        "sha256": "e57e404fda60d34374eb7c7bce217af9d42c54c4cccfc7b37efceffa15bb8794",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda",
+        "version": "2.15.0"
+      },
+      "files": {}
+    },
+    {
+      "build": {
+        "build": "hfc2019e_2",
+        "channel": "conda-forge",
+        "depends": [
+          "libfreetype6 >=2.15.0"
+        ],
+        "name": "libfreetype",
+        "sha256": "050e518eb1df676667902fdc9678dcefa909c065606332bd0d78c1bc61120ed1",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-hfc2019e_2.conda",
+        "version": "2.15.0"
+      },
+      "files": {}
+    },
+    {
+      "build": {
+        "build": "h2c64f3f_2",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libbrotlidec >=1.2.1,<1.3.0a0",
+          "libgcc >=15",
+          "libpng >=1.6.59,<1.7.0a0",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "libfreetype6",
+        "sha256": "27c6844f290e6ebf3db8ddc0844401b97465235e6fa55fec56eaccd9571d6394",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h2c64f3f_2.conda",
+        "version": "2.15.0"
+      },
+      "files": {
+        "lib/libfreetype.so.6": {
+          "link_target": "libfreetype.so.6.20.7"
+        },
+        "lib/libfreetype.so.6.20.7": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h5e6c136_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15",
+          "libpng >=1.6.59,<1.7.0a0",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "libfreetype6",
+        "sha256": "62c78e23a7493fb6552906b6fed459817a1185f54e98b461db061f1cfef918a5",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda",
+        "version": "2.15.0"
+      },
+      "files": {
+        "lib/libfreetype.so.6": {
+          "link_target": "libfreetype.so.6.20.7"
+        },
+        "lib/libfreetype.so.6.20.7": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h69a702a_10",
+        "channel": "conda-forge",
+        "depends": [
+          "libgcc 15.3.0 h3363355_10"
+        ],
+        "name": "libgcc-ng",
+        "sha256": "eead4b42354a1c3d0cb82b183d6c95a0a400deaf3b5696577c61039ba2737ba1",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-ng-15.3.0-h69a702a_10.conda",
+        "version": "15.3.0"
+      },
+      "files": {}
+    },
+    {
+      "build": {
+        "build": "h69a702a_7",
+        "channel": "conda-forge",
+        "depends": [
+          "libgcc 16.2.0 ha9f2e26_7"
+        ],
+        "name": "libgcc-ng",
+        "sha256": "03b54d7008de080a17cc2174b0e4acd6d06e1c981b2eb19846f46d8f59966034",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-ng-16.2.0-h69a702a_7.conda",
+        "version": "16.2.0"
+      },
+      "files": {}
+    },
+    {
+      "build": {
+        "build": "h5fbf134_12",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "fontconfig >=2.15.0,<3.0a0",
+          "fonts-conda-ecosystem",
+          "icu >=78.1,<79.0a0",
+          "libexpat >=2.7.3,<3.0a0",
+          "libfreetype >=2.14.1",
+          "libfreetype6 >=2.14.1",
+          "libgcc >=14",
+          "libjpeg-turbo >=3.1.2,<4.0a0",
+          "libpng >=1.6.53,<1.7.0a0",
+          "libtiff >=4.7.1,<4.8.0a0",
+          "libwebp-base >=1.6.0,<2.0a0",
+          "libzlib >=1.3.1,<2.0a0"
+        ],
+        "name": "libgd",
+        "sha256": "245be793e831170504f36213134f4c24eedaf39e634679809fd5391ad214480b",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgd-2.3.3-h5fbf134_12.conda",
+        "version": "2.3.3"
+      },
+      "files": {
+        "bin/annotate": {
+          "executable": true
+        },
+        "bin/bdftogd": {
+          "executable": true
+        },
+        "bin/gd2copypal": {
+          "executable": true
+        },
+        "bin/gd2togif": {
+          "executable": true
+        },
+        "bin/gd2topng": {
+          "executable": true
+        },
+        "bin/gdcmpgif": {
+          "executable": true
+        },
+        "bin/gdparttopng": {
+          "executable": true
+        },
+        "bin/gdtopng": {
+          "executable": true
+        },
+        "bin/giftogd2": {
+          "executable": true
+        },
+        "bin/pngtogd": {
+          "executable": true
+        },
+        "bin/pngtogd2": {
+          "executable": true
+        },
+        "bin/webpng": {
+          "executable": true
+        },
+        "include/gd.h": {
+          "executable": false
+        },
+        "include/gd_color_map.h": {
+          "executable": false
+        },
+        "include/gd_errors.h": {
+          "executable": false
+        },
+        "include/gd_io.h": {
+          "executable": false
+        },
+        "include/gdcache.h": {
+          "executable": false
+        },
+        "include/gdfontg.h": {
+          "executable": false
+        },
+        "include/gdfontl.h": {
+          "executable": false
+        },
+        "include/gdfontmb.h": {
+          "executable": false
+        },
+        "include/gdfonts.h": {
+          "executable": false
+        },
+        "include/gdfontt.h": {
+          "executable": false
+        },
+        "include/gdfx.h": {
+          "executable": false
+        },
+        "include/gdpp.h": {
+          "executable": false
+        },
+        "lib/libgd.so": {
+          "link_target": "libgd.so.3.0.11"
+        },
+        "lib/libgd.so.3": {
+          "link_target": "libgd.so.3.0.11"
+        },
+        "lib/libgd.so.3.0.11": {
+          "executable": true
+        },
+        "lib/pkgconfig/gdlib.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h664153b_14",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "fontconfig >=2.18.4,<3.0a0",
+          "fonts-conda-ecosystem",
+          "icu >=79.1,<80.0a0",
+          "libexpat >=2.11.0,<3.0a0",
+          "libfreetype >=2.15.0",
+          "libfreetype6 >=2.15.0",
+          "libgcc >=15",
+          "libjpeg-turbo >=3.2.1,<4.0a0",
+          "libpng >=1.6.59,<1.7.0a0",
+          "libtiff >=4.7.2,<4.8.0a0",
+          "libwebp-base >=1.6.0,<2.0a0",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "libgd",
+        "sha256": "d2e2c4205eba0f25b964948c4d2df2f5f932a95bb97ee16e492d35734e7ab94a",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgd-2.3.3-h664153b_14.conda",
+        "version": "2.3.3"
+      },
+      "files": {
+        "bin/annotate": {
+          "executable": true
+        },
+        "bin/bdftogd": {
+          "executable": true
+        },
+        "bin/gd2copypal": {
+          "executable": true
+        },
+        "bin/gd2togif": {
+          "executable": true
+        },
+        "bin/gd2topng": {
+          "executable": true
+        },
+        "bin/gdcmpgif": {
+          "executable": true
+        },
+        "bin/gdparttopng": {
+          "executable": true
+        },
+        "bin/gdtopng": {
+          "executable": true
+        },
+        "bin/giftogd2": {
+          "executable": true
+        },
+        "bin/pngtogd": {
+          "executable": true
+        },
+        "bin/pngtogd2": {
+          "executable": true
+        },
+        "bin/webpng": {
+          "executable": true
+        },
+        "include/gd.h": {
+          "executable": false
+        },
+        "include/gd_color_map.h": {
+          "executable": false
+        },
+        "include/gd_errors.h": {
+          "executable": false
+        },
+        "include/gd_io.h": {
+          "executable": false
+        },
+        "include/gdcache.h": {
+          "executable": false
+        },
+        "include/gdfontg.h": {
+          "executable": false
+        },
+        "include/gdfontl.h": {
+          "executable": false
+        },
+        "include/gdfontmb.h": {
+          "executable": false
+        },
+        "include/gdfonts.h": {
+          "executable": false
+        },
+        "include/gdfontt.h": {
+          "executable": false
+        },
+        "include/gdfx.h": {
+          "executable": false
+        },
+        "include/gdpp.h": {
+          "executable": false
+        },
+        "lib/libgd.so": {
+          "link_target": "libgd.so.3.0.11"
+        },
+        "lib/libgd.so.3": {
+          "link_target": "libgd.so.3.0.11"
+        },
+        "lib/libgd.so.3.0.11": {
+          "executable": true
+        },
+        "lib/pkgconfig/gdlib.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_5",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglvnd 1.7.0 ha4b6fd6_5",
+          "libglx 1.7.0 ha4b6fd6_5"
+        ],
+        "name": "libgl",
+        "sha256": "7b2e7e31e8a4f5a01c45ecadcd8aa68c8f733b035240bc7ba9881835ef4bf7b4",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgl-1.7.0-ha4b6fd6_5.conda",
+        "version": "1.7.0"
+      },
+      "files": {
+        "lib/libGL.so.1": {
+          "link_target": "libGL.so.1.7.0"
+        },
+        "lib/libGL.so.1.7.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglvnd 1.7.1 ha4b6fd6_1",
+          "libglx 1.7.1 ha4b6fd6_1"
+        ],
+        "name": "libgl",
+        "sha256": "fa660daf2975299784661885dbb31007df30433a4d61aaf3500ded37558807a3",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgl-1.7.1-ha4b6fd6_1.conda",
+        "version": "1.7.1"
+      },
+      "files": {
+        "lib/libGL.so.1": {
+          "link_target": "libGL.so.1.7.0"
+        },
+        "lib/libGL.so.1.7.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_5",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgl 1.7.0 ha4b6fd6_5",
+          "libglx-devel 1.7.0 ha4b6fd6_5"
+        ],
+        "name": "libgl-devel",
+        "sha256": "3bebdbeb3ce451287794dddd5cc4d7f4970aac200b2fb797f0d17ac727a71cb7",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgl-devel-1.7.0-ha4b6fd6_5.conda",
+        "version": "1.7.0"
+      },
+      "files": {
+        "include/GL/gl.h": {
+          "executable": false
+        },
+        "include/GL/glcorearb.h": {
+          "executable": false
+        },
+        "include/GL/glext.h": {
+          "executable": false
+        },
+        "include/KHR/khrplatform.h": {
+          "executable": false
+        },
+        "lib/libGL.so": {
+          "link_target": "libGL.so.1.7.0"
+        },
+        "lib/pkgconfig/gl.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgl 1.7.1 ha4b6fd6_1",
+          "libglx-devel 1.7.1 ha4b6fd6_1"
+        ],
+        "name": "libgl-devel",
+        "sha256": "5960c238454476885f05f635948b2136cbe2711dfd7cca13d8bc94ac2707d58b",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgl-devel-1.7.1-ha4b6fd6_1.conda",
+        "version": "1.7.1"
+      },
+      "files": {
+        "include/GL/gl.h": {
+          "executable": false
+        },
+        "include/GL/glcorearb.h": {
+          "executable": false
+        },
+        "include/GL/glext.h": {
+          "executable": false
+        },
+        "include/KHR/khrplatform.h": {
+          "executable": false
+        },
+        "lib/libGL.so": {
+          "link_target": "libGL.so.1.7.0"
+        },
+        "lib/pkgconfig/gl.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_5",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0"
+        ],
+        "name": "libglvnd",
+        "sha256": "6eb77601a44b78c4631d886d54ef54f321c2bdc69fdefc4065a1e0491f030c76",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libglvnd-1.7.0-ha4b6fd6_5.conda",
+        "version": "1.7.0"
+      },
+      "files": {
+        "lib/libGLdispatch.so.0": {
+          "link_target": "libGLdispatch.so.0.0.0"
+        },
+        "lib/libGLdispatch.so.0.0.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0"
+        ],
+        "name": "libglvnd",
+        "sha256": "1679deba9200609815258ab4dcca4101230f9b25d09d89aadd442a727d00fd9d",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libglvnd-1.7.1-ha4b6fd6_1.conda",
+        "version": "1.7.1"
+      },
+      "files": {
+        "lib/libGLdispatch.so.0": {
+          "link_target": "libGLdispatch.so.0.0.0"
+        },
+        "lib/libGLdispatch.so.0.0.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_5",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglvnd 1.7.0 ha4b6fd6_5",
+          "xorg-libx11 >=1.8.13,<2.0a0"
+        ],
+        "name": "libglx",
+        "sha256": "d1f0d51aea6bcc5d915969cbed32e72a8ed6a95931b87357ef8d0866573688c4",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libglx-1.7.0-ha4b6fd6_5.conda",
+        "version": "1.7.0"
+      },
+      "files": {
+        "lib/libGLX.so.0": {
+          "link_target": "libGLX.so.0.0.0"
+        },
+        "lib/libGLX.so.0.0.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglvnd 1.7.1 ha4b6fd6_1",
+          "xorg-libx11 >=1.8.14,<2.0a0"
+        ],
+        "name": "libglx",
+        "sha256": "2704f777b4e0a017a8480950a8e16f2fa4d79c28e0bf52352d2431e28b79318d",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libglx-1.7.1-ha4b6fd6_1.conda",
+        "version": "1.7.1"
+      },
+      "files": {
+        "lib/libGLX.so.0": {
+          "link_target": "libGLX.so.0.0.0"
+        },
+        "lib/libGLX.so.0.0.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_5",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglx 1.7.0 ha4b6fd6_5",
+          "xorg-libx11 >=1.8.13,<2.0a0",
+          "xorg-xorgproto"
+        ],
+        "name": "libglx-devel",
+        "sha256": "aff3841e3404d78e1887fef988ca4842930c577399d566fa0980808756b1df51",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libglx-devel-1.7.0-ha4b6fd6_5.conda",
+        "version": "1.7.0"
+      },
+      "files": {
+        "include/GL/glx.h": {
+          "executable": false
+        },
+        "include/GL/glxext.h": {
+          "executable": false
+        },
+        "lib/libGLX.so": {
+          "link_target": "libGLX.so.0.0.0"
+        },
+        "lib/pkgconfig/glx.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha4b6fd6_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libglx 1.7.1 ha4b6fd6_1",
+          "xorg-libx11 >=1.8.14,<2.0a0",
+          "xorg-xorgproto"
+        ],
+        "name": "libglx-devel",
+        "sha256": "bf23bd1004e8b6fd31fda556589619569899102d14677b654616b35da8cf51cc",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libglx-devel-1.7.1-ha4b6fd6_1.conda",
+        "version": "1.7.1"
+      },
+      "files": {
+        "include/GL/glx.h": {
+          "executable": false
+        },
+        "include/GL/glxext.h": {
+          "executable": false
+        },
+        "lib/libGLX.so": {
+          "link_target": "libGLX.so.0.0.0"
+        },
+        "lib/pkgconfig/glx.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "he0feb66_10",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0"
+        ],
+        "name": "libgomp",
+        "sha256": "e60c5f4631cd547e3bb0d1a2a63e8f42d714666528fd6e10bdbff14e7c13e1c1",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgomp-15.3.0-he0feb66_10.conda",
+        "version": "15.3.0"
+      },
+      "files": {
+        "lib/libgomp.so": {
+          "link_target": "libgomp.so.1.0.0"
+        },
+        "lib/libgomp.so.1.0.0": {
+          "executable": true
+        },
+        "share/licenses/gcc-libs/RUNTIME.LIBRARY.EXCEPTION.gomp_copy": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "he0feb66_7",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0"
+        ],
+        "name": "libgomp",
+        "sha256": "92a0bb350c7be6a4eedcb4e111c60aefd176018e6b1c009a6e025dbe9bbcd758",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libgomp-16.2.0-he0feb66_7.conda",
+        "version": "16.2.0"
+      },
+      "files": {
+        "lib/libgomp.so": {
+          "link_target": "libgomp.so.1.0.0"
+        },
+        "lib/libgomp.so.1.0.0": {
+          "executable": true
+        },
+        "share/licenses/gcc-libs/RUNTIME.LIBRARY.EXCEPTION.gomp_copy": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h23af247_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "cairo >=1.18.6,<2.0a0",
+          "graphite2 >=1.3.15,<2.0a0",
+          "icu >=78.3,<79.0a0",
+          "libfreetype >=2.14.3",
+          "libfreetype6 >=2.14.3",
+          "libgcc >=15",
+          "libglib >=2.90.0,<3.0a0",
+          "libpng >=1.6.59,<1.7.0a0",
+          "libstdcxx >=15",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "libharfbuzz",
+        "sha256": "d3190aedc31b449627ba5bdb8423a62fd234623ab99959c0a5a580e4d6ef6420",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.0.0-h23af247_0.conda",
+        "version": "15.0.0"
+      },
+      "files": {
+        "lib/girepository-1.0/HarfBuzz-0.0.typelib": {
+          "executable": false
+        },
+        "lib/libharfbuzz-cairo.so": {
+          "link_target": "libharfbuzz-cairo.so.0.61500.0"
+        },
+        "lib/libharfbuzz-cairo.so.0": {
+          "link_target": "libharfbuzz-cairo.so.0.61500.0"
+        },
+        "lib/libharfbuzz-cairo.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-gobject.so": {
+          "link_target": "libharfbuzz-gobject.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gobject.so.0": {
+          "link_target": "libharfbuzz-gobject.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gobject.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-gpu.so": {
+          "link_target": "libharfbuzz-gpu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gpu.so.0": {
+          "link_target": "libharfbuzz-gpu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gpu.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-icu.so": {
+          "link_target": "libharfbuzz-icu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-icu.so.0": {
+          "link_target": "libharfbuzz-icu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-icu.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-raster.so": {
+          "link_target": "libharfbuzz-raster.so.0.61500.0"
+        },
+        "lib/libharfbuzz-raster.so.0": {
+          "link_target": "libharfbuzz-raster.so.0.61500.0"
+        },
+        "lib/libharfbuzz-raster.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-subset.so": {
+          "link_target": "libharfbuzz-subset.so.0.61500.0"
+        },
+        "lib/libharfbuzz-subset.so.0": {
+          "link_target": "libharfbuzz-subset.so.0.61500.0"
+        },
+        "lib/libharfbuzz-subset.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-vector.so": {
+          "link_target": "libharfbuzz-vector.so.0.61500.0"
+        },
+        "lib/libharfbuzz-vector.so.0": {
+          "link_target": "libharfbuzz-vector.so.0.61500.0"
+        },
+        "lib/libharfbuzz-vector.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz.so": {
+          "link_target": "libharfbuzz.so.0.61500.0"
+        },
+        "lib/libharfbuzz.so.0": {
+          "link_target": "libharfbuzz.so.0.61500.0"
+        },
+        "lib/libharfbuzz.so.0.61500.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h3ca84f1_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "cairo >=1.18.6,<2.0a0",
+          "graphite2 >=1.3.15,<2.0a0",
+          "icu >=79.1,<80.0a0",
+          "libfreetype >=2.15.0",
+          "libfreetype6 >=2.15.0",
+          "libgcc >=15",
+          "libglib >=2.90.2,<3.0a0",
+          "libpng >=1.6.59,<1.7.0a0",
+          "libstdcxx >=15",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "libharfbuzz",
+        "sha256": "ae3336338cfacc44c7d4500dfeda2c2b71ca90fc4eda144952c05052d7115d16",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.2.0-h3ca84f1_1.conda",
+        "version": "15.2.0"
+      },
+      "files": {
+        "lib/girepository-1.0/HarfBuzz-0.0.typelib": {
+          "executable": false
+        },
+        "lib/libharfbuzz-cairo.so": {
+          "link_target": "libharfbuzz-cairo.so.0.61520.0"
+        },
+        "lib/libharfbuzz-cairo.so.0": {
+          "link_target": "libharfbuzz-cairo.so.0.61520.0"
+        },
+        "lib/libharfbuzz-cairo.so.0.61520.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-gobject.so": {
+          "link_target": "libharfbuzz-gobject.so.0.61520.0"
+        },
+        "lib/libharfbuzz-gobject.so.0": {
+          "link_target": "libharfbuzz-gobject.so.0.61520.0"
+        },
+        "lib/libharfbuzz-gobject.so.0.61520.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-gpu.so": {
+          "link_target": "libharfbuzz-gpu.so.0.61520.0"
+        },
+        "lib/libharfbuzz-gpu.so.0": {
+          "link_target": "libharfbuzz-gpu.so.0.61520.0"
+        },
+        "lib/libharfbuzz-gpu.so.0.61520.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-icu.so": {
+          "link_target": "libharfbuzz-icu.so.0.61520.0"
+        },
+        "lib/libharfbuzz-icu.so.0": {
+          "link_target": "libharfbuzz-icu.so.0.61520.0"
+        },
+        "lib/libharfbuzz-icu.so.0.61520.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-raster.so": {
+          "link_target": "libharfbuzz-raster.so.0.61520.0"
+        },
+        "lib/libharfbuzz-raster.so.0": {
+          "link_target": "libharfbuzz-raster.so.0.61520.0"
+        },
+        "lib/libharfbuzz-raster.so.0.61520.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-subset.so": {
+          "link_target": "libharfbuzz-subset.so.0.61520.0"
+        },
+        "lib/libharfbuzz-subset.so.0": {
+          "link_target": "libharfbuzz-subset.so.0.61520.0"
+        },
+        "lib/libharfbuzz-subset.so.0.61520.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-vector.so": {
+          "link_target": "libharfbuzz-vector.so.0.61520.0"
+        },
+        "lib/libharfbuzz-vector.so.0": {
+          "link_target": "libharfbuzz-vector.so.0.61520.0"
+        },
+        "lib/libharfbuzz-vector.so.0.61520.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz.so": {
+          "link_target": "libharfbuzz.so.0.61520.0"
+        },
+        "lib/libharfbuzz.so.0": {
+          "link_target": "libharfbuzz.so.0.61520.0"
+        },
+        "lib/libharfbuzz.so.0.61520.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h0cb94f2_3",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libiconv",
+        "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "version": "1.18"
+      },
+      "files": {
+        "include/iconv.h": {
+          "executable": false
+        },
+        "include/libcharset.h": {
+          "executable": false
+        },
+        "include/localcharset.h": {
+          "executable": false
+        },
+        "lib/libcharset.a": {
+          "executable": false
+        },
+        "lib/libcharset.so": {
+          "link_target": "libcharset.so.1.0.0"
+        },
+        "lib/libcharset.so.1": {
+          "link_target": "libcharset.so.1.0.0"
+        },
+        "lib/libcharset.so.1.0.0": {
+          "executable": true
+        },
+        "lib/libiconv.a": {
+          "executable": false
+        },
+        "lib/libiconv.so": {
+          "link_target": "libiconv.so.2.7.0"
+        },
+        "lib/libiconv.so.2": {
+          "link_target": "libiconv.so.2.7.0"
+        },
+        "lib/libiconv.so.2.7.0": {
+          "executable": true
+        },
+        "share/locale/af/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/be/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/bg/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ca/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/cs/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/da/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/de/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/el/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/eo/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/es/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/et/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/fi/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/fr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ga/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/gl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/hr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/hu/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/id/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/it/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ja/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ka/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ko/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/lt/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/nl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/pl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/pt_BR/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/rm/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ro/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ru/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sk/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sq/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sv/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/tr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/uk/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/vi/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/wa/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/zh_CN/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/zh_TW/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h7cc23a3_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libjpeg-turbo",
+        "sha256": "2f7d092a3212884825c43814575225fde8a9190611bc0e38c55e0dae45e329ac",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libjpeg-turbo-3.2.1-h7cc23a3_0.conda",
+        "version": "3.2.1"
+      },
+      "files": {
+        "bin/cjpeg": {
+          "executable": true
+        },
+        "bin/djpeg": {
+          "executable": true
+        },
+        "bin/jpegtran": {
+          "executable": true
+        },
+        "bin/rdjpgcom": {
+          "executable": true
+        },
+        "bin/tjbench": {
+          "executable": true
+        },
+        "bin/wrjpgcom": {
+          "executable": true
+        },
+        "include/jconfig.h": {
+          "executable": false
+        },
+        "include/jerror.h": {
+          "executable": false
+        },
+        "include/jmorecfg.h": {
+          "executable": false
+        },
+        "include/jpeglib.h": {
+          "executable": false
+        },
+        "include/turbojpeg.h": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboConfig.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboConfigVersion.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboTargets-release.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboTargets.cmake": {
+          "executable": false
+        },
+        "lib/libjpeg.so": {
+          "link_target": "libjpeg.so.8.3.2"
+        },
+        "lib/libjpeg.so.8": {
+          "link_target": "libjpeg.so.8.3.2"
+        },
+        "lib/libjpeg.so.8.3.2": {
+          "executable": true
+        },
+        "lib/libturbojpeg.so": {
+          "link_target": "libturbojpeg.so.0.5.0"
+        },
+        "lib/libturbojpeg.so.0": {
+          "link_target": "libturbojpeg.so.0.5.0"
+        },
+        "lib/libturbojpeg.so.0.5.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libjpeg.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libturbojpeg.pc": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/LICENSE.md": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/README.ijg": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/README.md": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/example.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/libjpeg.txt": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/structure.txt": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/tjcomp.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/tjdecomp.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/tjtran.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/usage.txt": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/wizard.txt": {
+          "executable": false
+        },
+        "share/man/man1/cjpeg.1": {
+          "executable": false
+        },
+        "share/man/man1/djpeg.1": {
+          "executable": false
+        },
+        "share/man/man1/jpegtran.1": {
+          "executable": false
+        },
+        "share/man/man1/rdjpgcom.1": {
+          "executable": false
+        },
+        "share/man/man1/wrjpgcom.1": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hebe6cf0_2",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libjpeg-turbo",
+        "sha256": "544b3fecd378ac7396c45b0dd29f58de5607b2c081f3171b2f9bb8ab3df6366a",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libjpeg-turbo-3.2.2-hebe6cf0_2.conda",
+        "version": "3.2.2"
+      },
+      "files": {
+        "bin/cjpeg": {
+          "executable": true
+        },
+        "bin/djpeg": {
+          "executable": true
+        },
+        "bin/jpegtran": {
+          "executable": true
+        },
+        "bin/rdjpgcom": {
+          "executable": true
+        },
+        "bin/tjbench": {
+          "executable": true
+        },
+        "bin/wrjpgcom": {
+          "executable": true
+        },
+        "etc/conda/test-files/libjpeg-turbo/0/testorig.jpg": {
+          "executable": false
+        },
+        "include/jconfig.h": {
+          "executable": false
+        },
+        "include/jerror.h": {
+          "executable": false
+        },
+        "include/jmorecfg.h": {
+          "executable": false
+        },
+        "include/jpeglib.h": {
+          "executable": false
+        },
+        "include/turbojpeg.h": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboConfig.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboConfigVersion.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboTargets-release.cmake": {
+          "executable": false
+        },
+        "lib/cmake/libjpeg-turbo/libjpeg-turboTargets.cmake": {
+          "executable": false
+        },
+        "lib/libjpeg.so": {
+          "link_target": "libjpeg.so.8"
+        },
+        "lib/libjpeg.so.8": {
+          "link_target": "libjpeg.so.8.3.2"
+        },
+        "lib/libjpeg.so.8.3.2": {
+          "executable": true
+        },
+        "lib/libturbojpeg.so": {
+          "link_target": "libturbojpeg.so.0"
+        },
+        "lib/libturbojpeg.so.0": {
+          "link_target": "libturbojpeg.so.0.5.0"
+        },
+        "lib/libturbojpeg.so.0.5.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libjpeg.pc": {
+          "executable": false
+        },
+        "lib/pkgconfig/libturbojpeg.pc": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/LICENSE.md": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/README.ijg": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/README.md": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/example.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/libjpeg.txt": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/structure.txt": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/tjcomp.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/tjdecomp.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/tjtran.c": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/usage.txt": {
+          "executable": false
+        },
+        "share/doc/libjpeg-turbo/wizard.txt": {
+          "executable": false
+        },
+        "share/man/man1/cjpeg.1": {
+          "executable": false
+        },
+        "share/man/man1/djpeg.1": {
+          "executable": false
+        },
+        "share/man/man1/jpegtran.1": {
+          "executable": false
+        },
+        "share/man/man1/rdjpgcom.1": {
+          "executable": false
+        },
+        "share/man/man1/wrjpgcom.1": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hb03c661_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=14"
+        ],
+        "name": "liblzma",
+        "sha256": "9787df8c22a59c9a70d3e5a10db9ad663485e75e9ccc3f09bd092cb7b95e0dab",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.3-hb03c661_1.conda",
+        "version": "5.8.3"
+      },
+      "files": {
+        "lib/liblzma.so.5": {
+          "executable": true
+        },
+        "lib/liblzma.so.5.8.3": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h7cc23a3_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "liblzma",
+        "sha256": "1c8eed71afb44eb91bb021853327bf9ae32d42087cb099a2af129000b1cebabb",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.5-h7cc23a3_0.conda",
+        "version": "5.8.5"
+      },
+      "files": {
+        "lib/liblzma.so.5": {
+          "executable": true
+        },
+        "lib/liblzma.so.5.8.5": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hb03c661_2",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=14"
+        ],
+        "name": "libmpdec",
+        "sha256": "46820b4a835e175940ae20bec00fdddaff804cda27a1408ab1b95e77a2196437",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libmpdec-4.0.0-hb03c661_2.conda",
+        "version": "4.0.0"
+      },
+      "files": {
+        "lib/libmpdec.so.4": {
+          "link_target": "libmpdec.so.4.0.0"
+        },
+        "lib/libmpdec.so.4.0.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hc5e5977_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "c-ares >=1.34.9,<2.0a0",
+          "libev >=4.33,<4.34.0a0",
+          "libev >=4.33,<5.0a0",
+          "libgcc >=15",
+          "libstdcxx >=15",
+          "libzlib >=1.3.2,<2.0a0",
+          "openssl >=3.5.9,<4.0a0"
+        ],
+        "name": "libnghttp2",
+        "sha256": "a4386712ad6d5bc18943b198407c39e2f8ae2fa9c6418bb37bba96f1d382f109",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.71.0-hc5e5977_0.conda",
+        "version": "1.71.0"
+      },
+      "files": {
+        "bin/nghttp": {
+          "executable": true
+        },
+        "bin/nghttpd": {
+          "executable": true
+        },
+        "bin/nghttpx": {
+          "executable": true
+        },
+        "include/nghttp2/nghttp2.h": {
+          "executable": false
+        },
+        "include/nghttp2/nghttp2ver.h": {
+          "executable": false
+        },
+        "lib/libnghttp2.so": {
+          "link_target": "libnghttp2.so.14.30.0"
+        },
+        "lib/libnghttp2.so.14": {
+          "link_target": "libnghttp2.so.14.30.0"
+        },
+        "lib/libnghttp2.so.14.30.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libnghttp2.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "he03f0d0_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "c-ares >=1.34.9,<2.0a0",
+          "libev >=4.33,<4.34.0a0",
+          "libev >=4.33,<5.0a0",
+          "libgcc >=15",
+          "libstdcxx >=15",
+          "libzlib >=1.3.2,<2.0a0",
+          "openssl >=4.1.1,<5.0a0"
+        ],
+        "name": "libnghttp2",
+        "sha256": "1d3a2803520f9eec279e4b65472889ef05e5e76b97ec4e9f995e8f91517dc0fa",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.72.0-he03f0d0_0.conda",
+        "version": "1.72.0"
+      },
+      "files": {
+        "bin/nghttp": {
+          "executable": true
+        },
+        "bin/nghttpd": {
+          "executable": true
+        },
+        "bin/nghttpx": {
+          "executable": true
+        },
+        "include/nghttp2/nghttp2.h": {
+          "executable": false
+        },
+        "include/nghttp2/nghttp2ver.h": {
+          "executable": false
+        },
+        "lib/libnghttp2.so": {
+          "link_target": "libnghttp2.so.14.31.0"
+        },
+        "lib/libnghttp2.so.14": {
+          "link_target": "libnghttp2.so.14.31.0"
+        },
+        "lib/libnghttp2.so.14.31.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libnghttp2.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hce4e988_3",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "cairo >=1.18.6,<2.0a0",
+          "fontconfig >=2.18.3,<3.0a0",
+          "fonts-conda-ecosystem",
+          "fribidi >=1.0.17,<2.0a0",
+          "libfreetype >=2.14.3",
+          "libfreetype6 >=2.14.3",
+          "libgcc >=15",
+          "libglib >=2.90.0,<3.0a0",
+          "libharfbuzz >=14.6.0"
+        ],
+        "name": "libpango",
+        "sha256": "251dfa10f843dfb14ccc8c33d7ec0f18ac75f51be119100f65468a046b1b33ce",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libpango-1.58.2-hce4e988_3.conda",
+        "version": "1.58.2"
+      },
+      "files": {
+        "lib/girepository-1.0/Pango-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoCairo-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoFT2-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoFc-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoOT-1.0.typelib": {
+          "executable": false
+        },
+        "lib/libpango-1.0.so": {
+          "link_target": "libpango-1.0.so.0"
+        },
+        "lib/libpango-1.0.so.0": {
+          "link_target": "libpango-1.0.so.0.5800.2"
+        },
+        "lib/libpango-1.0.so.0.5800.2": {
+          "executable": true
+        },
+        "lib/libpangocairo-1.0.so": {
+          "link_target": "libpangocairo-1.0.so.0"
+        },
+        "lib/libpangocairo-1.0.so.0": {
+          "link_target": "libpangocairo-1.0.so.0.5800.2"
+        },
+        "lib/libpangocairo-1.0.so.0.5800.2": {
+          "executable": true
+        },
+        "lib/libpangoft2-1.0.so": {
+          "link_target": "libpangoft2-1.0.so.0"
+        },
+        "lib/libpangoft2-1.0.so.0": {
+          "link_target": "libpangoft2-1.0.so.0.5800.2"
+        },
+        "lib/libpangoft2-1.0.so.0.5800.2": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hce4e988_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "cairo >=1.18.6,<2.0a0",
+          "fontconfig >=2.18.4,<3.0a0",
+          "fonts-conda-ecosystem",
+          "fribidi >=1.0.18,<2.0a0",
+          "libfreetype >=2.15.0",
+          "libfreetype6 >=2.15.0",
+          "libgcc >=15",
+          "libglib >=2.90.2,<3.0a0",
+          "libharfbuzz >=15.2.0"
+        ],
+        "name": "libpango",
+        "sha256": "d2bc133c856c04e54dcee14ee19de56f0df371b1aa24d7f3bf31c07443a90eb1",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libpango-1.58.3-hce4e988_1.conda",
+        "version": "1.58.3"
+      },
+      "files": {
+        "lib/girepository-1.0/Pango-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoCairo-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoFT2-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoFc-1.0.typelib": {
+          "executable": false
+        },
+        "lib/girepository-1.0/PangoOT-1.0.typelib": {
+          "executable": false
+        },
+        "lib/libpango-1.0.so": {
+          "link_target": "libpango-1.0.so.0"
+        },
+        "lib/libpango-1.0.so.0": {
+          "link_target": "libpango-1.0.so.0.5800.3"
+        },
+        "lib/libpango-1.0.so.0.5800.3": {
+          "executable": true
+        },
+        "lib/libpangocairo-1.0.so": {
+          "link_target": "libpangocairo-1.0.so.0"
+        },
+        "lib/libpangocairo-1.0.so.0": {
+          "link_target": "libpangocairo-1.0.so.0.5800.3"
+        },
+        "lib/libpangocairo-1.0.so.0.5800.3": {
+          "executable": true
+        },
+        "lib/libpangoft2-1.0.so": {
+          "link_target": "libpangoft2-1.0.so.0"
+        },
+        "lib/libpangoft2-1.0.so.0": {
+          "link_target": "libpangoft2-1.0.so.0.5800.3"
+        },
+        "lib/libpangoft2-1.0.so.0.5800.3": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hcfc3c73_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libuuid",
+        "sha256": "0e2e8f2daa9306e67f046e31092d637431d8cf0a26c407ab22401d108c2d4631",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda",
+        "version": "2.42.4"
+      },
+      "files": {
+        "include/uuid/uuid.h": {
+          "executable": false
+        },
+        "lib/libuuid.so": {
+          "link_target": "libuuid.so.1.3.0"
+        },
+        "lib/libuuid.so.1": {
+          "link_target": "libuuid.so.1.3.0"
+        },
+        "lib/libuuid.so.1.3.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/uuid.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hb78ec9c_7",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "zstd",
+        "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+        "version": "1.5.7"
+      },
+      "files": {
+        "bin/unzstd": {
+          "link_target": "zstd"
+        },
+        "bin/zstd": {
+          "executable": true
+        },
+        "bin/zstdcat": {
+          "link_target": "zstd"
+        },
+        "bin/zstdgrep": {
+          "executable": true
+        },
+        "bin/zstdless": {
+          "executable": true
+        },
+        "bin/zstdmt": {
+          "link_target": "zstd"
+        },
+        "etc/conda/test-files/zstd/1/cf_test/CMakeLists.txt": {
+          "executable": false
+        },
+        "include/zdict.h": {
+          "executable": false
+        },
+        "include/zstd.h": {
+          "executable": false
+        },
+        "include/zstd_errors.h": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfig.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfigVersion.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets-release.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets.cmake": {
+          "executable": false
+        },
+        "lib/libzstd.so": {
+          "link_target": "libzstd.so.1"
+        },
+        "lib/libzstd.so.1": {
+          "link_target": "libzstd.so.1.5.7"
+        },
+        "lib/libzstd.so.1.5.7": {
+          "executable": true
+        },
+        "lib/pkgconfig/libzstd.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h5c3369b_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "zstd",
+        "sha256": "9be09472e95d66a2785b4cea74e7705b3da1e31202d5fcf6127aaa4d8557eb61",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+        "version": "1.6.0"
+      },
+      "files": {
+        "bin/unzstd": {
+          "link_target": "zstd"
+        },
+        "bin/zstd": {
+          "executable": true
+        },
+        "bin/zstdcat": {
+          "link_target": "zstd"
+        },
+        "bin/zstdgrep": {
+          "executable": true
+        },
+        "bin/zstdless": {
+          "executable": true
+        },
+        "bin/zstdmt": {
+          "link_target": "zstd"
+        },
+        "etc/conda/test-files/zstd/1/cf_test/CMakeLists.txt": {
+          "executable": false
+        },
+        "include/zdict.h": {
+          "executable": false
+        },
+        "include/zstd.h": {
+          "executable": false
+        },
+        "include/zstd_errors.h": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfig.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfigVersion.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets_shared-release.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets_shared.cmake": {
+          "executable": false
+        },
+        "lib/libzstd.so": {
+          "link_target": "libzstd.so.1"
+        },
+        "lib/libzstd.so.1": {
+          "link_target": "libzstd.so.1.6.0"
+        },
+        "lib/libzstd.so.1.6.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libzstd.pc": {
+          "executable": false
+        }
+      }
+    }
+  ],
+  "reader_version": 1
+}

@@ -10,7 +10,7 @@ For example, the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/5
 
 Start with the [name table](mappings/v1/conda-forge.json), [exact index](mappings/v1/index.json) and [coverage report](mappings/v1/coverage.json). The [query guide](docs/queries.md) explains JLL, build and product lookups at a pinned revision.
 
-The census covers 1,960 registered JLLs. We scanned all 1,959 eligible recent versions and resolved the product requirements of 972. Across [31 sampled conda-forge builds](docs/channel.md), 18 recent JLLs have candidates. A single build covers every product for 13 of those JLLs. The other five have partial matches. Most channel builds and older JLL versions remain unscanned. Daily updates and compatibility reviews are planned.
+The [online refresh](docs/refresh.md) checks the latest stable release of each JLL in General and looks for new builds of [sampled packages](docs/channel.md). Coverage counts current releases separately from historical examples. Most channel builds and older JLL versions remain unscanned. Daily automation and compatibility reviews are planned.
 
 ## Replay the mappings
 

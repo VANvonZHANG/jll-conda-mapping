@@ -180,7 +180,10 @@ def read_tree(uuid, entry, fetch):
                 if path in files or not member.isfile() or member.size > 16 * 1024 * 1024:
                     return {**unknown, "unresolved": "Unsupported package metadata entry"}
                 files[path] = package.extractfile(member).read()
-        project = tomllib.loads(files["Project.toml"].decode())
+        try:
+            project = tomllib.loads(files["Project.toml"].decode())
+        except (ValueError, KeyError):
+            return {**unknown, "unresolved": "Missing or invalid project identity"}
         if any(project.get(key) != identity[key] for key in ("uuid", "name", "version")):
             return {**unknown, "unresolved": "Project identity differs from General"}
         return declarations(identity, files.get)
