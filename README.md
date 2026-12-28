@@ -8,7 +8,7 @@ For example, the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/5
 
 ## Status and scope
 
-This repository starts with the design and work plan. Phase A will produce a small, replayable JSON sample. Full coverage, daily updates, and compatibility reviews are planned.
+The [candidate schema](schema/candidates-v1.json) and tests are available. Run `pixi run --locked test` on Linux x86-64 to check valid and invalid records. Phase A will produce a small, replayable JSON sample. Full coverage, daily updates, and compatibility reviews are planned.
 
 A candidate identifies a possible provider. Even complete file coverage leaves interface and runtime compatibility open. Consumers must check the exact builds, applicable evidence, approvals, and local environment before reuse. This project does not install software or change environments.
 
