@@ -20,6 +20,8 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 用 [`pixi run --locked metadata SHA256`](docs/metadata.md) 在线读取项目锁定的单个 `.conda` 包的文件清单。该命令只请求归档目录和元数据。它不验证链接目标、执行权限或整包摘要。常规刷新和项目扫描只读元数据。需要整包检查时，显式传入 `--verify-archives`。只有经过验证的清单才计入 v1 文件覆盖率。
 
+[元数据对照](docs/comparison.md)找到了已验证项目报告选中的全部 162 条首个路径归属记录。538 个锁定构建中仍有 55 个未取得清单。未运行任何项目。
+
 ## 重放映射
 
 在安装了 Pixi、GNU readelf 和 C 编译器的 Linux x86-64 上，从仓库根目录运行以下命令。
@@ -30,6 +32,7 @@ pixi run --locked generate
 pixi run --locked views
 pixi run --locked qualify
 pixi run --locked projects
+pixi run --locked compare-projects
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 

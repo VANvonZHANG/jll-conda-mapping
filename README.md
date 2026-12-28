@@ -20,6 +20,8 @@ The [project report](projects/report.json) covers six Linux environments at [fiv
 
 Use [`pixi run --locked metadata SHA256`](docs/metadata.md) online to list paths declared by one pinned `.conda` build. The command requests only the archive directory and metadata. It leaves link targets, execute permissions and the archive digest unchecked. Routine refreshes and project scans use metadata. Request full reads explicitly with `--verify-archives`. Only verified inventories contribute to v1 file coverage.
 
+The [metadata comparison](docs/comparison.md) found all 162 first-path ownership records selected by the verified project report. Of 538 locked builds, 55 still lack a listing. No project ran.
+
 ## Replay the mappings
 
 On Linux x86-64, run these commands from the repository root with Pixi, GNU readelf and a C compiler installed.
@@ -30,6 +32,7 @@ pixi run --locked generate
 pixi run --locked views
 pixi run --locked qualify
 pixi run --locked projects
+pixi run --locked compare-projects
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
