@@ -19,6 +19,9 @@ def references(row):
                 yield "product", path
         for provider in record["providers"]:
             yield "build", provider["build"]["sha256"]
+            for match in provider["matches"]:
+                if match["via"] == "rule":
+                    yield "product", match["path"]
 
 
 def lookup(root, revision, kind, key):

@@ -68,8 +68,20 @@ class ProductIndex:
             for path in item["files"]:
                 self.owners[path].append(key)
 
-    def compare(self, jll):
+    def providers(self, jll, hits):
         names = product_names(jll)
+        providers = []
+        for digest, matches in sorted(hits.items()):
+            if matches:
+                missing = sorted(names - matches.keys())
+                providers.append({
+                    "build": self.builds[digest]["build"],
+                    "matches": [matches[p["name"]] for p in jll["products"] if p["name"] in matches],
+                    "coverage": "partial" if missing else "complete", "missing": missing,
+                })
+        return providers
+
+    def compare(self, jll):
         hits = defaultdict(dict)
         for product in jll["products"]:
             candidates = {key for _, path in product_paths(product)
@@ -79,13 +91,7 @@ class ProductIndex:
                 if match:
                     hits[key][product["name"]] = match
 
-        providers = []
-        for key, matches in sorted(hits.items()):
-            missing = sorted(names - matches.keys())
-            providers.append({
-                "build": self.builds[key]["build"], "matches": list(matches.values()),
-                "coverage": "partial" if missing else "complete", "missing": missing,
-            })
+        providers = self.providers(jll, hits)
         if providers:
             return {"jll": jll, "providers": providers, "status": "Candidate"}
         return {
