@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Signed inventory of scoped review decisions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["payload", "signature", "index", "shards", "evidence"],
+  "properties": {
+    "payload": {"$ref": "#/$defs/payload"},
+    "signature": {"type": "string", "pattern": "^[a-f0-9]{128}$"},
+    "index": {"type": "object"},
+    "shards": {
+      "type": "object",
+      "propertyNames": {"type": "string", "pattern": "^conda-forge/[a-f0-9][.]json$"},
+      "additionalProperties": {"type": "object"}
+    },
+    "evidence": {"type": "object"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "text": {"type": "string", "pattern": "\\S"},
+    "time": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "origin", "reviewer", "sequence", "issued_at", "expires_at", "mapping_commit", "index_sha256", "evidence_sha256", "approvals", "revocations"],
+      "properties": {
+        "format": {"const": 1},
+        "origin": {"type": "string", "pattern": "^https://[A-Za-z0-9.-]+/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"},
+        "reviewer": {"$ref": "#/$defs/text"},
+        "sequence": {"type": "integer", "minimum": 1},
+        "issued_at": {"$ref": "#/$defs/time"},
+        "expires_at": {"$ref": "#/$defs/time"},
+        "mapping_commit": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+        "index_sha256": {"$ref": "#/$defs/digest"},
+        "evidence_sha256": {"$ref": "#/$defs/digest"},
+        "approvals": {"type": "array", "items": {"$ref": "#/$defs/approval"}, "uniqueItems": true},
+        "revocations": {"type": "array", "items": {"$ref": "#/$defs/revocation"}, "uniqueItems": true}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scope", "runtime", "evidence", "review", "reason"],
+      "properties": {
+        "scope": {"$ref": "evidence-v1.json#/$defs/scope"},
+        "runtime": {"$ref": "evidence-v1.json#/$defs/runtime"},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/digest"}, "minItems": 4, "uniqueItems": true},
+        "review": {"$ref": "#/$defs/text"},
+        "reason": {"$ref": "#/$defs/text"}
+      }
+    },
+    "revocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "reason", "review"],
+      "properties": {
+        "target": {"$ref": "#/$defs/digest"},
+        "review": {"$ref": "#/$defs/text"},
+        "reason": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

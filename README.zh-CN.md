@@ -14,14 +14,17 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 [兼容性证据](docs/evidence.md)按确切版本、构建和产品组合查询。运行证据还要匹配 Julia 构建、环境、调用方和工作负载。检查通过不代表获得复用批准。可离线重放 [Zstd 与 Libiconv 的接口和依赖对照](docs/qualification.md)。
 
+[签名审核记录](docs/reviews.md)单独保存批准和撤销决定。本版本没有官方审核密钥或正式批准。重读旧映射时，已知撤销仍然生效。
+
 ## 重放映射
 
-在安装了 Pixi 的 Linux x86-64 上，从仓库根目录运行以下命令。
+在安装了 Pixi、GNU readelf 和 C 编译器的 Linux x86-64 上，从仓库根目录运行以下命令。
 
 ```sh
 pixi run --locked test
 pixi run --locked generate
 pixi run --locked views
+pixi run --locked qualify
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 

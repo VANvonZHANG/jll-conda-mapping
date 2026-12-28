@@ -10,6 +10,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: prefix-dev/setup-pixi@28eb668aafebd9dede9d97c4ba1cd9989a4d0004
         with:
           pixi-version: v0.86.0
@@ -20,3 +21,12 @@ jobs:
       - run: git diff --exit-code -- sample/candidates.json
       - run: pixi run --locked views
       - run: git diff --exit-code -- mappings/v1
+      - run: pixi run --locked qualify
+      - name: Verify a signed review inventory against its mapping commit
+        env:
+          REVIEW_POLICY: ${{ vars.REVIEW_POLICY }}
+        run: |
+          if [[ -f reviews/current.json ]]; then
+            printf '%s' "$REVIEW_POLICY" > "$RUNNER_TEMP/policy.json"
+            pixi run --locked review --policy "$RUNNER_TEMP/policy.json" verify --check-git reviews/current.json
+          fi
