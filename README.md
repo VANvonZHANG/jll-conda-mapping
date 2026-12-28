@@ -12,7 +12,7 @@ Start with the [name table](mappings/v1/conda-forge.json), [exact index](mapping
 
 The [online refresh](docs/refresh.md) checks the latest stable release of each JLL in General and looks for new builds of [sampled packages](docs/channel.md). Coverage counts current releases separately from historical examples. Most channel builds and older JLL versions remain unscanned. [Manual rules](docs/rules.md) preserve the automatic finding and the reason for each change. The [maintenance workflow](.github/workflows/refresh.yml) checks daily and rereads all selected sources weekly. Only verified changes produce a commit.
 
-[Compatibility evidence](docs/evidence.md) covers exact releases, builds and product combinations. Runtime evidence also identifies the Julia build, environment, caller and workload. Passing a check confers no approval.
+[Compatibility evidence](docs/evidence.md) covers exact releases, builds and product combinations. Runtime evidence also identifies the Julia build, environment, caller and workload. Passing a check confers no approval. Replay the [Zstd and Libiconv comparisons](docs/qualification.md) offline.
 
 ## Replay the mappings
 
