@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through E are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase F separates discovery from archive checks.
+Phases A through F are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase G expands Conda discovery beyond the sample.
 
 ## A. First replay
 
@@ -54,3 +54,17 @@ Keep original locks. Separate candidates, file coverage, approvals, actual usabi
 - [F4 · #34](https://github.com/VANvonZHANG/jll-conda-mapping/issues/34) Keep declared paths separate from verified evidence
 - [F5 · #35](https://github.com/VANvonZHANG/jll-conda-mapping/issues/35) Use metadata for routine scans and make full reads explicit
 - [F6 · #36](https://github.com/VANvonZHANG/jll-conda-mapping/issues/36) Compare metadata coverage and transfer on the five pinned projects
+
+## G. Discover Conda builds across the channel and measure coverage
+
+Start with the complete `linux-64` index on conda-forge's main label. Keep `noarch` outside this denominator. Count names, versions, build variants and archive filenames separately. An index entry tells us which build exists. Only a manifest can tell us which paths it declares.
+
+Select recent variants and historical locks first. Measure the cost of a small sample before scaling up. Reuse phase F's range reader and cache. Report declared owners, verified files and unchecked inputs separately. A candidate cannot grant approval. Keep the current scheduled scope until the budget and incremental replay have been reviewed.
+
+- [G1 · #44](https://github.com/VANvonZHANG/jll-conda-mapping/issues/44) Count the full conda-forge linux-64 index
+- [G2 · #45](https://github.com/VANvonZHANG/jll-conda-mapping/issues/45) Select recent variants and exact historical locks
+- [G3 · #46](https://github.com/VANvonZHANG/jll-conda-mapping/issues/46) Measure a bounded manifest pilot and set collection budgets
+- [G4 · #47](https://github.com/VANvonZHANG/jll-conda-mapping/issues/47) Collect file declarations in resumable batches
+- [G5 · #48](https://github.com/VANvonZHANG/jll-conda-mapping/issues/48) Index declared providers by product path and SONAME
+- [G6 · #49](https://github.com/VANvonZHANG/jll-conda-mapping/issues/49) Reconcile channel changes and replay coverage offline
+- [G7 · #50](https://github.com/VANvonZHANG/jll-conda-mapping/issues/50) Backfill historical variants within the measured budget

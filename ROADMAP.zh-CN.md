@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 E 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。F 阶段将候选发现与归档检查分开。
+A 至 F 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。G 阶段将 Conda 发现范围从抽样扩大到整个目标子目录。
 
 ## A. 首次重放
 
@@ -54,3 +54,17 @@ A 至 E 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 - [F4 · #34](https://github.com/VANvonZHANG/jll-conda-mapping/issues/34) 区分清单声明、文件验证、二进制检查和运行证据
 - [F5 · #35](https://github.com/VANvonZHANG/jll-conda-mapping/issues/35) 常规扫描只读元数据，按需显式读取完整归档
 - [F6 · #36](https://github.com/VANvonZHANG/jll-conda-mapping/issues/36) 对照五个固定项目的覆盖情况和传输量
+
+## G. Conda 全量发现与规模化覆盖
+
+先普查 conda-forge 主标签下完整的 `linux-64` 索引。`noarch` 不计入这次普查的分母。分开统计包名、版本、构建变体和归档文件名。索引告诉我们有哪些构建，读取文件清单后才能知道它们声明了哪些路径。
+
+优先选择近期版本的变体和历史锁定构建。先小批试读并测算成本，再扩大规模。复用 F 阶段的分段读取和缓存。分别报告声明的提供者、已验证文件和未检查项。候选不能授予复用批准。预算和增量重放通过审查前，定时任务沿用现有范围。
+
+- [G1 · #44](https://github.com/VANvonZHANG/jll-conda-mapping/issues/44) 普查 conda-forge 完整的 linux-64 索引
+- [G2 · #45](https://github.com/VANvonZHANG/jll-conda-mapping/issues/45) 选择近期版本的构建变体和历史锁定的确切归档
+- [G3 · #46](https://github.com/VANvonZHANG/jll-conda-mapping/issues/46) 限量试读文件清单，测算采集预算
+- [G4 · #47](https://github.com/VANvonZHANG/jll-conda-mapping/issues/47) 分批读取文件声明，支持断点续扫
+- [G5 · #48](https://github.com/VANvonZHANG/jll-conda-mapping/issues/48) 按产品路径和 SONAME 反查声明中的提供者
+- [G6 · #49](https://github.com/VANvonZHANG/jll-conda-mapping/issues/49) 处理渠道变动，离线重放覆盖结果
+- [G7 · #50](https://github.com/VANvonZHANG/jll-conda-mapping/issues/50) 在实测预算内回填历史变体
