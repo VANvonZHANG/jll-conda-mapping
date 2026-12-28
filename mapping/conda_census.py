@@ -50,7 +50,7 @@ class _Index:
         return data
 
 
-def collect(expected=None):
+def fetch_index():
     request = Request(URL, headers={"Accept-Encoding": "identity", "User-Agent": "jll-conda-mapping/0.3"})
     with build_opener(_NoRedirect()).open(request, timeout=90) as response:
         if response.status != 200 or response.headers.get("Content-Encoding", "identity") != "identity":
@@ -61,13 +61,26 @@ def collect(expected=None):
         body = response.read(MAX_BODY + 1)
         if len(body) > MAX_BODY or (length is not None and len(body) != int(length)):
             raise ValueError("Unexpected index length")
+    return body
+
+
+def collect(expected=None, *, archives=None, index_path=None):
+    if index_path is None:
+        body = fetch_index()
+    else:
+        if not expected or not index_path.is_file() or index_path.stat().st_size > MAX_BODY:
+            raise ValueError("A local index requires its expected digest and a bounded file")
+        with index_path.open("rb") as stream:
+            body = stream.read(MAX_BODY + 1)
+        if len(body) > MAX_BODY:
+            raise ValueError("Index exceeds size limit")
     digest = hashlib.sha256(body).hexdigest()
     if expected is not None and digest != expected:
         raise ValueError("The index differs from the expected SHA-256")
     with zstd.open(io.BytesIO(body)) as stream:
         index = _Index(stream)
         try:
-            summary = summarize(index)
+            summary = summarize(index, archives=archives)
         finally:
             if index.failure:
                 raise index.failure from None
