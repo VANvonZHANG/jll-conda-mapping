@@ -1,0 +1,25 @@
+# Inspect a pinned Conda file list
+
+Run the command from the repository root with network access. Supply one full SHA-256 key from the `builds` table in [the project snapshot](../projects/inputs.json). The following key selects the `libharfbuzz` build in Wflow.jl.
+
+```sh
+pixi run --locked metadata d3190aedc31b449627ba5bdb8423a62fd234623ab99959c0a5a580e4d6ef6420
+```
+
+The command prints JSON to standard output. It leaves the snapshot and published mappings unchanged.
+
+| Exit | Result | Meaning |
+| --- | --- | --- |
+| 0 | `declared` | `paths` maps declared paths to their entry types. An empty listing is possible. |
+| 1 | `unchecked` | `reason` explains why the reader could not establish a listing. There is no `paths` field. |
+| 2 | Usage error | Supply a digest that matches a valid locked build. |
+
+Look for `lib/libharfbuzz.so` in `paths`. Its type is `softlink`. The [file manifest](https://conda.org/learn/ceps/cep-0034/) does not establish the link target or the executable bit. The digest in `expected_build` identifies the archive from the lock. Partial reads cannot verify that digest. The result contributes no verified file coverage, binary compatibility, runtime evidence or approval.
+
+## What the command reads
+
+A [modern Conda archive](https://conda.org/learn/ceps/cep-0035/) separates the compressed metadata from the package payload. The reader asks for the ZIP footer, central directory and the member containing `info/paths.json`. The reader accepts standard three-member ZIPs with stored entries and no archive comment. A directory with ZIP64 size fields takes an extra request to check the field layout. The compressed metadata member is limited to 8 MiB, its decompressed tar to 64 MiB and the manifest to 16 MiB. The ZIP decoder reads only the returned data. If the server ignores ranges or the archive has an unsupported layout, the command reports an unchecked result. The reader declines redirects. Legacy `.tar.bz2` archives require no request to classify as unsupported.
+
+`requests` counts range requests. `body_bytes` counts response body bytes read by the application. This excludes HTTP headers, TLS overhead and any unread data sent by a server that ignores a range. Neither field measures end-user savings.
+
+This command is opt-in. [Project collection](projects.md) and [scheduled refresh](refresh.md) still use complete archives for verified file inventories. The [roadmap](../ROADMAP.md) tracks the change to routine scans.

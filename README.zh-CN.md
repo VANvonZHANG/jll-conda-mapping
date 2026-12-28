@@ -18,6 +18,8 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 按[五个项目的固定版本](projects/pins.json)复查六个 Linux 环境。[项目报告](projects/report.json)列出调用方、产品路径、实际文件归属和未能选择的变体。共享制品树只计一次。没有运行项目或测量节省量。详见[重放方法](docs/projects.md)。
 
+用 [`pixi run --locked metadata SHA256`](docs/metadata.md) 在线读取项目锁定的单个 `.conda` 包的文件清单。该命令只请求归档目录和元数据。它不验证链接目标、执行权限或整包摘要。现有在线刷新仍会下载所选的完整归档。
+
 ## 重放映射
 
 在安装了 Pixi、GNU readelf 和 C 编译器的 Linux x86-64 上，从仓库根目录运行以下命令。

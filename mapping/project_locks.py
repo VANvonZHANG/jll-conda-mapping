@@ -60,7 +60,7 @@ def _julia(files, packages):
     return {"jlls": jlls, "bundled": bundled}
 
 
-def _build(url, row):
+def locked_build(url, row):
     match = re.fullmatch(
         r"https://(?:conda\.anaconda\.org/conda-forge|(?:repo\.)?prefix\.dev/julia-forge)/"
         r"(linux-64|noarch)/([a-z0-9_.-]+)-([A-Za-z0-9_.+!]+)-([A-Za-z0-9_.]+)\.(?:conda|tar\.bz2)",
@@ -89,7 +89,7 @@ def _environments(blob, builds):
     for name, env in lock["environments"].items():
         refs = env["packages"].get("linux-64", [])
         urls = [ref["conda"] for ref in refs if "conda" in ref]
-        selected = [_build(url, rows[url]) for url in urls]
+        selected = [locked_build(url, rows[url]) for url in urls]
         packages = {b["name"] for b in selected}
         if "julia" not in packages:
             continue

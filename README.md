@@ -18,6 +18,8 @@ The [online refresh](docs/refresh.md) checks the latest stable release of each J
 
 The [project report](projects/report.json) covers six Linux environments at [five pinned revisions](projects/pins.json). It lists callers, product paths, file owners and unresolved variants. Shared artifact trees count once. No project workloads ran and savings remain unmeasured. See the [replay guide](docs/projects.md).
 
+Use [`pixi run --locked metadata SHA256`](docs/metadata.md) online to list paths declared by one pinned `.conda` build. The command requests only the archive directory and metadata. It leaves link targets, execute permissions and the archive digest unchecked. The existing online refresh still downloads selected archives in full.
+
 ## Replay the mappings
 
 On Linux x86-64, run these commands from the repository root with Pixi, GNU readelf and a C compiler installed.
