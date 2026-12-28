@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "source_tree", "declared", "unchecked", "verified", "binary", "runtime", "approval"],
+  "properties": {
+    "format": {"const": 1},
+    "source_tree": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+    "declared": {"type": "array", "items": {"$ref": "#/$defs/declaration"}},
+    "unchecked": {
+      "type": "object",
+      "propertyNames": {"$ref": "#/$defs/sha"},
+      "additionalProperties": {"$ref": "#/$defs/text"}
+    },
+    "verified": {"$ref": "#/$defs/coverage"},
+    "binary": {"const": "unchecked"},
+    "runtime": {"const": "unchecked"},
+    "approval": {"const": "unchecked"}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "text": {"type": "string", "minLength": 1},
+    "declaration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product", "path", "via", "owner", "path_type", "ambiguous", "link_target", "executable"],
+      "properties": {
+        "product": {"$ref": "#/$defs/text"},
+        "path": {"$ref": "#/$defs/text"},
+        "via": {"enum": ["path", "soname"]},
+        "owner": {"$ref": "#/$defs/sha"},
+        "path_type": {"enum": ["hardlink", "softlink"]},
+        "ambiguous": {"type": "boolean"},
+        "link_target": {"type": "null"},
+        "executable": {"type": "null"}
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["coverage", "matches", "missing"],
+      "properties": {
+        "coverage": {"enum": ["unknown", "none", "partial", "complete"]},
+        "matches": {"type": "array", "items": {"$ref": "#/$defs/match"}},
+        "missing": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+        "reason": {"$ref": "#/$defs/text"}
+      },
+      "oneOf": [
+        {"properties": {"coverage": {"const": "unknown"}, "matches": {"maxItems": 0}, "missing": {"maxItems": 0}}, "required": ["reason"]},
+        {"properties": {"coverage": {"const": "none"}, "matches": {"maxItems": 0}, "missing": {"minItems": 1}}},
+        {"properties": {"coverage": {"const": "partial"}, "matches": {"minItems": 1}, "missing": {"minItems": 1}}},
+        {"properties": {"coverage": {"const": "complete"}, "matches": {"minItems": 1}, "missing": {"maxItems": 0}}}
+      ]
+    },
+    "match": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product", "path", "via", "owner", "chain"],
+      "properties": {
+        "product": {"$ref": "#/$defs/text"},
+        "path": {"$ref": "#/$defs/text"},
+        "via": {"enum": ["path", "soname"]},
+        "owner": {"$ref": "#/$defs/sha"},
+        "link_target": {"$ref": "#/$defs/text"},
+        "chain": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/hop"}}
+      }
+    },
+    "hop": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "owner"],
+      "properties": {
+        "path": {"$ref": "#/$defs/text"},
+        "owner": {"$ref": "#/$defs/sha"},
+        "link_target": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}
