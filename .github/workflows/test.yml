@@ -16,3 +16,5 @@ jobs:
           locked: true
           cache: false
       - run: pixi run --locked test
+      - run: pixi run --locked generate
+      - run: git diff --exit-code -- sample/candidates.json
