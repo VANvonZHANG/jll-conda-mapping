@@ -11,18 +11,24 @@ ANY_WRAPPER = "src/wrappers/any.jl"
 WRAPPER = f"src/wrappers/{PLATFORM}.jl"
 
 
-def select_artifact(variants):
+def select_artifact(variants, *, include_download=False):
     if isinstance(variants, dict):
         if variants.keys() - {"git-tree-sha1", "download", "lazy"}:
             return {"unresolved": "Unsupported artifact selectors"}
-        return {"artifact_tree": variants["git-tree-sha1"]}
-    matches = [v for v in variants if TARGET.items() <= v.items()]
-    if not matches:
-        return {"unresolved": "No artifact for the target platform"}
-    selectors = set().union(*matches) - TARGET.keys() - {"git-tree-sha1", "download", "lazy"}
-    if selectors or len(matches) != 1:
-        return {"unresolved": "Unselected artifact variants: " + ", ".join(sorted(selectors))}
-    return {"artifact_tree": matches[0]["git-tree-sha1"]}
+        selected = variants
+    else:
+        matches = [v for v in variants if TARGET.items() <= v.items()]
+        if not matches:
+            return {"unresolved": "No artifact for the target platform"}
+        selectors = set().union(*matches) - TARGET.keys() - {"git-tree-sha1", "download", "lazy"}
+        if selectors or len(matches) != 1:
+            return {"unresolved": "Unselected artifact variants: " + ", ".join(sorted(selectors))}
+        selected = matches[0]
+    result = {"artifact_tree": selected["git-tree-sha1"]}
+    downloads = selected.get("download")
+    if include_download and isinstance(downloads, list) and downloads:
+        result["download"] = downloads[0]
+    return result
 
 
 def legacy_products(text):
@@ -135,12 +141,12 @@ def read_jll(pin, general, fetch):
     return declarations({**pin, "uuid": package["uuid"], "source_tree": tree}, read)
 
 
-def declarations(identity, read):
+def declarations(identity, read, *, include_download=False):
     artifact = identity["name"].removesuffix("_jll")
     variants = tomllib.loads(read("Artifacts.toml").decode())[artifact]
     result = {
         **identity, "platform": PLATFORM,
-        "artifact": artifact, "products": [], **select_artifact(variants),
+        "artifact": artifact, "products": [], **select_artifact(variants, include_download=include_download),
     }
     if "unresolved" in result:
         return result
@@ -159,7 +165,7 @@ def declarations(identity, read):
     return result
 
 
-def read_tree(uuid, entry, fetch):
+def read_tree(uuid, entry, fetch, *, include_download=False):
     url = f"https://storage.julialang.net/package/{uuid}/{entry['source_tree']}"
     identity = {
         "uuid": uuid, "name": entry["name"], "version": entry["version"],
@@ -186,7 +192,7 @@ def read_tree(uuid, entry, fetch):
             return {**unknown, "unresolved": "Missing or invalid project identity"}
         if any(project.get(key) != identity[key] for key in ("uuid", "name", "version")):
             return {**unknown, "unresolved": "Project identity differs from General"}
-        return declarations(identity, files.get)
+        return declarations(identity, files.get, include_download=include_download)
     except (tarfile.TarError, EOFError, OSError):
         return {**unknown, "unresolved": "Invalid package archive"}
     except (ValueError, TypeError, KeyError, AttributeError):
