@@ -6,6 +6,7 @@ import re
 import tempfile
 from pathlib import Path
 
+from .julia import check_source
 from .live_channel import CHANNEL_READER_VERSION, refresh_builds
 from .publish import ROOT, encode, views
 from .registry import READER_VERSION, census, download, scan
@@ -29,10 +30,7 @@ def next_general(previous, pins, revision, fetch):
 def check_scan(uuid, result, previous):
     if "reason" in result:
         raise ValueError(f"Failed scan for {uuid}: {result['reason']}")
-    failure = result["jll"].get("unresolved")
-    if failure in {"Invalid package archive", "Project identity differs from General",
-                   "Missing or invalid project identity", "Unsupported package metadata entry"}:
-        raise ValueError(f"{uuid}: {failure}")
+    check_source(uuid, result["jll"])
     prior = previous["scans"].get(uuid, {}).get("jll")
     current = result["jll"]
     if (prior and previous.get("reader_version") == READER_VERSION
