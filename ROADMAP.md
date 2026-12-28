@@ -61,7 +61,7 @@ Start with the complete `linux-64` index on conda-forge's main label. Keep `noar
 
 Select recent variants and historical locks first. Measure the cost of a small sample before scaling up. Reuse phase F's range reader and cache. Report declared owners, verified files and unchecked inputs separately. A candidate cannot grant approval. Keep the current scheduled scope until the budget and incremental replay have been reviewed.
 
-[Replay the G1 census and G2 selection](docs/conda-census.md) offline. [Replay the G3 pilot](docs/manifest-pilot.md). [Resume G4 batches](docs/manifest-batches.md). G5 through G7 are planned.
+[Replay the G1 census and G2 selection](docs/conda-census.md) offline. [Replay the G3 pilot](docs/manifest-pilot.md). [Resume G4 batches](docs/manifest-batches.md). [Query G5 providers](docs/providers.md). G6 and G7 are planned.
 
 - [G1 · #44](https://github.com/VANvonZHANG/jll-conda-mapping/issues/44) Count the full conda-forge linux-64 index
 - [G2 · #45](https://github.com/VANvonZHANG/jll-conda-mapping/issues/45) Select recent variants and exact historical locks

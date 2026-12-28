@@ -28,6 +28,7 @@ jobs:
       - run: pixi run --locked select-builds
       - run: pixi run --locked manifest-pilot
       - run: pixi run --locked manifest-batch
+      - run: pixi run --locked providers
       - name: Verify a signed review inventory against its mapping commit
         env:
           REVIEW_POLICY: ${{ vars.REVIEW_POLICY }}
