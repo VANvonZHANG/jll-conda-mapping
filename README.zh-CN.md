@@ -10,7 +10,7 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 从[名称表](mappings/v1/conda-forge.json)、[精确索引](mappings/v1/index.json)和[覆盖报告](mappings/v1/coverage.json)开始。[查询指南](docs/queries.md)介绍如何在同一个提交上按 JLL、构建或产品查询。
 
-[在线刷新](docs/refresh.md)会检查 General 中每个 JLL 最新的稳定版，并在[抽样包](docs/channel.md)范围内查找新构建。覆盖报告按当前版本统计，历史样例另计。大多数渠道构建和历史 JLL 版本尚未扫描。[人工规则](docs/rules.md)保留自动匹配结果和修改依据。[维护工作流](.github/workflows/refresh.yml)每日检查一次，每周全量重读一次。有变化且校验通过时才提交。
+[在线刷新](docs/refresh.md)会检查 General 中每个 JLL 最新的稳定版，并在[抽样包](docs/channel.md)范围内查找新构建。覆盖报告按当前版本统计，历史样例另计。大多数渠道构建和历史 JLL 版本尚未扫描。[人工规则](docs/rules.md)保留自动匹配结果和修改依据。[维护工作流](.github/workflows/refresh.yml)每日检查一次，每周复查新构建的 Conda 文件清单。有变化且校验通过时才提交。
 
 [兼容性证据](docs/evidence.md)按确切版本、构建和产品组合查询。运行证据还要匹配 Julia 构建、环境、调用方和工作负载。检查通过不代表获得复用批准。可离线重放 [Zstd 与 Libiconv 的接口和依赖对照](docs/qualification.md)。
 
@@ -18,7 +18,7 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 按[五个项目的固定版本](projects/pins.json)复查六个 Linux 环境。[项目报告](projects/report.json)列出调用方、产品路径、实际文件归属和未能选择的变体。共享制品树只计一次。没有运行项目或测量节省量。详见[重放方法](docs/projects.md)。
 
-用 [`pixi run --locked metadata SHA256`](docs/metadata.md) 在线读取项目锁定的单个 `.conda` 包的文件清单。该命令只请求归档目录和元数据。它不验证链接目标、执行权限或整包摘要。现有在线刷新仍会下载所选的完整归档。
+用 [`pixi run --locked metadata SHA256`](docs/metadata.md) 在线读取项目锁定的单个 `.conda` 包的文件清单。该命令只请求归档目录和元数据。它不验证链接目标、执行权限或整包摘要。常规刷新和项目扫描只读元数据。需要整包检查时，显式传入 `--verify-archives`。只有经过验证的清单才计入 v1 文件覆盖率。
 
 ## 重放映射
 

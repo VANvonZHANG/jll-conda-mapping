@@ -1,10 +1,10 @@
 # Reproduce the General scan
 
-Use the locked Pixi environment on Linux x86-64. Run commands from the repository root. The census and scan require network access. Tests use local metadata.
+Use the locked Pixi environment on Linux x86-64. Run commands from the repository root. Use [refresh](refresh.md) for routine metadata reads. This historical reproduction explicitly requests full JLL source archives. Tests use local metadata.
 
 1. Run `pixi run --locked census`. This reads the [General revision](../data/general.json) in memory and writes [the census](../data/general.json). Each registered name ending in `_jll` has one row per UUID. The registry path locates its version table.
-2. To estimate costs first, run `pixi run --locked scan --limit 24 --output pilot.json`. This selects the first 24 eligible UUIDs in lexical order.
-3. Run `pixi run --locked scan` to regenerate [the scan](../data/scans.json). Inspect any fetch failures before committing. Leave out the pilot file.
+2. To estimate costs first, run `pixi run --locked scan --verify-archives --limit 24 --output pilot.json`. This selects the first 24 eligible UUIDs in lexical order.
+3. Run `pixi run --locked scan --verify-archives` to regenerate [the scan](../data/scans.json). Inspect any fetch failures before committing. Leave out the pilot file.
 4. Run `pixi run --locked test`. Check that the selected UUIDs, versions and source trees agree with the census.
 
 ## Version policy

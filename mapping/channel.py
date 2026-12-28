@@ -1,5 +1,6 @@
 """Collect additional conda-forge inventories from the pinned Wflow lock."""
 
+import argparse
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -37,6 +38,9 @@ def select_builds(lock, excluded):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Rebuild the original inventories from complete archives")
+    parser.add_argument("--verify-archives", action="store_true", required=True)
+    parser.parse_args()
     sample = json.loads(Path("sample/inputs.json").read_text())
     excluded = {item["build"]["sha256"] for item in sample["builds"]}
     selected = select_builds(fetch(SOURCE).decode(), excluded)

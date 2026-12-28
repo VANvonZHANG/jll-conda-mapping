@@ -1,3 +1,4 @@
+import argparse
 import json
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -25,6 +26,9 @@ def collect(pins):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Rebuild the original inventories from complete archives")
+    parser.add_argument("--verify-archives", action="store_true", required=True)
+    parser.parse_args()
     pins = json.loads(Path("sample/pins.json").read_text())
     snapshot = collect(pins)
     Path("sample/inputs.json").write_text(json.dumps(snapshot, indent=2, sort_keys=True) + "\n")

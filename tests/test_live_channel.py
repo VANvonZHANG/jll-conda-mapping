@@ -2,7 +2,7 @@ import hashlib
 import json
 import unittest
 
-from mapping.live_channel import refresh_builds
+from mapping.live_channel import CHANNEL_READER_VERSION, refresh_channel
 from test_readers import demo_archive
 
 
@@ -13,6 +13,11 @@ def entry(version, archive):
         "labels": ["main"], "upload_time": f"2026-01-0{version}T00:00:00Z",
         "attrs": {"subdir": "linux-64", "build": "x_0", "depends": ["libfoo"]},
     }
+
+
+def refresh_builds(seeds, previous, fetch, *, full=False):
+    channel = {"reader_version": CHANNEL_READER_VERSION, "builds": previous}
+    return refresh_channel(seeds, channel, fetch, full=full, verify_archives=True)["builds"]
 
 
 class ChannelRefresh(unittest.TestCase):

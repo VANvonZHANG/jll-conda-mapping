@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       full:
-        description: Reread all selected source trees and inventories
+        description: Recheck Conda listings without fetching package payloads
         type: boolean
         default: false
 
@@ -39,6 +39,7 @@ jobs:
         id: snapshot
         env:
           FULL: ${{ inputs.full || github.event.schedule == '17 4 * * 0' }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           args=()
           if [[ "$FULL" == true ]]; then args+=(--full); fi

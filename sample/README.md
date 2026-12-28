@@ -1,6 +1,6 @@
 # Rebuild the sample inputs
 
-Run `pixi run --locked collect` from the repository root on Linux x86-64. This requires network access. Compare [inputs.json](inputs.json) with Git to detect changes. CI uses the checked-in metadata and synthetic archives without contacting the upstream registries during tests.
+Run `pixi run --locked collect --verify-archives` from the repository root on Linux x86-64. This requires network access. Compare [inputs.json](inputs.json) with Git to detect changes. CI uses the checked-in metadata and synthetic archives without contacting the upstream registries during tests.
 
 [pins.json](pins.json) lists the two input sets independently. The initial build selection follows the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/556d70a190715cfc7acd91ea2fba04fdc57617a1/pixi.lock) and adds a [zstd reference build](https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md). The sample covers selected builds only.
 

@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through E are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase F aims to reduce package downloads during collection.
+Phases A through E are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase F separates discovery from archive checks.
 
 ## A. First replay
 
@@ -44,7 +44,7 @@ Keep original locks. Separate candidates, file coverage, approvals, actual usabi
 
 ## F. Read metadata first
 
-Routine scans should read only metadata. Full archive checks should require an explicit request. Record why a listing was unavailable. A declared path alone cannot establish a link target, execute permissions or archive integrity. Existing online collectors still fetch full archives until F5 changes the defaults.
+[Routine scans](docs/refresh.md) use metadata and record unavailable listings. Full archive checks require an explicit request. A declared path alone cannot establish a link target, execute permissions or archive integrity.
 
 - [F1 · #31](https://github.com/VANvonZHANG/jll-conda-mapping/issues/31) Read Conda file lists with bounded HTTP ranges
 - [F2 · #32](https://github.com/VANvonZHANG/jll-conda-mapping/issues/32) Reuse file metadata by pinned archive digest

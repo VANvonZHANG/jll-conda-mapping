@@ -37,11 +37,20 @@ The candidate byte total uses the HTTP Content-Length for the first declared Jul
 
 ## Collect fresh metadata
 
-Run this optional command with network access and a fresh destination. It reads about 2.1 GB of Conda archives into memory in batches.
+Choose a fresh destination and a private metadata cache outside the checkout.
 
 ```sh
-pixi run --locked projects --collect fresh
-diff -ru projects fresh
+pixi run --locked projects --collect ../fresh --cache ../listing-cache
+pixi run --locked discovery 3373195b17beba7ccc1c82f00db9859e82f74c6b ../fresh/declarations.json --environment Deltares/Wflow.jl default
 ```
 
-The [pins](../projects/pins.json) identify each public Git commit and the Git blob IDs for Project.toml, Manifest.toml and pixi.lock. The collector verifies all three before parsing the locks. It reads exact package trees from Julia storage and requests size headers from GitHub releases. It checks the locked sizes and SHA-256 digests for Conda archives from conda-forge and julia-forge, including noarch packages. It retains only metadata and paths reachable from product declarations. No upstream software is installed or run. A failed archive check stops collection before the destination is written. Review any differences before replacing the snapshot.
+The [pins](../projects/pins.json) identify each public Git commit and Git blob IDs for Project.toml, Manifest.toml and pixi.lock. The collector verifies all three before parsing. It reuses JLL declarations only for the same name, UUID, version and tree. For other trees it reads [individual files](metadata.md). It stages the pins, lock identities and JLL results in `identities.json`, and path types or unchecked reasons in `declarations.json`. The discovery command compares supplied declarations against the checked-in environment. A missing listing cannot establish absence.
+
+## Rebuild the verified baseline
+
+```sh
+pixi run --locked projects --collect ../verified --verify-archives
+diff -u projects/report.json ../verified/report.json
+```
+
+This explicit operation reads about 2.1 GB of Conda archives into memory in batches. It checks locked sizes and SHA-256 digests before inspecting files from conda-forge and julia-forge, including noarch packages. It reads JLL source archives from Julia storage, checks project identities and requests size headers from GitHub releases. A failed archive check stops collection before staging. It retains only metadata and paths reachable from product declarations. No upstream software is installed or run.

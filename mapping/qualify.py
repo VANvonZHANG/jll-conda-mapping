@@ -112,7 +112,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--collect", type=Path, metavar="NEW_DIRECTORY",
                         help="Download pinned inputs and stage new observations")
+    parser.add_argument("--verify-archives", action="store_true", help="Allow full reads for library inspection")
     args = parser.parse_args()
+    if bool(args.collect) != args.verify_archives:
+        parser.error("Use --collect and --verify-archives together for a new measurement")
     reports = collect() if args.collect else read_json("qualification/reports.json")
     evidence = replay(reports)
     if args.collect:

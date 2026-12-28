@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 E 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。F 阶段将减少采集时的软件包下载量。
+A 至 E 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。F 阶段将候选发现与归档检查分开。
 
 ## A. 首次重放
 
@@ -44,7 +44,7 @@ A 至 E 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 
 ## F. 优先读取元数据
 
-目标是让常规扫描只读取元数据，按需显式选择完整归档检查。读取不到清单时，记录未检查的原因。清单中的路径不能单独证明链接目标、执行权限或整包完整性。F5 切换默认行为之前，现有在线采集仍会下载完整归档。
+[常规扫描](docs/refresh.md)只读取元数据，记录未取得的清单。完整归档检查需要显式选择。清单中的路径不能单独证明链接目标、执行权限或整包完整性。
 
 - [F1 · #31](https://github.com/VANvonZHANG/jll-conda-mapping/issues/31) 通过 HTTP 分段请求读取 Conda 文件清单
 - [F2 · #32](https://github.com/VANvonZHANG/jll-conda-mapping/issues/32) 按锁定的归档摘要复用文件元数据
