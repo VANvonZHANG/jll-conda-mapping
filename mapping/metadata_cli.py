@@ -5,12 +5,14 @@ import json
 from pathlib import Path
 
 from .metadata import Listing, inspect_build
+from .metadata_cache import lookup
 from .project_locks import locked_build
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sha256", help="Full build digest from projects/inputs.json")
+    parser.add_argument("--cache", type=Path, metavar="DIR", help="Reuse declared paths by locked digest")
     args = parser.parse_args()
     builds = json.loads(Path("projects/inputs.json").read_text())["builds"]
     if args.sha256 not in builds:
@@ -23,10 +25,14 @@ def main():
     except (KeyError, TypeError, ValueError) as error:
         parser.error(f"Invalid pinned build ({error})")
 
-    result = inspect_build(build)
+    try:
+        result, hit = lookup(build, args.cache, inspect=inspect_build)
+    except OSError as error:
+        parser.error(f"Cannot access metadata cache ({error})")
     report = {
         "expected_build": build,
         "archive_verification": "unchecked",
+        "cache_hit": hit,
         "requests": result.requests,
         "body_bytes": result.body_bytes,
     }

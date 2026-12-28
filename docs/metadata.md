@@ -23,3 +23,9 @@ A [modern Conda archive](https://conda.org/learn/ceps/cep-0035/) separates the c
 `requests` counts range requests. `body_bytes` counts response body bytes read by the application. This excludes HTTP headers, TLS overhead and any unread data sent by a server that ignores a range. Neither field measures end-user savings.
 
 This command is opt-in. [Project collection](projects.md) and [scheduled refresh](refresh.md) still use complete archives for verified file inventories. The [roadmap](../ROADMAP.md) tracks the change to routine scans.
+
+## Reuse a listing
+
+Append `--cache DIR` to the command to share a local metadata directory on Linux. Choose a private directory outside the checkout. The default uses no cache. A successful second read reports `cache_hit: true` with zero requests and response bytes. The expected archive digest still comes from the lock.
+
+The reader stores only the pinned identity, path types, reader version and record checksum. It serializes concurrent misses for the same digest, then replaces the record atomically. Unchecked results are retried. An empty listing can be reused. A changed identity, corrupt entry or new reader version causes a fresh lookup. The checksum detects damage. It cannot authenticate the writer or verify the archive.
