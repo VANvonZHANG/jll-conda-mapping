@@ -8,36 +8,36 @@ These are planned units. Each has one issue and one pull request with tests. Che
 
 Reproduce the same JSON for fixed inputs. Distinguish matches, misses, and unknown variants.
 
-- A1+A2 Define the candidate format and run schema tests with Pixi
-- A3+A4 Read pinned JLL requirements and conda-forge file ownership
-- A5+A6 Generate and replay the first product matches
+- [A1+A2 · #1](https://github.com/VANvonZHANG/jll-conda-mapping/issues/1) Define the candidate format and run schema tests with Pixi
+- [A3+A4 · #2](https://github.com/VANvonZHANG/jll-conda-mapping/issues/2) Read pinned JLL requirements and conda-forge file ownership
+- [A5+A6 · #3](https://github.com/VANvonZHANG/jll-conda-mapping/issues/3) Generate and replay the first product matches
 
 ## B. Coverage
 
 Report registered and applicable JLLs, candidates, full file coverage, and pending work. Disclose unscanned versions and measure the cost of a full scan.
 
-- B1+B2 Enumerate registered JLLs and parse declaration variants
-- B3+B4 Index product owners and represent split providers
-- B5+B6 Publish both JSON views and report coverage
+- [B1+B2 · #4](https://github.com/VANvonZHANG/jll-conda-mapping/issues/4) Enumerate registered JLLs and parse declaration variants
+- [B3+B4 · #5](https://github.com/VANvonZHANG/jll-conda-mapping/issues/5) Index product owners and represent split providers
+- [B5+B6 · #6](https://github.com/VANvonZHANG/jll-conda-mapping/issues/6) Publish both JSON views and report coverage
 
 ## C. Maintenance
 
 Discover new builds daily. Retry interrupted runs without duplicates. Keep the last complete result on failure and skip unchanged commits.
 
-- C1+C6 Recompute changes and recover interrupted updates
-- C3 Apply scoped TOML corrections with provenance
-- C2+C4+C5 Check daily and commit consistent changes only
+- [C1+C6 · #7](https://github.com/VANvonZHANG/jll-conda-mapping/issues/7) Recompute changes and recover interrupted updates
+- [C3 · #8](https://github.com/VANvonZHANG/jll-conda-mapping/issues/8) Apply scoped TOML corrections with provenance
+- [C2+C4+C5 · #9](https://github.com/VANvonZHANG/jll-conda-mapping/issues/9) Check daily and commit consistent changes only
 
 ## D. Compatibility evidence
 
 Trace each approval to scoped evidence. Preserve failures and apply known revocations even when reading older data.
 
-- D1+D4 Record scoped evidence and counterexamples
-- D2+D3 Check interfaces and dependencies against prior evidence
-- D5+D6 Review approvals, verify sources and enforce revocations
+- [D1+D4 · #10](https://github.com/VANvonZHANG/jll-conda-mapping/issues/10) Record scoped evidence and counterexamples
+- [D2+D3 · #11](https://github.com/VANvonZHANG/jll-conda-mapping/issues/11) Check interfaces and dependencies against prior evidence
+- [D5+D6 · #12](https://github.com/VANvonZHANG/jll-conda-mapping/issues/12) Review approvals, verify sources and enforce revocations
 
 ## E. Project checks
 
 Keep original locks. Separate candidates, file coverage, approvals, actual usability, and unchecked cases. Report potential archive sizes separately from measured savings.
 
-- E Replay public lockfiles and report actual coverage
+- [E · #13](https://github.com/VANvonZHANG/jll-conda-mapping/issues/13) Replay public lockfiles and report actual coverage
