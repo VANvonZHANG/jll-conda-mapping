@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 D 阶段已合入主分支。当前版本包含 E 阶段的[真实项目复查](docs/projects.md)。五个项目按原始锁文件逐环境重放。批准和运行验证仍待完成。
+A 至 E 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。F 阶段将减少采集时的软件包下载量。
 
 ## A. 首次重放
 
@@ -41,3 +41,14 @@ A 至 D 阶段已合入主分支。当前版本包含 E 阶段的[真实项目�
 保持原始锁文件，分列候选、文件覆盖、批准、实际可用和未检查的情况。候选归档大小和实测节省分开报告。
 
 - [E · #13](https://github.com/VANvonZHANG/jll-conda-mapping/issues/13) 重放公开锁文件并报告实际覆盖情况
+
+## F. 优先读取元数据
+
+目标是让常规扫描只读取元数据，按需显式选择完整归档检查。读取不到清单时，记录未检查的原因。清单中的路径不能单独证明链接目标、执行权限或整包完整性。F5 切换默认行为之前，现有在线采集仍会下载完整归档。
+
+- [F1 · #31](https://github.com/VANvonZHANG/jll-conda-mapping/issues/31) 通过 HTTP 分段请求读取 Conda 文件清单
+- [F2 · #32](https://github.com/VANvonZHANG/jll-conda-mapping/issues/32) 按锁定的归档摘要复用文件元数据
+- [F3 · #33](https://github.com/VANvonZHANG/jll-conda-mapping/issues/33) 按需读取固定版本的 Julia 产品声明
+- [F4 · #34](https://github.com/VANvonZHANG/jll-conda-mapping/issues/34) 区分清单声明、文件验证、二进制检查和运行证据
+- [F5 · #35](https://github.com/VANvonZHANG/jll-conda-mapping/issues/35) 常规扫描只读元数据，按需显式读取完整归档
+- [F6 · #36](https://github.com/VANvonZHANG/jll-conda-mapping/issues/36) 对照五个固定项目的覆盖情况和传输量
