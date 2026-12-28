@@ -15,6 +15,9 @@ pixi run --locked qualify --collect ../comparison
 
 This is an explicit network operation, separate from scheduled collection.
 The [plan](../qualification/plan.json) selects releases in the [frozen sample](../sample/inputs.json).
+Each library pin is the digest of its complete native report, including the
+resolved path, file digest and symbol lists. A changed native baseline requires
+separate review. An empty callable baseline cannot pass.
 The reader checks the pinned wrapper's artifact tree, both archive digests,
 the provider link chain and file identities. It opens a temporary library file
 for readelf and never loads it. Only JSON metadata remains. Review the new

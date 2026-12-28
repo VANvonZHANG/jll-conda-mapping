@@ -45,6 +45,17 @@ class Comparisons(unittest.TestCase):
         self.assertEqual(assess(scopes[0], updated, checks)["status"], "Incompatible")
         self.assertEqual(assess(scopes[1], updated, checks)["status"], "Verified")
 
+    def test_swapped_native_file_or_empty_callable_baseline_cannot_pass(self):
+        for product, key, value in [("libiconv", "path", "lib/libcharset.so.1.0.0"),
+                                    ("libzstd", "functions", [])]:
+            scope = next(scope for (_, _, name), scope in self.scopes.items() if name == product)
+            native = self.reports["pairs"][digest(scope)]["native"]
+            original = native[key]
+            native[key] = value
+            with self.subTest(product=product), self.assertRaisesRegex(ValueError, "baseline"):
+                replay(self.reports)
+            native[key] = original
+
     def test_wrong_baseline_or_missing_report_stops_replay(self):
         key = next(iter(self.reports["pairs"]))
         self.reports["pairs"][key]["native"]["sha256"] = "a" * 64

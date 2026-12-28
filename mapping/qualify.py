@@ -81,9 +81,12 @@ def replay(reports):
     jobs = list(selections())
     if {digest(scope) for scope, *_ in jobs} != reports["pairs"].keys():
         raise ValueError("Reports do not match the selected comparisons")
-    for scope, _, item, _, plan in jobs:
+    for scope, _, item, product, plan in jobs:
         report = reports["pairs"][digest(scope)]
-        if any(report["native"][key] != plan["native"][key] for key in ("url", "sha256")):
+        native = report["native"]
+        if (not native["functions"] or native["soname"] != product.get("soname", native["soname"])
+                or digest(native) != plan["native"]["libraries"][product["name"]]
+                or any(native[key] != plan["native"][key] for key in ("url", "sha256"))):
             raise ValueError("Report covers a different native baseline")
         chain = resolve(scope["products"][0]["provider_path"], item["files"])
         if not chain or chain[-1] != report["provider"]["path"]:
