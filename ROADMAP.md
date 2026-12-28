@@ -46,6 +46,8 @@ Keep original locks. Separate candidates, file coverage, approvals, actual usabi
 
 [Routine scans](docs/refresh.md) use metadata and record unavailable listings. Full archive checks require an explicit request. A declared path alone cannot establish a link target, execute permissions or archive integrity.
 
+[Replay the comparison](docs/comparison.md) to check transfer counts and ownership across the six environments.
+
 - [F1 · #31](https://github.com/VANvonZHANG/jll-conda-mapping/issues/31) Read Conda file lists with bounded HTTP ranges
 - [F2 · #32](https://github.com/VANvonZHANG/jll-conda-mapping/issues/32) Reuse file metadata by pinned archive digest
 - [F3 · #33](https://github.com/VANvonZHANG/jll-conda-mapping/issues/33) Read pinned Julia declarations selectively

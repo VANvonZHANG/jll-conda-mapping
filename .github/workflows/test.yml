@@ -23,6 +23,7 @@ jobs:
       - run: git diff --exit-code -- mappings/v1
       - run: pixi run --locked qualify
       - run: pixi run --locked projects
+      - run: pixi run --locked compare-projects
       - name: Verify a signed review inventory against its mapping commit
         env:
           REVIEW_POLICY: ${{ vars.REVIEW_POLICY }}

@@ -46,6 +46,8 @@ A 至 E 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 
 [常规扫描](docs/refresh.md)只读取元数据，记录未取得的清单。完整归档检查需要显式选择。清单中的路径不能单独证明链接目标、执行权限或整包完整性。
 
+可[重放对照结果](docs/comparison.md)，核对六个环境中的传输量和产品归属。
+
 - [F1 · #31](https://github.com/VANvonZHANG/jll-conda-mapping/issues/31) 通过 HTTP 分段请求读取 Conda 文件清单
 - [F2 · #32](https://github.com/VANvonZHANG/jll-conda-mapping/issues/32) 按锁定的归档摘要复用文件元数据
 - [F3 · #33](https://github.com/VANvonZHANG/jll-conda-mapping/issues/33) 按需读取固定版本的 Julia 产品声明
