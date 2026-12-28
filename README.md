@@ -24,6 +24,8 @@ The [metadata comparison](docs/comparison.md) found all 162 first-path ownership
 
 The [Conda census](docs/conda-census.md) counts 844,318 listed archives in conda-forge’s main `linux-64` index. The [selection](docs/conda-census.md#select-builds) narrows this to 108,867 archives without reading package manifests. The verified file inventory still covers the sampled builds.
 
+[Discovery](docs/discovery-refresh.md) has read 16 modern manifests from a 32-archive batch. The [historical batch](docs/historical-batches.md) adds four older manifests separately. The 20 legacy archives across both batches received no requests. [Query owners](docs/providers.md) offline. The scheduled scope and approvals are unchanged.
+
 ## Replay the mappings
 
 On Linux x86-64, run these commands from the repository root with Pixi, GNU readelf and a C compiler installed.

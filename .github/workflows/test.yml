@@ -30,6 +30,7 @@ jobs:
       - run: pixi run --locked manifest-batch
       - run: pixi run --locked providers
       - run: pixi run --locked discovery-refresh
+      - run: pixi run --locked history-batch
       - name: Verify a signed review inventory against its mapping commit
         env:
           REVIEW_POLICY: ${{ vars.REVIEW_POLICY }}
