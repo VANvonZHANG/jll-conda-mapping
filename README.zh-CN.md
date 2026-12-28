@@ -8,7 +8,21 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 ## 进度与范围
 
-仓库已提供[候选格式](schema/candidates-v1.json)和测试。在 Linux x86-64 上运行 `pixi run --locked test` 可检查有效和无效记录。A 阶段将生成一小批可重放的 JSON 样例。扩大覆盖范围、每日更新和兼容性审核均在计划中。
+[首批样例](sample/candidates.json)包含 6 个 JLL 和 7 个 conda-forge 构建。其中 5 个 JLL 至少有一个候选构建覆盖全部声明产品。HDF5 缺少选择变体的条件，结果仍为未知。扩大覆盖范围、每日更新和兼容性审核均在计划中。
+
+## 重放样例
+
+在安装了 Pixi 的 Linux x86-64 上，从仓库根目录运行以下命令。
+
+```sh
+pixi run --locked test
+pixi run --locked generate
+git diff --exit-code -- sample/candidates.json
+```
+
+环境准备好后，重放只用[本地元数据](sample/inputs.json)。在干净的工作区中，最后一条命令不会显示差异。在线更新输入请参阅[采集说明](sample/README.md)，字段定义见 [JSON Schema](schema/candidates-v1.json)。
+
+## 如何解读匹配结果
 
 候选表示找到了可能的提供者。即使文件齐全，接口和运行时兼容性仍需验证。复用前，使用方还要核对具体构建、适用证据、批准记录和本机环境。本项目不安装软件，也不更改环境。
 

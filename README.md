@@ -8,7 +8,21 @@ For example, the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/5
 
 ## Status and scope
 
-The [candidate schema](schema/candidates-v1.json) and tests are available. Run `pixi run --locked test` on Linux x86-64 to check valid and invalid records. Phase A will produce a small, replayable JSON sample. Full coverage, daily updates, and compatibility reviews are planned.
+The [first sample](sample/candidates.json) covers six JLLs and seven conda-forge builds. Five JLLs have at least one candidate with complete product coverage. HDF5 remains unresolved because the target lacks variant selectors. Full coverage, daily updates, and compatibility reviews are planned.
+
+## Replay the sample
+
+On Linux x86-64, run these commands from the repository root with Pixi installed.
+
+```sh
+pixi run --locked test
+pixi run --locked generate
+git diff --exit-code -- sample/candidates.json
+```
+
+After environment setup, replay uses only [local metadata](sample/inputs.json). A clean checkout produces no diff. See the [collection instructions](sample/README.md) to refresh inputs online and the [JSON Schema](schema/candidates-v1.json) for field definitions.
+
+## Interpret a match
 
 A candidate identifies a possible provider. Even complete file coverage leaves interface and runtime compatibility open. Consumers must check the exact builds, applicable evidence, approvals, and local environment before reuse. This project does not install software or change environments.
 
