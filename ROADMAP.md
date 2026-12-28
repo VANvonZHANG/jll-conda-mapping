@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through C are on the default branch. This revision includes [scoped evidence and counterexamples](docs/evidence.md) and [interface and dependency checks](docs/qualification.md) from phase D. Phase E remains planned.
+Phases A through C are on the default branch. This revision includes [scoped evidence and counterexamples](docs/evidence.md), [interface and dependency checks](docs/qualification.md) and [signed reviews with offline revocation checks](docs/reviews.md) from phase D. Phase E remains planned.
 
 ## A. First replay
 

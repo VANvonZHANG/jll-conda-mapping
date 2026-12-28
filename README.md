@@ -14,14 +14,17 @@ The [online refresh](docs/refresh.md) checks the latest stable release of each J
 
 [Compatibility evidence](docs/evidence.md) covers exact releases, builds and product combinations. Runtime evidence also identifies the Julia build, environment, caller and workload. Passing a check confers no approval. Replay the [Zstd and Libiconv comparisons](docs/qualification.md) offline.
 
+[Signed review inventories](docs/reviews.md) track approvals and revocations separately. This revision has no official reviewer keys or approvals. Known revocations still apply when reading older mapping commits.
+
 ## Replay the mappings
 
-On Linux x86-64, run these commands from the repository root with Pixi installed.
+On Linux x86-64, run these commands from the repository root with Pixi, GNU readelf and a C compiler installed.
 
 ```sh
 pixi run --locked test
 pixi run --locked generate
 pixi run --locked views
+pixi run --locked qualify
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
