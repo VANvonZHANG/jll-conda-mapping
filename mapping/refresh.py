@@ -26,6 +26,20 @@ def next_general(previous, pins, revision, fetch):
     return {"general_commit": revision, "packages": packages}
 
 
+def check_scan(uuid, result, previous):
+    if "reason" in result:
+        raise ValueError(f"Failed scan for {uuid}: {result['reason']}")
+    failure = result["jll"].get("unresolved")
+    if failure in {"Invalid package archive", "Project identity differs from General",
+                   "Missing or invalid project identity", "Unsupported package metadata entry"}:
+        raise ValueError(f"{uuid}: {failure}")
+    prior = previous["scans"].get(uuid, {}).get("jll")
+    current = result["jll"]
+    if (prior and previous.get("reader_version") == READER_VERSION
+            and prior["source_tree"] == current["source_tree"] and prior != current):
+        raise ValueError(f"Contradictory metadata for immutable tree of {uuid}")
+
+
 def update_scans(general, previous, fetch, *, full=False):
     reusable = not full and previous.get("reader_version") == READER_VERSION
     kept, changed = {}, {}
@@ -41,17 +55,7 @@ def update_scans(general, previous, fetch, *, full=False):
 
     delta, _ = scan({**general, "packages": changed}, None, fetch)
     for uuid, result in delta["scans"].items():
-        if "reason" in result:
-            raise ValueError(f"Failed scan for {uuid}: {result['reason']}")
-        failure = result["jll"].get("unresolved")
-        if failure in {"Invalid package archive", "Project identity differs from General",
-                       "Missing or invalid project identity", "Unsupported package metadata entry"}:
-            raise ValueError(f"{uuid}: {failure}")
-        prior = previous["scans"].get(uuid, {}).get("jll")
-        current = result["jll"]
-        if (prior and previous.get("reader_version") == READER_VERSION
-                and prior["source_tree"] == current["source_tree"] and prior != current):
-            raise ValueError(f"Contradictory metadata for immutable tree of {uuid}")
+        check_scan(uuid, result, previous)
     return {**delta, "scans": {**kept, **delta["scans"]}}
 
 
