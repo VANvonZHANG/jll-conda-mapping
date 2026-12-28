@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-These are planned units. Each has one issue and one pull request with tests. Check the default branch for delivered work.
+Phase A is on the default branch. Phase B includes a [registry scan](docs/registry.md), [split-provider checks](docs/splits.md) and [static views](docs/queries.md) in this revision. Phases C through E remain planned.
 
 ## A. First replay
 

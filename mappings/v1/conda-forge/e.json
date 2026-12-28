@@ -1,0 +1,3537 @@
+{
+  "entries": {
+    "e025eaa5-66fc-5276-8162-323db2d8a800": {
+      "name": "biome_jll",
+      "record": {
+        "jll": {
+          "artifact": "biome",
+          "artifact_tree": "57f8e69c920ad2f39210abbfc63f0b00037cec91",
+          "declaration": "wrapper",
+          "name": "biome_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "biome",
+              "path": "bin/biome"
+            }
+          ],
+          "source_tree": "bae7f8f633fada596d9a95f0200b346fa031fdb4",
+          "source_url": "https://storage.julialang.net/package/e025eaa5-66fc-5276-8162-323db2d8a800/bae7f8f633fada596d9a95f0200b346fa031fdb4",
+          "uuid": "e025eaa5-66fc-5276-8162-323db2d8a800",
+          "version": "2.4.8+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "bae7f8f633fada596d9a95f0200b346fa031fdb4",
+      "state": "applicable",
+      "uuid": "e025eaa5-66fc-5276-8162-323db2d8a800",
+      "version": "2.4.8+0"
+    },
+    "e03d614a-b766-59b2-b90b-cbee90a02c36": {
+      "name": "SoapyMultiSDR_jll",
+      "record": {
+        "jll": {
+          "artifact": "SoapyMultiSDR",
+          "name": "SoapyMultiSDR_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "d056209f0169b0963ea1e1230f71af07fcd472e8",
+          "source_url": "https://storage.julialang.net/package/e03d614a-b766-59b2-b90b-cbee90a02c36/d056209f0169b0963ea1e1230f71af07fcd472e8",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e03d614a-b766-59b2-b90b-cbee90a02c36",
+          "version": "0.1.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "d056209f0169b0963ea1e1230f71af07fcd472e8",
+      "state": "pending",
+      "uuid": "e03d614a-b766-59b2-b90b-cbee90a02c36",
+      "version": "0.1.0+0"
+    },
+    "e0b8ae26-5307-5830-91fd-398402328850": {
+      "name": "Thrift_jll",
+      "record": {
+        "jll": {
+          "artifact": "Thrift",
+          "name": "Thrift_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "15f594a4100e5db63a4f55bb86296622a056bf37",
+          "source_url": "https://storage.julialang.net/package/e0b8ae26-5307-5830-91fd-398402328850/15f594a4100e5db63a4f55bb86296622a056bf37",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e0b8ae26-5307-5830-91fd-398402328850",
+          "version": "0.25.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "15f594a4100e5db63a4f55bb86296622a056bf37",
+      "state": "pending",
+      "uuid": "e0b8ae26-5307-5830-91fd-398402328850",
+      "version": "0.25.0+0"
+    },
+    "e10fc14b-37cd-5cbc-b289-ad01b12ebaad": {
+      "name": "ripgrep_jll",
+      "record": {
+        "jll": {
+          "artifact": "ripgrep",
+          "artifact_tree": "7dfdf111ee291b8ebedc90c44bfd83aeca58b975",
+          "declaration": "wrapper",
+          "name": "ripgrep_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "rg",
+              "path": "bin/rg"
+            }
+          ],
+          "source_tree": "cf82178a9c2488baf576478ae73af2f2d4fddc3c",
+          "source_url": "https://storage.julialang.net/package/e10fc14b-37cd-5cbc-b289-ad01b12ebaad/cf82178a9c2488baf576478ae73af2f2d4fddc3c",
+          "uuid": "e10fc14b-37cd-5cbc-b289-ad01b12ebaad",
+          "version": "15.2.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "cf82178a9c2488baf576478ae73af2f2d4fddc3c",
+      "state": "applicable",
+      "uuid": "e10fc14b-37cd-5cbc-b289-ad01b12ebaad",
+      "version": "15.2.0+0"
+    },
+    "e134572f-a0d5-539d-bddf-3cad8db41a82": {
+      "name": "FLINT_jll",
+      "record": {
+        "jll": {
+          "artifact": "FLINT",
+          "artifact_tree": "4721c8dc82a8db82b7dce345cbb796711be2abd0",
+          "declaration": "wrapper",
+          "name": "FLINT_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libflint",
+              "path": "lib/libflint.so",
+              "soname": "libflint.so.24"
+            }
+          ],
+          "source_tree": "f2601365b6f4d5053275e58380829117dab64fdc",
+          "source_url": "https://storage.julialang.net/package/e134572f-a0d5-539d-bddf-3cad8db41a82/f2601365b6f4d5053275e58380829117dab64fdc",
+          "uuid": "e134572f-a0d5-539d-bddf-3cad8db41a82",
+          "version": "301.600.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "f2601365b6f4d5053275e58380829117dab64fdc",
+      "state": "applicable",
+      "uuid": "e134572f-a0d5-539d-bddf-3cad8db41a82",
+      "version": "301.600.2+0"
+    },
+    "e13e37a3-0b6f-5aa5-ab01-71ef7757b774": {
+      "name": "NCH5deflate_jll",
+      "record": {
+        "jll": {
+          "artifact": "NCH5deflate",
+          "name": "NCH5deflate_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "4871bfa91c10bf82273e8dfd0a6cf0b347dcfe0b",
+          "source_url": "https://storage.julialang.net/package/e13e37a3-0b6f-5aa5-ab01-71ef7757b774/4871bfa91c10bf82273e8dfd0a6cf0b347dcfe0b",
+          "unresolved": "Unselected artifact variants: mpi",
+          "uuid": "e13e37a3-0b6f-5aa5-ab01-71ef7757b774",
+          "version": "401.1000.100+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: mpi",
+        "status": "Unknown"
+      },
+      "source_tree": "4871bfa91c10bf82273e8dfd0a6cf0b347dcfe0b",
+      "state": "pending",
+      "uuid": "e13e37a3-0b6f-5aa5-ab01-71ef7757b774",
+      "version": "401.1000.100+0"
+    },
+    "e1663226-ec2a-58f4-a67b-3f55d12a6125": {
+      "name": "AIE_LLVM_Toolchain_jll",
+      "record": {
+        "jll": {
+          "artifact": "AIE_LLVM_Toolchain",
+          "name": "AIE_LLVM_Toolchain_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "8d29680aa73524b8dd872fa79e3f854889e89e29",
+          "source_url": "https://storage.julialang.net/package/e1663226-ec2a-58f4-a67b-3f55d12a6125/8d29680aa73524b8dd872fa79e3f854889e89e29",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e1663226-ec2a-58f4-a67b-3f55d12a6125",
+          "version": "22.0.0+2"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "8d29680aa73524b8dd872fa79e3f854889e89e29",
+      "state": "pending",
+      "uuid": "e1663226-ec2a-58f4-a67b-3f55d12a6125",
+      "version": "22.0.0+2"
+    },
+    "e1736374-6498-5d90-ab12-e7e58ba27d07": {
+      "name": "bat_jll",
+      "record": {
+        "jll": {
+          "artifact": "bat",
+          "artifact_tree": "63129b52446af659047afbf44d88856eb75400eb",
+          "declaration": "wrapper",
+          "name": "bat_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "bat",
+              "path": "bin/bat"
+            }
+          ],
+          "source_tree": "a92f06b87a777e5860bf78b3fd956c8e03116f96",
+          "source_url": "https://storage.julialang.net/package/e1736374-6498-5d90-ab12-e7e58ba27d07/a92f06b87a777e5860bf78b3fd956c8e03116f96",
+          "uuid": "e1736374-6498-5d90-ab12-e7e58ba27d07",
+          "version": "13.0.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "a92f06b87a777e5860bf78b3fd956c8e03116f96",
+      "state": "applicable",
+      "uuid": "e1736374-6498-5d90-ab12-e7e58ba27d07",
+      "version": "13.0.0+0"
+    },
+    "e17ba711-985e-5301-87b6-b2cc5f087c5c": {
+      "name": "autossh_jll",
+      "record": {
+        "jll": {
+          "artifact": "autossh",
+          "artifact_tree": "f4355bd2e3a308720237af28487ab1c1d1a1fe0c",
+          "declaration": "wrapper",
+          "name": "autossh_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "autossh",
+              "path": "bin/autossh"
+            }
+          ],
+          "source_tree": "1779e4fdbcc9d70186c99b21f29d74baf8a10f8f",
+          "source_url": "https://storage.julialang.net/package/e17ba711-985e-5301-87b6-b2cc5f087c5c/1779e4fdbcc9d70186c99b21f29d74baf8a10f8f",
+          "uuid": "e17ba711-985e-5301-87b6-b2cc5f087c5c",
+          "version": "1.4.0+1"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "1779e4fdbcc9d70186c99b21f29d74baf8a10f8f",
+      "state": "applicable",
+      "uuid": "e17ba711-985e-5301-87b6-b2cc5f087c5c",
+      "version": "1.4.0+1"
+    },
+    "e1cfee01-1dc3-5dd5-a37d-16d5768a68f0": {
+      "name": "tree_sitter_zig_jll",
+      "record": {
+        "jll": {
+          "artifact": "tree_sitter_zig",
+          "artifact_tree": "d5db4e2790866fd1469489c053bfc9da5f73b3e4",
+          "declaration": "wrapper",
+          "name": "tree_sitter_zig_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libtreesitter_zig",
+              "path": "lib/libtreesitter_zig.so",
+              "soname": "libtreesitter_zig.so"
+            }
+          ],
+          "source_tree": "9b548d4119137b5939c5844d057179668435fa91",
+          "source_url": "https://storage.julialang.net/package/e1cfee01-1dc3-5dd5-a37d-16d5768a68f0/9b548d4119137b5939c5844d057179668435fa91",
+          "uuid": "e1cfee01-1dc3-5dd5-a37d-16d5768a68f0",
+          "version": "1.1.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "9b548d4119137b5939c5844d057179668435fa91",
+      "state": "applicable",
+      "uuid": "e1cfee01-1dc3-5dd5-a37d-16d5768a68f0",
+      "version": "1.1.2+0"
+    },
+    "e1d4ad0e-dc8b-5d2d-8155-e9a55b531f08": {
+      "name": "Clingo_jll",
+      "record": {
+        "jll": {
+          "artifact": "Clingo",
+          "name": "Clingo_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "28f5a346a394c3f71e9c23898ce9b265850247cb",
+          "source_url": "https://storage.julialang.net/package/e1d4ad0e-dc8b-5d2d-8155-e9a55b531f08/28f5a346a394c3f71e9c23898ce9b265850247cb",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e1d4ad0e-dc8b-5d2d-8155-e9a55b531f08",
+          "version": "5.8.2+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "28f5a346a394c3f71e9c23898ce9b265850247cb",
+      "state": "pending",
+      "uuid": "e1d4ad0e-dc8b-5d2d-8155-e9a55b531f08",
+      "version": "5.8.2+0"
+    },
+    "e2028600-4f28-5e5c-ab86-957950af6e0a": {
+      "name": "protozero_jll",
+      "record": {
+        "jll": {
+          "artifact": "protozero",
+          "artifact_tree": "1daa858e6cc56be1545eed9496ab7f82af741b4b",
+          "declaration": "wrapper",
+          "name": "protozero_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "file",
+              "name": "pbf_builder",
+              "path": "include/protozero/pbf_builder.hpp"
+            },
+            {
+              "kind": "file",
+              "name": "pbf_message",
+              "path": "include/protozero/pbf_message.hpp"
+            },
+            {
+              "kind": "file",
+              "name": "pbf_reader",
+              "path": "include/protozero/pbf_reader.hpp"
+            },
+            {
+              "kind": "file",
+              "name": "pbf_writer",
+              "path": "include/protozero/pbf_writer.hpp"
+            }
+          ],
+          "source_tree": "cd0c1c1397fc94d5689e83bb7a6c4aba9d76d1a2",
+          "source_url": "https://storage.julialang.net/package/e2028600-4f28-5e5c-ab86-957950af6e0a/cd0c1c1397fc94d5689e83bb7a6c4aba9d76d1a2",
+          "uuid": "e2028600-4f28-5e5c-ab86-957950af6e0a",
+          "version": "1.7.1+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "cd0c1c1397fc94d5689e83bb7a6c4aba9d76d1a2",
+      "state": "applicable",
+      "uuid": "e2028600-4f28-5e5c-ab86-957950af6e0a",
+      "version": "1.7.1+0"
+    },
+    "e202cb52-5471-567a-9cb0-0ca301e27810": {
+      "name": "Geant4_julia_jll",
+      "record": {
+        "jll": {
+          "artifact": "Geant4_julia",
+          "name": "Geant4_julia_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "0556bf9ad8e669a9518f91e14c21099db983127f",
+          "source_url": "https://storage.julialang.net/package/e202cb52-5471-567a-9cb0-0ca301e27810/0556bf9ad8e669a9518f91e14c21099db983127f",
+          "unresolved": "Unselected artifact variants: cxxstring_abi, julia_version",
+          "uuid": "e202cb52-5471-567a-9cb0-0ca301e27810",
+          "version": "0.5.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi, julia_version",
+        "status": "Unknown"
+      },
+      "source_tree": "0556bf9ad8e669a9518f91e14c21099db983127f",
+      "state": "pending",
+      "uuid": "e202cb52-5471-567a-9cb0-0ca301e27810",
+      "version": "0.5.0+0"
+    },
+    "e21ec000-9f72-519e-ba6d-10061e575a27": {
+      "name": "Antic_jll",
+      "record": {
+        "jll": {
+          "artifact": "Antic",
+          "artifact_tree": "8e54731e0e9aa1aa9e8aacecdd0686a514ff5528",
+          "declaration": "wrapper",
+          "name": "Antic_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libantic",
+              "path": "lib/libantic.so",
+              "soname": "libantic.so.0"
+            }
+          ],
+          "source_tree": "4b354e5ef3d0a235515bd1b27af9cee3fa1de62c",
+          "source_url": "https://storage.julialang.net/package/e21ec000-9f72-519e-ba6d-10061e575a27/4b354e5ef3d0a235515bd1b27af9cee3fa1de62c",
+          "uuid": "e21ec000-9f72-519e-ba6d-10061e575a27",
+          "version": "0.201.500+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "4b354e5ef3d0a235515bd1b27af9cee3fa1de62c",
+      "state": "applicable",
+      "uuid": "e21ec000-9f72-519e-ba6d-10061e575a27",
+      "version": "0.201.500+0"
+    },
+    "e275ce21-2bb6-5a50-939e-e917944b1aed": {
+      "name": "LoopTools_jll",
+      "record": {
+        "jll": {
+          "artifact": "LoopTools",
+          "name": "LoopTools_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "27c4fbdd5663ad9c49ca6fb250aa918b94594f29",
+          "source_url": "https://storage.julialang.net/package/e275ce21-2bb6-5a50-939e-e917944b1aed/27c4fbdd5663ad9c49ca6fb250aa918b94594f29",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e275ce21-2bb6-5a50-939e-e917944b1aed",
+          "version": "2.16.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "27c4fbdd5663ad9c49ca6fb250aa918b94594f29",
+      "state": "pending",
+      "uuid": "e275ce21-2bb6-5a50-939e-e917944b1aed",
+      "version": "2.16.0+0"
+    },
+    "e2b848fe-1ff7-5e39-bbba-9dad9f402efb": {
+      "name": "cfastcdr_jll",
+      "record": {
+        "jll": {
+          "artifact": "cfastcdr",
+          "name": "cfastcdr_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "6bb99032ccd3318a8c7fa9bebca8e17273aa2b6e",
+          "source_url": "https://storage.julialang.net/package/e2b848fe-1ff7-5e39-bbba-9dad9f402efb/6bb99032ccd3318a8c7fa9bebca8e17273aa2b6e",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e2b848fe-1ff7-5e39-bbba-9dad9f402efb",
+          "version": "1.0.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "6bb99032ccd3318a8c7fa9bebca8e17273aa2b6e",
+      "state": "pending",
+      "uuid": "e2b848fe-1ff7-5e39-bbba-9dad9f402efb",
+      "version": "1.0.0+0"
+    },
+    "e2ef1e04-4331-5370-a106-92245136390b": {
+      "name": "zbar_jll",
+      "record": {
+        "jll": {
+          "artifact": "zbar",
+          "name": "zbar_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "63771a115d4a24f55f4d49ef93986d77cc1b5e80",
+          "source_url": "https://storage.julialang.net/package/e2ef1e04-4331-5370-a106-92245136390b/63771a115d4a24f55f4d49ef93986d77cc1b5e80",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e2ef1e04-4331-5370-a106-92245136390b",
+          "version": "0.23.93+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "63771a115d4a24f55f4d49ef93986d77cc1b5e80",
+      "state": "pending",
+      "uuid": "e2ef1e04-4331-5370-a106-92245136390b",
+      "version": "0.23.93+0"
+    },
+    "e339f254-40e1-517e-839f-dc67f1dbd84e": {
+      "name": "USRPHardwareDriver_jll",
+      "record": {
+        "jll": {
+          "artifact": "USRPHardwareDriver",
+          "name": "USRPHardwareDriver_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "957d19bf5b28e12e4b9da9cd0df0228613a20282",
+          "source_url": "https://storage.julialang.net/package/e339f254-40e1-517e-839f-dc67f1dbd84e/957d19bf5b28e12e4b9da9cd0df0228613a20282",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e339f254-40e1-517e-839f-dc67f1dbd84e",
+          "version": "4.1.0+1"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "957d19bf5b28e12e4b9da9cd0df0228613a20282",
+      "state": "pending",
+      "uuid": "e339f254-40e1-517e-839f-dc67f1dbd84e",
+      "version": "4.1.0+1"
+    },
+    "e33a78d0-f292-5ffc-b300-72abe9b543c8": {
+      "name": "Hwloc_jll",
+      "record": {
+        "jll": {
+          "artifact": "Hwloc",
+          "artifact_tree": "426102145abad49378a5aa6c9d3c4555ae1c129f",
+          "declaration": "wrapper",
+          "name": "Hwloc_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libhwloc",
+              "path": "lib/libhwloc.so",
+              "soname": "libhwloc.so.15"
+            },
+            {
+              "kind": "executable",
+              "name": "lstopo_no_graphics",
+              "path": "bin/lstopo-no-graphics"
+            }
+          ],
+          "source_tree": "932a629d1aaabb9d904f50d105bb3463b49adb1d",
+          "source_url": "https://storage.julialang.net/package/e33a78d0-f292-5ffc-b300-72abe9b543c8/932a629d1aaabb9d904f50d105bb3463b49adb1d",
+          "uuid": "e33a78d0-f292-5ffc-b300-72abe9b543c8",
+          "version": "2.16.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "932a629d1aaabb9d904f50d105bb3463b49adb1d",
+      "state": "applicable",
+      "uuid": "e33a78d0-f292-5ffc-b300-72abe9b543c8",
+      "version": "2.16.0+0"
+    },
+    "e3611c10-6a58-5a41-9d67-bb33baa44221": {
+      "name": "elmerfem_jll",
+      "record": {
+        "jll": {
+          "artifact": "elmerfem",
+          "name": "elmerfem_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "54915301d2e8638b67b58e86baaf95890aa67333",
+          "source_url": "https://storage.julialang.net/package/e3611c10-6a58-5a41-9d67-bb33baa44221/54915301d2e8638b67b58e86baaf95890aa67333",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e3611c10-6a58-5a41-9d67-bb33baa44221",
+          "version": "9.0.20231229+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "54915301d2e8638b67b58e86baaf95890aa67333",
+      "state": "pending",
+      "uuid": "e3611c10-6a58-5a41-9d67-bb33baa44221",
+      "version": "9.0.20231229+0"
+    },
+    "e37b5aa0-c611-5f0f-83fb-aee446c0b77e": {
+      "name": "qr_mumps_jll",
+      "record": {
+        "jll": {
+          "artifact": "qr_mumps",
+          "name": "qr_mumps_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "875f1858b94ba19ae0b3b571525a3114ecbb3413",
+          "source_url": "https://storage.julialang.net/package/e37b5aa0-c611-5f0f-83fb-aee446c0b77e/875f1858b94ba19ae0b3b571525a3114ecbb3413",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e37b5aa0-c611-5f0f-83fb-aee446c0b77e",
+          "version": "3.1.1+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "875f1858b94ba19ae0b3b571525a3114ecbb3413",
+      "state": "pending",
+      "uuid": "e37b5aa0-c611-5f0f-83fb-aee446c0b77e",
+      "version": "3.1.1+0"
+    },
+    "e37daf67-58a4-590a-8e99-b0245dd2ffc5": {
+      "name": "LibGit2_jll",
+      "record": {
+        "jll": {
+          "artifact": "LibGit2",
+          "name": "LibGit2_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "789731c65be1b27eb19890122825f674ae7360c3",
+          "source_url": "https://storage.julialang.net/package/e37daf67-58a4-590a-8e99-b0245dd2ffc5/789731c65be1b27eb19890122825f674ae7360c3",
+          "unresolved": "Unselected artifact variants: sanitize",
+          "uuid": "e37daf67-58a4-590a-8e99-b0245dd2ffc5",
+          "version": "1.9.8+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: sanitize",
+        "status": "Unknown"
+      },
+      "source_tree": "789731c65be1b27eb19890122825f674ae7360c3",
+      "state": "pending",
+      "uuid": "e37daf67-58a4-590a-8e99-b0245dd2ffc5",
+      "version": "1.9.8+0"
+    },
+    "e37ece41-9fd1-531e-a59d-eaff7bdd049d": {
+      "name": "tok_jll",
+      "record": {
+        "jll": {
+          "artifact": "tok",
+          "artifact_tree": "175402a2f484ea9817a736da3adefdf9087827fc",
+          "declaration": "wrapper",
+          "name": "tok_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libtokengine",
+              "path": "lib/libtokengine.so",
+              "soname": "libtokengine.so"
+            }
+          ],
+          "source_tree": "ea7a342f5d09eab7b5b656db83710ec77121f526",
+          "source_url": "https://storage.julialang.net/package/e37ece41-9fd1-531e-a59d-eaff7bdd049d/ea7a342f5d09eab7b5b656db83710ec77121f526",
+          "uuid": "e37ece41-9fd1-531e-a59d-eaff7bdd049d",
+          "version": "1.0.4+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "ea7a342f5d09eab7b5b656db83710ec77121f526",
+      "state": "applicable",
+      "uuid": "e37ece41-9fd1-531e-a59d-eaff7bdd049d",
+      "version": "1.0.4+0"
+    },
+    "e3ad0b27-b140-5312-a56e-059adfc55eb4": {
+      "name": "StarPU_jll",
+      "record": {
+        "jll": {
+          "artifact": "StarPU",
+          "name": "StarPU_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "0ec896ec2abc07df832c2f1c59d012585c9ec6f5",
+          "source_url": "https://storage.julialang.net/package/e3ad0b27-b140-5312-a56e-059adfc55eb4/0ec896ec2abc07df832c2f1c59d012585c9ec6f5",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e3ad0b27-b140-5312-a56e-059adfc55eb4",
+          "version": "1.3.9+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "0ec896ec2abc07df832c2f1c59d012585c9ec6f5",
+      "state": "pending",
+      "uuid": "e3ad0b27-b140-5312-a56e-059adfc55eb4",
+      "version": "1.3.9+0"
+    },
+    "e3ba5bb7-5aef-5326-9a13-9617383dcacb": {
+      "name": "AMGCL_C_jll",
+      "record": {
+        "jll": {
+          "artifact": "AMGCL_C",
+          "name": "AMGCL_C_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "6eff6965b147a39378adf0c5b2b5ecbd855fb124",
+          "source_url": "https://storage.julialang.net/package/e3ba5bb7-5aef-5326-9a13-9617383dcacb/6eff6965b147a39378adf0c5b2b5ecbd855fb124",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e3ba5bb7-5aef-5326-9a13-9617383dcacb",
+          "version": "0.3.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "6eff6965b147a39378adf0c5b2b5ecbd855fb124",
+      "state": "pending",
+      "uuid": "e3ba5bb7-5aef-5326-9a13-9617383dcacb",
+      "version": "0.3.0+0"
+    },
+    "e3d30ef0-22f3-5ccc-b703-2e063d8d1f30": {
+      "name": "libidn2_jll",
+      "record": {
+        "jll": {
+          "artifact": "libidn2",
+          "artifact_tree": "3fb57bf25bc0c133e7f2742a38a04ee135b39a1c",
+          "declaration": "wrapper",
+          "name": "libidn2_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libidn2",
+              "path": "lib/libidn2.so",
+              "soname": "libidn2.so.0"
+            },
+            {
+              "kind": "executable",
+              "name": "idn2",
+              "path": "bin/idn2"
+            }
+          ],
+          "source_tree": "ebaf4089a5cb5796599e63fb98ac9dfd511f99de",
+          "source_url": "https://storage.julialang.net/package/e3d30ef0-22f3-5ccc-b703-2e063d8d1f30/ebaf4089a5cb5796599e63fb98ac9dfd511f99de",
+          "uuid": "e3d30ef0-22f3-5ccc-b703-2e063d8d1f30",
+          "version": "2.3.8+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "ebaf4089a5cb5796599e63fb98ac9dfd511f99de",
+      "state": "applicable",
+      "uuid": "e3d30ef0-22f3-5ccc-b703-2e063d8d1f30",
+      "version": "2.3.8+0"
+    },
+    "e3ef64f0-f261-50ad-b884-29c8a26457f8": {
+      "name": "libjlnode_jll",
+      "record": {
+        "jll": {
+          "artifact": "libjlnode",
+          "name": "libjlnode_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "d1f61668224ee096f11102ca7b790473cfb95ac0",
+          "source_url": "https://storage.julialang.net/package/e3ef64f0-f261-50ad-b884-29c8a26457f8/d1f61668224ee096f11102ca7b790473cfb95ac0",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e3ef64f0-f261-50ad-b884-29c8a26457f8",
+          "version": "18.0.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "d1f61668224ee096f11102ca7b790473cfb95ac0",
+      "state": "pending",
+      "uuid": "e3ef64f0-f261-50ad-b884-29c8a26457f8",
+      "version": "18.0.0+0"
+    },
+    "e40003b6-db6d-53ac-8f97-1b9d6a4db741": {
+      "name": "NRLMSIS_jll",
+      "record": {
+        "jll": {
+          "artifact": "NRLMSIS",
+          "name": "NRLMSIS_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "6bcdac7fe1ea26093ce267a428be8844953cb6fd",
+          "source_url": "https://storage.julialang.net/package/e40003b6-db6d-53ac-8f97-1b9d6a4db741/6bcdac7fe1ea26093ce267a428be8844953cb6fd",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e40003b6-db6d-53ac-8f97-1b9d6a4db741",
+          "version": "2.1.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "6bcdac7fe1ea26093ce267a428be8844953cb6fd",
+      "state": "pending",
+      "uuid": "e40003b6-db6d-53ac-8f97-1b9d6a4db741",
+      "version": "2.1.0+0"
+    },
+    "e4326e8b-370f-5d90-bbd6-f077a22d5a69": {
+      "name": "ginkgo_jll",
+      "record": {
+        "jll": {
+          "artifact": "ginkgo",
+          "name": "ginkgo_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "5d06343b21f6db2467dcb5517d28bab22c59b287",
+          "source_url": "https://storage.julialang.net/package/e4326e8b-370f-5d90-bbd6-f077a22d5a69/5d06343b21f6db2467dcb5517d28bab22c59b287",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e4326e8b-370f-5d90-bbd6-f077a22d5a69",
+          "version": "1.6.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "5d06343b21f6db2467dcb5517d28bab22c59b287",
+      "state": "pending",
+      "uuid": "e4326e8b-370f-5d90-bbd6-f077a22d5a69",
+      "version": "1.6.0+0"
+    },
+    "e478675d-f996-546e-baa1-da59d9de2062": {
+      "name": "SARSOP_jll",
+      "record": {
+        "jll": {
+          "artifact": "SARSOP",
+          "name": "SARSOP_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "8b3b6abc098d2feb206e5c2fc59fd88b890acc4a",
+          "source_url": "https://storage.julialang.net/package/e478675d-f996-546e-baa1-da59d9de2062/8b3b6abc098d2feb206e5c2fc59fd88b890acc4a",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e478675d-f996-546e-baa1-da59d9de2062",
+          "version": "0.96.1+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "8b3b6abc098d2feb206e5c2fc59fd88b890acc4a",
+      "state": "pending",
+      "uuid": "e478675d-f996-546e-baa1-da59d9de2062",
+      "version": "0.96.1+0"
+    },
+    "e47b3055-b30e-52b1-9cd4-aea7f6c39f40": {
+      "name": "blis32_jll",
+      "record": {
+        "jll": {
+          "artifact": "blis32",
+          "artifact_tree": "d39ef7fbc233b161fda1b472a8d4fc21862ca6f2",
+          "declaration": "wrapper",
+          "name": "blis32_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "blis32",
+              "path": "lib/libblis32.so",
+              "soname": "libblis32.so"
+            }
+          ],
+          "source_tree": "c1f4f5b160edd7a669c09828b2715784b9b8e8be",
+          "source_url": "https://storage.julialang.net/package/e47b3055-b30e-52b1-9cd4-aea7f6c39f40/c1f4f5b160edd7a669c09828b2715784b9b8e8be",
+          "uuid": "e47b3055-b30e-52b1-9cd4-aea7f6c39f40",
+          "version": "2.0.0+2"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "c1f4f5b160edd7a669c09828b2715784b9b8e8be",
+      "state": "applicable",
+      "uuid": "e47b3055-b30e-52b1-9cd4-aea7f6c39f40",
+      "version": "2.0.0+2"
+    },
+    "e49eef03-c325-580d-b9c2-ffdb035fe7b1": {
+      "name": "Gama_jll",
+      "record": {
+        "jll": {
+          "artifact": "Gama",
+          "name": "Gama_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "1fc58c126d45378a89a6dce64e9c65771119ee14",
+          "source_url": "https://storage.julialang.net/package/e49eef03-c325-580d-b9c2-ffdb035fe7b1/1fc58c126d45378a89a6dce64e9c65771119ee14",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e49eef03-c325-580d-b9c2-ffdb035fe7b1",
+          "version": "2.16.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "1fc58c126d45378a89a6dce64e9c65771119ee14",
+      "state": "pending",
+      "uuid": "e49eef03-c325-580d-b9c2-ffdb035fe7b1",
+      "version": "2.16.0+0"
+    },
+    "e4aecf45-a397-53cc-864f-87db395e0248": {
+      "name": "Qt5QuickControls_jll",
+      "record": {
+        "jll": {
+          "artifact": "Qt5QuickControls",
+          "name": "Qt5QuickControls_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "181a542a656dd17cb259adecb2e03214e3081f19",
+          "source_url": "https://storage.julialang.net/package/e4aecf45-a397-53cc-864f-87db395e0248/181a542a656dd17cb259adecb2e03214e3081f19",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e4aecf45-a397-53cc-864f-87db395e0248",
+          "version": "5.15.3+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "181a542a656dd17cb259adecb2e03214e3081f19",
+      "state": "pending",
+      "uuid": "e4aecf45-a397-53cc-864f-87db395e0248",
+      "version": "5.15.3+0"
+    },
+    "e4d6e05a-3816-5255-9332-8392038f2e0f": {
+      "name": "libgsd_jll",
+      "record": {
+        "jll": {
+          "artifact": "libgsd",
+          "artifact_tree": "eecc389e7c1bc4804541c9a653a01d130f3c3cb2",
+          "declaration": "wrapper",
+          "name": "libgsd_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "file",
+              "name": "gsd_h",
+              "path": "include/gsd.h"
+            },
+            {
+              "kind": "library",
+              "name": "libgsd",
+              "path": "lib/libgsd.so",
+              "soname": "libgsd.so"
+            }
+          ],
+          "source_tree": "3cd62b8011401b8082243e7ebc84c2d90a87b68b",
+          "source_url": "https://storage.julialang.net/package/e4d6e05a-3816-5255-9332-8392038f2e0f/3cd62b8011401b8082243e7ebc84c2d90a87b68b",
+          "uuid": "e4d6e05a-3816-5255-9332-8392038f2e0f",
+          "version": "3.2.1+1"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "3cd62b8011401b8082243e7ebc84c2d90a87b68b",
+      "state": "applicable",
+      "uuid": "e4d6e05a-3816-5255-9332-8392038f2e0f",
+      "version": "3.2.1+1"
+    },
+    "e4ef0e30-8fd3-52a3-9a4c-b77be1284e2a": {
+      "name": "X42Plugins_jll",
+      "record": {
+        "jll": {
+          "artifact": "X42Plugins",
+          "artifact_tree": "aa2608623df678086a5171f3a5fc682d5a26a86a",
+          "declaration": "wrapper",
+          "name": "X42Plugins_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "306c77a598d3ffc3519d9ec099071ef0de1bd228",
+          "source_url": "https://storage.julialang.net/package/e4ef0e30-8fd3-52a3-9a4c-b77be1284e2a/306c77a598d3ffc3519d9ec099071ef0de1bd228",
+          "unresolved": "Incomplete or unsupported static declarations",
+          "uuid": "e4ef0e30-8fd3-52a3-9a4c-b77be1284e2a",
+          "version": "2025.6.6+0"
+        },
+        "providers": [],
+        "reason": "Incomplete or unsupported static declarations",
+        "status": "Unknown"
+      },
+      "source_tree": "306c77a598d3ffc3519d9ec099071ef0de1bd228",
+      "state": "pending",
+      "uuid": "e4ef0e30-8fd3-52a3-9a4c-b77be1284e2a",
+      "version": "2025.6.6+0"
+    },
+    "e50027ce-dbd8-5e12-a1a0-972edb6cb29f": {
+      "name": "ModelicaExternalC_jll",
+      "record": {
+        "jll": {
+          "artifact": "ModelicaExternalC",
+          "artifact_tree": "48cbeca50363bf7999b1cd0e75682362730a4358",
+          "declaration": "wrapper",
+          "name": "ModelicaExternalC_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "92559ed7bf91ad07f7b8a823d339f050c0af3a51",
+          "source_url": "https://storage.julialang.net/package/e50027ce-dbd8-5e12-a1a0-972edb6cb29f/92559ed7bf91ad07f7b8a823d339f050c0af3a51",
+          "unresolved": "Incomplete or unsupported static declarations",
+          "uuid": "e50027ce-dbd8-5e12-a1a0-972edb6cb29f",
+          "version": "4.1.0+0"
+        },
+        "providers": [],
+        "reason": "Incomplete or unsupported static declarations",
+        "status": "Unknown"
+      },
+      "source_tree": "92559ed7bf91ad07f7b8a823d339f050c0af3a51",
+      "state": "pending",
+      "uuid": "e50027ce-dbd8-5e12-a1a0-972edb6cb29f",
+      "version": "4.1.0+0"
+    },
+    "e5ac4fe4-a920-5659-9bf8-f9f73e9e79ce": {
+      "name": "SCIP_jll",
+      "record": {
+        "jll": {
+          "artifact": "SCIP",
+          "name": "SCIP_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "85beea85846e743c815b9d5470026429577d419e",
+          "source_url": "https://storage.julialang.net/package/e5ac4fe4-a920-5659-9bf8-f9f73e9e79ce/85beea85846e743c815b9d5470026429577d419e",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e5ac4fe4-a920-5659-9bf8-f9f73e9e79ce",
+          "version": "1000.100.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "85beea85846e743c815b9d5470026429577d419e",
+      "state": "pending",
+      "uuid": "e5ac4fe4-a920-5659-9bf8-f9f73e9e79ce",
+      "version": "1000.100.0+0"
+    },
+    "e5add9ea-9f03-521a-be84-f8c1bde3cbe9": {
+      "name": "LevelDB_jll",
+      "record": {
+        "jll": {
+          "artifact": "LevelDB",
+          "name": "LevelDB_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "ea1cae306dee77061e964d4137dc5ffe17b13424",
+          "source_url": "https://storage.julialang.net/package/e5add9ea-9f03-521a-be84-f8c1bde3cbe9/ea1cae306dee77061e964d4137dc5ffe17b13424",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e5add9ea-9f03-521a-be84-f8c1bde3cbe9",
+          "version": "1.23.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "ea1cae306dee77061e964d4137dc5ffe17b13424",
+      "state": "pending",
+      "uuid": "e5add9ea-9f03-521a-be84-f8c1bde3cbe9",
+      "version": "1.23.0+0"
+    },
+    "e5af9688-3aeb-5ed5-8c7e-253e55323d3e": {
+      "name": "Gnuplot_jll",
+      "record": {
+        "jll": {
+          "artifact": "Gnuplot",
+          "name": "Gnuplot_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "47842c2ac087c6daedb35da0fea328888dcbfcdd",
+          "source_url": "https://storage.julialang.net/package/e5af9688-3aeb-5ed5-8c7e-253e55323d3e/47842c2ac087c6daedb35da0fea328888dcbfcdd",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e5af9688-3aeb-5ed5-8c7e-253e55323d3e",
+          "version": "60.0.4000+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "47842c2ac087c6daedb35da0fea328888dcbfcdd",
+      "state": "pending",
+      "uuid": "e5af9688-3aeb-5ed5-8c7e-253e55323d3e",
+      "version": "60.0.4000+0"
+    },
+    "e5bf0e3f-5e75-5bb8-9f3f-2c07620468a3": {
+      "name": "libsparseir_jll",
+      "record": {
+        "jll": {
+          "artifact": "libsparseir",
+          "artifact_tree": "41b2059085b141bfd9c3b218125a78499bf98014",
+          "declaration": "wrapper",
+          "name": "libsparseir_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libsparseir",
+              "path": "lib/libsparse_ir_capi.so",
+              "soname": "libsparse_ir_capi.so"
+            }
+          ],
+          "source_tree": "6232eff3ad2307802e3f5edbd8c6f59ef8a9e892",
+          "source_url": "https://storage.julialang.net/package/e5bf0e3f-5e75-5bb8-9f3f-2c07620468a3/6232eff3ad2307802e3f5edbd8c6f59ef8a9e892",
+          "uuid": "e5bf0e3f-5e75-5bb8-9f3f-2c07620468a3",
+          "version": "0.16.1+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "6232eff3ad2307802e3f5edbd8c6f59ef8a9e892",
+      "state": "applicable",
+      "uuid": "e5bf0e3f-5e75-5bb8-9f3f-2c07620468a3",
+      "version": "0.16.1+0"
+    },
+    "e5c3085c-34f6-58a1-8407-324f37eb5486": {
+      "name": "LibFramehopUnwind_jll",
+      "record": {
+        "jll": {
+          "artifact": "LibFramehopUnwind",
+          "artifact_tree": "7c1651714757b6bf7c0ac6694875962614bad113",
+          "declaration": "wrapper",
+          "name": "LibFramehopUnwind_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libframehopunwind",
+              "path": "lib/libframehopunwind.so",
+              "soname": "libframehopunwind.so"
+            },
+            {
+              "kind": "file",
+              "name": "libframehopunwind_a",
+              "path": "lib/libframehopunwind.a"
+            },
+            {
+              "kind": "file",
+              "name": "framehopunwind_h",
+              "path": "include/framehopunwind.h"
+            }
+          ],
+          "source_tree": "6554c7868254ac1933e51f78811974da66a11220",
+          "source_url": "https://storage.julialang.net/package/e5c3085c-34f6-58a1-8407-324f37eb5486/6554c7868254ac1933e51f78811974da66a11220",
+          "uuid": "e5c3085c-34f6-58a1-8407-324f37eb5486",
+          "version": "0.3.1+1"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "6554c7868254ac1933e51f78811974da66a11220",
+      "state": "applicable",
+      "uuid": "e5c3085c-34f6-58a1-8407-324f37eb5486",
+      "version": "0.3.1+1"
+    },
+    "e5e97983-1b8c-50fe-92b7-0e05c8c202e2": {
+      "name": "openfhe_julia_jll",
+      "record": {
+        "jll": {
+          "artifact": "openfhe_julia",
+          "name": "openfhe_julia_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "91703b2013cc125cff0c40cdb5720313f3f0e114",
+          "source_url": "https://storage.julialang.net/package/e5e97983-1b8c-50fe-92b7-0e05c8c202e2/91703b2013cc125cff0c40cdb5720313f3f0e114",
+          "unresolved": "Unselected artifact variants: cxxstring_abi, julia_version",
+          "uuid": "e5e97983-1b8c-50fe-92b7-0e05c8c202e2",
+          "version": "0.6.4+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi, julia_version",
+        "status": "Unknown"
+      },
+      "source_tree": "91703b2013cc125cff0c40cdb5720313f3f0e114",
+      "state": "pending",
+      "uuid": "e5e97983-1b8c-50fe-92b7-0e05c8c202e2",
+      "version": "0.6.4+0"
+    },
+    "e668aba2-5e82-554e-99b5-a9684458d166": {
+      "name": "Eiscor_jll",
+      "record": {
+        "jll": {
+          "artifact": "Eiscor",
+          "name": "Eiscor_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "5aa38a0fb7a06c85271f63c82ffc1721bb2cb948",
+          "source_url": "https://storage.julialang.net/package/e668aba2-5e82-554e-99b5-a9684458d166/5aa38a0fb7a06c85271f63c82ffc1721bb2cb948",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e668aba2-5e82-554e-99b5-a9684458d166",
+          "version": "0.2.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "5aa38a0fb7a06c85271f63c82ffc1721bb2cb948",
+      "state": "pending",
+      "uuid": "e668aba2-5e82-554e-99b5-a9684458d166",
+      "version": "0.2.0+0"
+    },
+    "e66e0078-7015-5450-92f7-15fbd957f2ae": {
+      "name": "CompilerSupportLibraries_jll",
+      "record": {
+        "jll": {
+          "artifact": "CompilerSupportLibraries",
+          "name": "CompilerSupportLibraries_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "03f76ec50f57714da64922f0b9a57baf545fb1a4",
+          "source_url": "https://storage.julialang.net/package/e66e0078-7015-5450-92f7-15fbd957f2ae/03f76ec50f57714da64922f0b9a57baf545fb1a4",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e66e0078-7015-5450-92f7-15fbd957f2ae",
+          "version": "1.5.8+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "03f76ec50f57714da64922f0b9a57baf545fb1a4",
+      "state": "pending",
+      "uuid": "e66e0078-7015-5450-92f7-15fbd957f2ae",
+      "version": "1.5.8+0"
+    },
+    "e692580d-a894-5e11-adde-c3d453d9283f": {
+      "name": "xtensor_jll",
+      "record": {
+        "jll": {
+          "artifact": "xtensor",
+          "artifact_tree": "ba98bb8f587e8e97a08664296092a86d1924a4cc",
+          "declaration": "wrapper",
+          "name": "xtensor_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "file",
+              "name": "xtensor",
+              "path": "include/xtensor.hpp"
+            }
+          ],
+          "source_tree": "8d9f6c5e2d55939160728fce83ce352ca9167f6e",
+          "source_url": "https://storage.julialang.net/package/e692580d-a894-5e11-adde-c3d453d9283f/8d9f6c5e2d55939160728fce83ce352ca9167f6e",
+          "uuid": "e692580d-a894-5e11-adde-c3d453d9283f",
+          "version": "0.25.0+1"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "8d9f6c5e2d55939160728fce83ce352ca9167f6e",
+      "state": "applicable",
+      "uuid": "e692580d-a894-5e11-adde-c3d453d9283f",
+      "version": "0.25.0+1"
+    },
+    "e6b5fed9-f397-545f-9fcc-b4f92622d2d5": {
+      "name": "AquaCrop_jll",
+      "record": {
+        "jll": {
+          "artifact": "AquaCrop",
+          "name": "AquaCrop_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "dea1d39dcf028efdaca36b3dd08b1a6abf405bdb",
+          "source_url": "https://storage.julialang.net/package/e6b5fed9-f397-545f-9fcc-b4f92622d2d5/dea1d39dcf028efdaca36b3dd08b1a6abf405bdb",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e6b5fed9-f397-545f-9fcc-b4f92622d2d5",
+          "version": "7.2.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "dea1d39dcf028efdaca36b3dd08b1a6abf405bdb",
+      "state": "pending",
+      "uuid": "e6b5fed9-f397-545f-9fcc-b4f92622d2d5",
+      "version": "7.2.0+0"
+    },
+    "e6de34d9-af95-50c5-84a2-340162b313bf": {
+      "name": "VTK_julia_jll",
+      "record": {
+        "jll": {
+          "artifact": "VTK_julia",
+          "name": "VTK_julia_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "c6ff46595c597138b46c08940ac6037b124ee860",
+          "source_url": "https://storage.julialang.net/package/e6de34d9-af95-50c5-84a2-340162b313bf/c6ff46595c597138b46c08940ac6037b124ee860",
+          "unresolved": "Unselected artifact variants: cxxstring_abi, julia_version",
+          "uuid": "e6de34d9-af95-50c5-84a2-340162b313bf",
+          "version": "0.1.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi, julia_version",
+        "status": "Unknown"
+      },
+      "source_tree": "c6ff46595c597138b46c08940ac6037b124ee860",
+      "state": "pending",
+      "uuid": "e6de34d9-af95-50c5-84a2-340162b313bf",
+      "version": "0.1.0+0"
+    },
+    "e6e84423-31a5-5eac-8af8-154a55d94dc3": {
+      "name": "Arpack32_jll",
+      "record": {
+        "jll": {
+          "artifact": "Arpack32",
+          "name": "Arpack32_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "90181dfaf729c609874ac1075fca3d0d32eb47be",
+          "source_url": "https://storage.julialang.net/package/e6e84423-31a5-5eac-8af8-154a55d94dc3/90181dfaf729c609874ac1075fca3d0d32eb47be",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e6e84423-31a5-5eac-8af8-154a55d94dc3",
+          "version": "3.9.2+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "90181dfaf729c609874ac1075fca3d0d32eb47be",
+      "state": "pending",
+      "uuid": "e6e84423-31a5-5eac-8af8-154a55d94dc3",
+      "version": "3.9.2+0"
+    },
+    "e70b04b4-ac82-5d66-a4c6-86165034a7c0": {
+      "name": "S2Geography_jll",
+      "record": {
+        "jll": {
+          "artifact": "S2Geography",
+          "name": "S2Geography_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "8b1f282d0fef6193910cd9b6ec21cbcbc7dd3ac7",
+          "source_url": "https://storage.julialang.net/package/e70b04b4-ac82-5d66-a4c6-86165034a7c0/8b1f282d0fef6193910cd9b6ec21cbcbc7dd3ac7",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e70b04b4-ac82-5d66-a4c6-86165034a7c0",
+          "version": "0.4.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "8b1f282d0fef6193910cd9b6ec21cbcbc7dd3ac7",
+      "state": "pending",
+      "uuid": "e70b04b4-ac82-5d66-a4c6-86165034a7c0",
+      "version": "0.4.0+0"
+    },
+    "e72dcfaf-fc0e-59b0-8bbb-b81678c89dff": {
+      "name": "tree_sitter_nonmem_jll",
+      "record": {
+        "jll": {
+          "artifact": "tree_sitter_nonmem",
+          "artifact_tree": "6eeb61a62cc3f2aa21be72b9dafd93286e873e42",
+          "declaration": "wrapper",
+          "name": "tree_sitter_nonmem_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libtreesitter_nonmem",
+              "path": "lib/libtreesitter_nonmem.so",
+              "soname": "libtreesitter_nonmem.so"
+            }
+          ],
+          "source_tree": "d2e7b4879bb126c3649c71f182da8136a170bdd5",
+          "source_url": "https://storage.julialang.net/package/e72dcfaf-fc0e-59b0-8bbb-b81678c89dff/d2e7b4879bb126c3649c71f182da8136a170bdd5",
+          "uuid": "e72dcfaf-fc0e-59b0-8bbb-b81678c89dff",
+          "version": "0.1.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "d2e7b4879bb126c3649c71f182da8136a170bdd5",
+      "state": "applicable",
+      "uuid": "e72dcfaf-fc0e-59b0-8bbb-b81678c89dff",
+      "version": "0.1.0+0"
+    },
+    "e7412a2a-1a6e-54c0-be00-318e2571c051": {
+      "name": "Ogg_jll",
+      "record": {
+        "jll": {
+          "artifact": "Ogg",
+          "artifact_tree": "8e4faedde4bd75566bc8da1fccecb257eb6af6f2",
+          "declaration": "wrapper",
+          "name": "Ogg_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libogg",
+              "path": "lib/libogg.so",
+              "soname": "libogg.so.0"
+            }
+          ],
+          "source_tree": "b6aa4566bb7ae78498a5e68943863fa8b5231b59",
+          "source_url": "https://storage.julialang.net/package/e7412a2a-1a6e-54c0-be00-318e2571c051/b6aa4566bb7ae78498a5e68943863fa8b5231b59",
+          "uuid": "e7412a2a-1a6e-54c0-be00-318e2571c051",
+          "version": "1.3.6+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "b6aa4566bb7ae78498a5e68943863fa8b5231b59",
+      "state": "applicable",
+      "uuid": "e7412a2a-1a6e-54c0-be00-318e2571c051",
+      "version": "1.3.6+0"
+    },
+    "e78fa76d-a187-569f-aede-ad11521a2edf": {
+      "name": "PicoSAT_jll",
+      "record": {
+        "jll": {
+          "artifact": "PicoSAT",
+          "artifact_tree": "b3c756bb3d9b9fa0d66950b2375378a01af6cc2d",
+          "declaration": "wrapper",
+          "name": "PicoSAT_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libpicosat",
+              "path": "lib/libpicosat.so",
+              "soname": "libpicosat.so"
+            },
+            {
+              "kind": "executable",
+              "name": "picogcnf",
+              "path": "bin/picogcnf"
+            },
+            {
+              "kind": "executable",
+              "name": "picomcs",
+              "path": "bin/picomcs"
+            },
+            {
+              "kind": "executable",
+              "name": "picomus",
+              "path": "bin/picomus"
+            },
+            {
+              "kind": "executable",
+              "name": "picosat",
+              "path": "bin/picosat"
+            }
+          ],
+          "source_tree": "8801eab0536eabe7602f124f27dfbe8c067499d5",
+          "source_url": "https://storage.julialang.net/package/e78fa76d-a187-569f-aede-ad11521a2edf/8801eab0536eabe7602f124f27dfbe8c067499d5",
+          "uuid": "e78fa76d-a187-569f-aede-ad11521a2edf",
+          "version": "965.0.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "8801eab0536eabe7602f124f27dfbe8c067499d5",
+      "state": "applicable",
+      "uuid": "e78fa76d-a187-569f-aede-ad11521a2edf",
+      "version": "965.0.0+0"
+    },
+    "e79d16a5-2ad2-5b5c-99b8-a0c382a386e2": {
+      "name": "Doxygen_jll",
+      "record": {
+        "jll": {
+          "artifact": "Doxygen",
+          "name": "Doxygen_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "d9c3d7a4c7394b30de16726ac282937f91fc33f3",
+          "source_url": "https://storage.julialang.net/package/e79d16a5-2ad2-5b5c-99b8-a0c382a386e2/d9c3d7a4c7394b30de16726ac282937f91fc33f3",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e79d16a5-2ad2-5b5c-99b8-a0c382a386e2",
+          "version": "1.10.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "d9c3d7a4c7394b30de16726ac282937f91fc33f3",
+      "state": "pending",
+      "uuid": "e79d16a5-2ad2-5b5c-99b8-a0c382a386e2",
+      "version": "1.10.0+0"
+    },
+    "e7ed14a0-13eb-5dc7-93e2-6133b2eb8bed": {
+      "name": "SoapyLMS7_jll",
+      "record": {
+        "jll": {
+          "artifact": "SoapyLMS7",
+          "name": "SoapyLMS7_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "5d9d88fafa5729d17dac079b7204bf23327eeb7a",
+          "source_url": "https://storage.julialang.net/package/e7ed14a0-13eb-5dc7-93e2-6133b2eb8bed/5d9d88fafa5729d17dac079b7204bf23327eeb7a",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e7ed14a0-13eb-5dc7-93e2-6133b2eb8bed",
+          "version": "20.10.0+1"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "5d9d88fafa5729d17dac079b7204bf23327eeb7a",
+      "state": "pending",
+      "uuid": "e7ed14a0-13eb-5dc7-93e2-6133b2eb8bed",
+      "version": "20.10.0+1"
+    },
+    "e80236cf-ab1d-5f5d-8534-1d1285fe49e8": {
+      "name": "Popt_jll",
+      "record": {
+        "jll": {
+          "artifact": "Popt",
+          "artifact_tree": "bca70ff465f760e4037171adb7ce6719666c1efd",
+          "declaration": "wrapper",
+          "name": "Popt_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libpopt",
+              "path": "lib/libpopt.so",
+              "soname": "libpopt.so.0"
+            }
+          ],
+          "source_tree": "c3c46974a15f0d828463f6ff8d51ab819c68e662",
+          "source_url": "https://storage.julialang.net/package/e80236cf-ab1d-5f5d-8534-1d1285fe49e8/c3c46974a15f0d828463f6ff8d51ab819c68e662",
+          "uuid": "e80236cf-ab1d-5f5d-8534-1d1285fe49e8",
+          "version": "1.19.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "c3c46974a15f0d828463f6ff8d51ab819c68e662",
+      "state": "applicable",
+      "uuid": "e80236cf-ab1d-5f5d-8534-1d1285fe49e8",
+      "version": "1.19.0+0"
+    },
+    "e813748c-f071-5ac4-9ddd-9e9e72545407": {
+      "name": "SassC_jll",
+      "record": {
+        "jll": {
+          "artifact": "SassC",
+          "artifact_tree": "c989f64557a11a85bb357f802329d70ba0785379",
+          "declaration": "wrapper",
+          "name": "SassC_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "sassc",
+              "path": "bin/sassc"
+            }
+          ],
+          "source_tree": "2da2b3ccdb5f37ccd883d990508fe8d56a2d55cb",
+          "source_url": "https://storage.julialang.net/package/e813748c-f071-5ac4-9ddd-9e9e72545407/2da2b3ccdb5f37ccd883d990508fe8d56a2d55cb",
+          "uuid": "e813748c-f071-5ac4-9ddd-9e9e72545407",
+          "version": "3.6.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "2da2b3ccdb5f37ccd883d990508fe8d56a2d55cb",
+      "state": "applicable",
+      "uuid": "e813748c-f071-5ac4-9ddd-9e9e72545407",
+      "version": "3.6.2+0"
+    },
+    "e85744ed-4169-5045-9cd9-67bbfebc0d5b": {
+      "name": "GNUTime_jll",
+      "record": {
+        "jll": {
+          "artifact": "GNUTime",
+          "artifact_tree": "26ffa514033f9e757e6ec4d5b4bff110a68bda2e",
+          "declaration": "wrapper",
+          "name": "GNUTime_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "gtime",
+              "path": "bin/time"
+            }
+          ],
+          "source_tree": "5eda65f455cf3b2931c93b79d61ae9d4fe519013",
+          "source_url": "https://storage.julialang.net/package/e85744ed-4169-5045-9cd9-67bbfebc0d5b/5eda65f455cf3b2931c93b79d61ae9d4fe519013",
+          "uuid": "e85744ed-4169-5045-9cd9-67bbfebc0d5b",
+          "version": "1.9.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "5eda65f455cf3b2931c93b79d61ae9d4fe519013",
+      "state": "applicable",
+      "uuid": "e85744ed-4169-5045-9cd9-67bbfebc0d5b",
+      "version": "1.9.0+0"
+    },
+    "e85b2321-5bf6-5335-9209-779fed322386": {
+      "name": "cargo_license_jll",
+      "record": {
+        "jll": {
+          "artifact": "cargo_license",
+          "artifact_tree": "ff03c39fe2c8859dfa4da2515f9873458df861ca",
+          "declaration": "wrapper",
+          "name": "cargo_license_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "cargo_license",
+              "path": "bin/cargo-license"
+            }
+          ],
+          "source_tree": "52228488922b4d47280484011ba0998f2a81727f",
+          "source_url": "https://storage.julialang.net/package/e85b2321-5bf6-5335-9209-779fed322386/52228488922b4d47280484011ba0998f2a81727f",
+          "uuid": "e85b2321-5bf6-5335-9209-779fed322386",
+          "version": "0.4.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "52228488922b4d47280484011ba0998f2a81727f",
+      "state": "applicable",
+      "uuid": "e85b2321-5bf6-5335-9209-779fed322386",
+      "version": "0.4.2+0"
+    },
+    "e86bdf43-55f7-5ea2-9fd0-e7daa2c0f2b4": {
+      "name": "rr_jll",
+      "record": {
+        "jll": {
+          "artifact": "rr",
+          "name": "rr_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "040416dc3d4ab93973b8cd57e70891add26fbdfb",
+          "source_url": "https://storage.julialang.net/package/e86bdf43-55f7-5ea2-9fd0-e7daa2c0f2b4/040416dc3d4ab93973b8cd57e70891add26fbdfb",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e86bdf43-55f7-5ea2-9fd0-e7daa2c0f2b4",
+          "version": "5.10.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "040416dc3d4ab93973b8cd57e70891add26fbdfb",
+      "state": "pending",
+      "uuid": "e86bdf43-55f7-5ea2-9fd0-e7daa2c0f2b4",
+      "version": "5.10.0+0"
+    },
+    "e873ae9d-44a3-5462-8644-8142b0051222": {
+      "name": "Compose_jll",
+      "record": {
+        "jll": {
+          "artifact": "Compose",
+          "name": "Compose_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "86504c1f8f5a4edc6d2290d947c29852da10f465",
+          "source_url": "https://storage.julialang.net/package/e873ae9d-44a3-5462-8644-8142b0051222/86504c1f8f5a4edc6d2290d947c29852da10f465",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e873ae9d-44a3-5462-8644-8142b0051222",
+          "version": "2.17.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "86504c1f8f5a4edc6d2290d947c29852da10f465",
+      "state": "pending",
+      "uuid": "e873ae9d-44a3-5462-8644-8142b0051222",
+      "version": "2.17.0+0"
+    },
+    "e8a05a0c-2c7d-51b7-a4ec-976abaf7f9a3": {
+      "name": "GstPluginsBase_jll",
+      "record": {
+        "jll": {
+          "artifact": "GstPluginsBase",
+          "artifact_tree": "3e9b4e935ad8c5ce867308cc5e0ab7c4f118321a",
+          "declaration": "wrapper",
+          "name": "GstPluginsBase_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libgstadder",
+              "path": "lib/gstreamer-1.0/libgstadder.so",
+              "soname": "libgstadder.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstapp",
+              "path": "lib/gstreamer-1.0/libgstapp.so",
+              "soname": "libgstapp.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstaudioconvert",
+              "path": "lib/gstreamer-1.0/libgstaudioconvert.so",
+              "soname": "libgstaudioconvert.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstaudiomixer",
+              "path": "lib/gstreamer-1.0/libgstaudiomixer.so",
+              "soname": "libgstaudiomixer.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstaudiorate",
+              "path": "lib/gstreamer-1.0/libgstaudiorate.so",
+              "soname": "libgstaudiorate.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstaudioresample",
+              "path": "lib/gstreamer-1.0/libgstaudioresample.so",
+              "soname": "libgstaudioresample.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstaudiotestsrc",
+              "path": "lib/gstreamer-1.0/libgstaudiotestsrc.so",
+              "soname": "libgstaudiotestsrc.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstcompositor",
+              "path": "lib/gstreamer-1.0/libgstcompositor.so",
+              "soname": "libgstcompositor.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstencoding",
+              "path": "lib/gstreamer-1.0/libgstencoding.so",
+              "soname": "libgstencoding.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstgio",
+              "path": "lib/gstreamer-1.0/libgstgio.so",
+              "soname": "libgstgio.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstopus",
+              "path": "lib/gstreamer-1.0/libgstopus.so",
+              "soname": "libgstopus.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstoverlaycomposition",
+              "path": "lib/gstreamer-1.0/libgstoverlaycomposition.so",
+              "soname": "libgstoverlaycomposition.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstpbtypes",
+              "path": "lib/gstreamer-1.0/libgstpbtypes.so",
+              "soname": "libgstpbtypes.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstplayback",
+              "path": "lib/gstreamer-1.0/libgstplayback.so",
+              "soname": "libgstplayback.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstrawparse",
+              "path": "lib/gstreamer-1.0/libgstrawparse.so",
+              "soname": "libgstrawparse.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstsubparse",
+              "path": "lib/gstreamer-1.0/libgstsubparse.so",
+              "soname": "libgstsubparse.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgsttcp",
+              "path": "lib/gstreamer-1.0/libgsttcp.so",
+              "soname": "libgsttcp.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgsttypefindfunctions",
+              "path": "lib/gstreamer-1.0/libgsttypefindfunctions.so",
+              "soname": "libgsttypefindfunctions.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstvideoconvert",
+              "path": "lib/gstreamer-1.0/libgstvideoconvert.so",
+              "soname": "libgstvideoconvert.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstvideorate",
+              "path": "lib/gstreamer-1.0/libgstvideorate.so",
+              "soname": "libgstvideorate.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstvideoscale",
+              "path": "lib/gstreamer-1.0/libgstvideoscale.so",
+              "soname": "libgstvideoscale.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstvideotestsrc",
+              "path": "lib/gstreamer-1.0/libgstvideotestsrc.so",
+              "soname": "libgstvideotestsrc.so"
+            },
+            {
+              "kind": "library",
+              "name": "libgstvolume",
+              "path": "lib/gstreamer-1.0/libgstvolume.so",
+              "soname": "libgstvolume.so"
+            },
+            {
+              "kind": "executable",
+              "name": "gstdevicemonitor",
+              "path": "bin/gst-device-monitor-1.0"
+            },
+            {
+              "kind": "executable",
+              "name": "gstdiscoverer",
+              "path": "bin/gst-discoverer-1.0"
+            },
+            {
+              "kind": "executable",
+              "name": "gstplay",
+              "path": "bin/gst-play-1.0"
+            }
+          ],
+          "source_tree": "8972f51e4fab98e4e00ae9480adc6e8a2cf62eaf",
+          "source_url": "https://storage.julialang.net/package/e8a05a0c-2c7d-51b7-a4ec-976abaf7f9a3/8972f51e4fab98e4e00ae9480adc6e8a2cf62eaf",
+          "uuid": "e8a05a0c-2c7d-51b7-a4ec-976abaf7f9a3",
+          "version": "1.20.3+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "8972f51e4fab98e4e00ae9480adc6e8a2cf62eaf",
+      "state": "applicable",
+      "uuid": "e8a05a0c-2c7d-51b7-a4ec-976abaf7f9a3",
+      "version": "1.20.3+0"
+    },
+    "e8aa6df9-e6ca-548a-97ff-1f85fc5b8b98": {
+      "name": "GLPK_jll",
+      "record": {
+        "jll": {
+          "artifact": "GLPK",
+          "artifact_tree": "c63e80c167cc54efe9d4ca1b67c052f321e0cbab",
+          "declaration": "wrapper",
+          "name": "GLPK_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libglpk",
+              "path": "lib/libglpk.so",
+              "soname": "libglpk.so.40"
+            }
+          ],
+          "source_tree": "18671d6720e293344ff4581e2ebc4194fe2263dc",
+          "source_url": "https://storage.julialang.net/package/e8aa6df9-e6ca-548a-97ff-1f85fc5b8b98/18671d6720e293344ff4581e2ebc4194fe2263dc",
+          "uuid": "e8aa6df9-e6ca-548a-97ff-1f85fc5b8b98",
+          "version": "5.0.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "18671d6720e293344ff4581e2ebc4194fe2263dc",
+      "state": "applicable",
+      "uuid": "e8aa6df9-e6ca-548a-97ff-1f85fc5b8b98",
+      "version": "5.0.2+0"
+    },
+    "e8b5fb6c-218f-5c08-bc3d-6b0e551bbffd": {
+      "name": "MPFI_jll",
+      "record": {
+        "jll": {
+          "artifact": "MPFI",
+          "artifact_tree": "ae73628c8b8ed8a99cfdf0283a577b348e48582a",
+          "declaration": "wrapper",
+          "name": "MPFI_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libmpfi",
+              "path": "lib/libmpfi.so",
+              "soname": "libmpfi.so.0"
+            }
+          ],
+          "source_tree": "fce36704cba22c3258efcdf5d388652de72afb38",
+          "source_url": "https://storage.julialang.net/package/e8b5fb6c-218f-5c08-bc3d-6b0e551bbffd/fce36704cba22c3258efcdf5d388652de72afb38",
+          "uuid": "e8b5fb6c-218f-5c08-bc3d-6b0e551bbffd",
+          "version": "1.5.7+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "fce36704cba22c3258efcdf5d388652de72afb38",
+      "state": "applicable",
+      "uuid": "e8b5fb6c-218f-5c08-bc3d-6b0e551bbffd",
+      "version": "1.5.7+0"
+    },
+    "e8c45408-479c-54df-ae5b-4501057d3a5a": {
+      "name": "smesh_jll",
+      "record": {
+        "jll": {
+          "artifact": "smesh",
+          "name": "smesh_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "fd2bd53a0ac1720a4b10ff5a2897f12d71fdff21",
+          "source_url": "https://storage.julialang.net/package/e8c45408-479c-54df-ae5b-4501057d3a5a/fd2bd53a0ac1720a4b10ff5a2897f12d71fdff21",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "e8c45408-479c-54df-ae5b-4501057d3a5a",
+          "version": "0.1.3+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "fd2bd53a0ac1720a4b10ff5a2897f12d71fdff21",
+      "state": "pending",
+      "uuid": "e8c45408-479c-54df-ae5b-4501057d3a5a",
+      "version": "0.1.3+0"
+    },
+    "e920d4aa-a673-5f3a-b3d7-f755a4d47c43": {
+      "name": "Xorg_xcb_util_cursor_jll",
+      "record": {
+        "jll": {
+          "artifact": "Xorg_xcb_util_cursor",
+          "artifact_tree": "d677b11bce7d04311d9a7e0b3ba2b6faa7e7b9cc",
+          "declaration": "wrapper",
+          "name": "Xorg_xcb_util_cursor_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libxcb_cursor",
+              "path": "lib/libxcb-cursor.so",
+              "soname": "libxcb-cursor.so.0"
+            }
+          ],
+          "source_tree": "9750dc53819eba4e9a20be42349a6d3b86c7cdf8",
+          "source_url": "https://storage.julialang.net/package/e920d4aa-a673-5f3a-b3d7-f755a4d47c43/9750dc53819eba4e9a20be42349a6d3b86c7cdf8",
+          "uuid": "e920d4aa-a673-5f3a-b3d7-f755a4d47c43",
+          "version": "0.1.6+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "9750dc53819eba4e9a20be42349a6d3b86c7cdf8",
+      "state": "applicable",
+      "uuid": "e920d4aa-a673-5f3a-b3d7-f755a4d47c43",
+      "version": "0.1.6+0"
+    },
+    "e92fa02b-1b7a-5e4e-a5cb-14fe26dfc45b": {
+      "name": "RadeonProRender_jll",
+      "record": {
+        "jll": {
+          "artifact": "RadeonProRender",
+          "name": "RadeonProRender_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "8974d9e39f1a7fbf3e7b72c6ce0861e507d6dadf",
+          "source_url": "https://storage.julialang.net/package/e92fa02b-1b7a-5e4e-a5cb-14fe26dfc45b/8974d9e39f1a7fbf3e7b72c6ce0861e507d6dadf",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e92fa02b-1b7a-5e4e-a5cb-14fe26dfc45b",
+          "version": "3.1.5+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "8974d9e39f1a7fbf3e7b72c6ce0861e507d6dadf",
+      "state": "pending",
+      "uuid": "e92fa02b-1b7a-5e4e-a5cb-14fe26dfc45b",
+      "version": "3.1.5+0"
+    },
+    "e95fb1d3-fb9e-51b5-bdb8-1a812408cac9": {
+      "name": "legate_jll",
+      "record": {
+        "jll": {
+          "artifact": "legate",
+          "name": "legate_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "fe1bd2132ca845333b7e67f3947a11d1105d45b5",
+          "source_url": "https://storage.julialang.net/package/e95fb1d3-fb9e-51b5-bdb8-1a812408cac9/fe1bd2132ca845333b7e67f3947a11d1105d45b5",
+          "unresolved": "Unselected artifact variants: cuda, cxxstring_abi",
+          "uuid": "e95fb1d3-fb9e-51b5-bdb8-1a812408cac9",
+          "version": "26.6.1+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cuda, cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "fe1bd2132ca845333b7e67f3947a11d1105d45b5",
+      "state": "pending",
+      "uuid": "e95fb1d3-fb9e-51b5-bdb8-1a812408cac9",
+      "version": "26.6.1+0"
+    },
+    "e979a739-315a-50ee-b437-b496a9503be1": {
+      "name": "xsum_jll",
+      "record": {
+        "jll": {
+          "artifact": "xsum",
+          "artifact_tree": "4bca36cfa9b339707dd23941fcda147a5f432a70",
+          "declaration": "wrapper",
+          "name": "xsum_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libxsum",
+              "path": "lib/libxsum.so",
+              "soname": "libxsum.so"
+            }
+          ],
+          "source_tree": "1c836cc57ba80b8469dfc0b7b6fe9baf0e3aacaa",
+          "source_url": "https://storage.julialang.net/package/e979a739-315a-50ee-b437-b496a9503be1/1c836cc57ba80b8469dfc0b7b6fe9baf0e3aacaa",
+          "uuid": "e979a739-315a-50ee-b437-b496a9503be1",
+          "version": "3.0.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "1c836cc57ba80b8469dfc0b7b6fe9baf0e3aacaa",
+      "state": "applicable",
+      "uuid": "e979a739-315a-50ee-b437-b496a9503be1",
+      "version": "3.0.0+0"
+    },
+    "e97bca81-1c03-5bcd-840e-fab7961fc59f": {
+      "name": "VegaFusion_jll",
+      "record": {
+        "jll": {
+          "artifact": "VegaFusion",
+          "artifact_tree": "5d422a92cdf6b24a047712d5a153137886d6ad8b",
+          "declaration": "wrapper",
+          "name": "VegaFusion_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "vegafusionserver",
+              "path": "bin/vegafusion-server"
+            }
+          ],
+          "source_tree": "af099a111d8c409ea0c0c75f80a817b954560fbe",
+          "source_url": "https://storage.julialang.net/package/e97bca81-1c03-5bcd-840e-fab7961fc59f/af099a111d8c409ea0c0c75f80a817b954560fbe",
+          "uuid": "e97bca81-1c03-5bcd-840e-fab7961fc59f",
+          "version": "0.10.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "af099a111d8c409ea0c0c75f80a817b954560fbe",
+      "state": "applicable",
+      "uuid": "e97bca81-1c03-5bcd-840e-fab7961fc59f",
+      "version": "0.10.0+0"
+    },
+    "e98f9f5b-d649-5603-91fd-7774390e6439": {
+      "name": "NVTX_jll",
+      "record": {
+        "jll": {
+          "artifact": "NVTX",
+          "artifact_tree": "16ee4cff4dd77bde58759ccf37641aeeae846a61",
+          "declaration": "wrapper",
+          "name": "NVTX_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libnvToolsExt",
+              "path": "lib/libnvToolsExt.so",
+              "soname": "libnvToolsExt.so"
+            }
+          ],
+          "source_tree": "af2232f69447494514c25742ba1503ec7e9877fe",
+          "source_url": "https://storage.julialang.net/package/e98f9f5b-d649-5603-91fd-7774390e6439/af2232f69447494514c25742ba1503ec7e9877fe",
+          "uuid": "e98f9f5b-d649-5603-91fd-7774390e6439",
+          "version": "3.2.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "af2232f69447494514c25742ba1503ec7e9877fe",
+      "state": "applicable",
+      "uuid": "e98f9f5b-d649-5603-91fd-7774390e6439",
+      "version": "3.2.2+0"
+    },
+    "e99dba38-086e-5de3-a5b1-6e4c66e897c3": {
+      "name": "Qt6Wayland_jll",
+      "record": {
+        "jll": {
+          "artifact": "Qt6Wayland",
+          "name": "Qt6Wayland_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "672c938b4b4e3e0169a07a5f227029d4905456f2",
+          "source_url": "https://storage.julialang.net/package/e99dba38-086e-5de3-a5b1-6e4c66e897c3/672c938b4b4e3e0169a07a5f227029d4905456f2",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e99dba38-086e-5de3-a5b1-6e4c66e897c3",
+          "version": "6.10.2+1"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "672c938b4b4e3e0169a07a5f227029d4905456f2",
+      "state": "pending",
+      "uuid": "e99dba38-086e-5de3-a5b1-6e4c66e897c3",
+      "version": "6.10.2+1"
+    },
+    "e9ad47b2-a301-5fb7-a0bd-6eece649b37c": {
+      "name": "libcgal_julia_jll",
+      "record": {
+        "jll": {
+          "artifact": "libcgal_julia",
+          "name": "libcgal_julia_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "e87cbb935f419571df2af9906ecf96d2f106ee84",
+          "source_url": "https://storage.julialang.net/package/e9ad47b2-a301-5fb7-a0bd-6eece649b37c/e87cbb935f419571df2af9906ecf96d2f106ee84",
+          "unresolved": "Unselected artifact variants: cxxstring_abi, julia_version",
+          "uuid": "e9ad47b2-a301-5fb7-a0bd-6eece649b37c",
+          "version": "0.18.1+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi, julia_version",
+        "status": "Unknown"
+      },
+      "source_tree": "e87cbb935f419571df2af9906ecf96d2f106ee84",
+      "state": "pending",
+      "uuid": "e9ad47b2-a301-5fb7-a0bd-6eece649b37c",
+      "version": "0.18.1+0"
+    },
+    "e9cb6f04-5a86-57c9-b8cc-25aa5bdf9fd6": {
+      "name": "LinearPartition_jll",
+      "record": {
+        "jll": {
+          "artifact": "LinearPartition",
+          "name": "LinearPartition_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "13270cfd4ee5999f32e076988745f6cfb3e9e18f",
+          "source_url": "https://storage.julialang.net/package/e9cb6f04-5a86-57c9-b8cc-25aa5bdf9fd6/13270cfd4ee5999f32e076988745f6cfb3e9e18f",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "e9cb6f04-5a86-57c9-b8cc-25aa5bdf9fd6",
+          "version": "1.0.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "13270cfd4ee5999f32e076988745f6cfb3e9e18f",
+      "state": "pending",
+      "uuid": "e9cb6f04-5a86-57c9-b8cc-25aa5bdf9fd6",
+      "version": "1.0.0+0"
+    },
+    "e9e359dc-d701-5aa8-82ae-09bbf812ea83": {
+      "name": "CUDA_jll",
+      "record": {
+        "jll": {
+          "artifact": "CUDA",
+          "artifact_tree": "81406c1ea01232f29481c0d8c46d99b01b321395",
+          "declaration": "wrapper",
+          "name": "CUDA_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libcublas",
+              "path": "lib/libcublas.so",
+              "soname": "libcublas.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libcublasLt",
+              "path": "lib/libcublasLt.so",
+              "soname": "libcublasLt.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libcudart",
+              "path": "lib/libcudart.so",
+              "soname": "libcudart.so.11.0"
+            },
+            {
+              "kind": "library",
+              "name": "libcufftw",
+              "path": "lib/libcufftw.so",
+              "soname": "libcufftw.so.10"
+            },
+            {
+              "kind": "library",
+              "name": "libcupti",
+              "path": "lib/libcupti.so",
+              "soname": "libcupti.so.11.8"
+            },
+            {
+              "kind": "library",
+              "name": "libcusolver",
+              "path": "lib/libcusolver.so",
+              "soname": "libcusolver.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libcusolverMg",
+              "path": "lib/libcusolverMg.so",
+              "soname": "libcusolverMg.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libcusparse",
+              "path": "lib/libcusparse.so",
+              "soname": "libcusparse.so.11"
+            },
+            {
+              "kind": "file",
+              "name": "libdevice",
+              "path": "share/libdevice/libdevice.10.bc"
+            },
+            {
+              "kind": "library",
+              "name": "libnppc",
+              "path": "lib/libnppc.so",
+              "soname": "libnppc.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppial",
+              "path": "lib/libnppial.so",
+              "soname": "libnppial.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppicc",
+              "path": "lib/libnppicc.so",
+              "soname": "libnppicc.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppidei",
+              "path": "lib/libnppidei.so",
+              "soname": "libnppidei.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppif",
+              "path": "lib/libnppif.so",
+              "soname": "libnppif.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppig",
+              "path": "lib/libnppig.so",
+              "soname": "libnppig.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppim",
+              "path": "lib/libnppim.so",
+              "soname": "libnppim.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppist",
+              "path": "lib/libnppist.so",
+              "soname": "libnppist.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppisu",
+              "path": "lib/libnppisu.so",
+              "soname": "libnppisu.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnppitc",
+              "path": "lib/libnppitc.so",
+              "soname": "libnppitc.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnpps",
+              "path": "lib/libnpps.so",
+              "soname": "libnpps.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnvblas",
+              "path": "lib/libnvblas.so",
+              "soname": "libnvblas.so.11"
+            },
+            {
+              "kind": "library",
+              "name": "libnvtoolsext",
+              "path": "lib/libnvToolsExt.so",
+              "soname": "libnvToolsExt.so.1"
+            },
+            {
+              "kind": "library",
+              "name": "libnvvm",
+              "path": "lib/libnvvm.so",
+              "soname": "libnvvm.so.4"
+            },
+            {
+              "kind": "executable",
+              "name": "compute_sanitizer",
+              "path": "bin/compute-sanitizer"
+            },
+            {
+              "kind": "file",
+              "name": "libcudadevrt",
+              "path": "lib/libcudadevrt.a"
+            },
+            {
+              "kind": "library",
+              "name": "libcufft",
+              "path": "lib/libcufft.so",
+              "soname": "libcufft.so.10"
+            },
+            {
+              "kind": "library",
+              "name": "libcurand",
+              "path": "lib/libcurand.so",
+              "soname": "libcurand.so.10"
+            },
+            {
+              "kind": "executable",
+              "name": "nvdisasm",
+              "path": "bin/nvdisasm"
+            }
+          ],
+          "source_tree": "ceeb6221025f006d9c6e38530823ad0488f1de4b",
+          "source_url": "https://storage.julialang.net/package/e9e359dc-d701-5aa8-82ae-09bbf812ea83/ceeb6221025f006d9c6e38530823ad0488f1de4b",
+          "uuid": "e9e359dc-d701-5aa8-82ae-09bbf812ea83",
+          "version": "11.8.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "ceeb6221025f006d9c6e38530823ad0488f1de4b",
+      "state": "applicable",
+      "uuid": "e9e359dc-d701-5aa8-82ae-09bbf812ea83",
+      "version": "11.8.0+0"
+    },
+    "e9f186c6-92d2-5b65-8a66-fee21dc1b490": {
+      "name": "Libffi_jll",
+      "record": {
+        "jll": {
+          "artifact": "Libffi",
+          "artifact_tree": "ad216eb2f489595623969c2dc4195c85a622f781",
+          "declaration": "wrapper",
+          "name": "Libffi_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libffi",
+              "path": "lib/libffi.so",
+              "soname": "libffi.so.8"
+            }
+          ],
+          "source_tree": "37a3bcc783d5b163cbabae1e789237f47ae207a9",
+          "source_url": "https://storage.julialang.net/package/e9f186c6-92d2-5b65-8a66-fee21dc1b490/37a3bcc783d5b163cbabae1e789237f47ae207a9",
+          "uuid": "e9f186c6-92d2-5b65-8a66-fee21dc1b490",
+          "version": "3.8.3+0"
+        },
+        "providers": [
+          {
+            "build": {
+              "build": "h81df57d_1",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libffi",
+              "sha256": "c8c7583ef063bc3c430f1d48298e5ad24f796a35c22ed5b14183325825a61106",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda",
+              "version": "3.7.0"
+            },
+            "coverage": "complete",
+            "matches": [
+              {
+                "link_target": "libffi.so.8.4.0",
+                "path": "lib/libffi.so",
+                "product": "libffi",
+                "via": "path"
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "status": "Candidate"
+      },
+      "source_tree": "37a3bcc783d5b163cbabae1e789237f47ae207a9",
+      "state": "applicable",
+      "uuid": "e9f186c6-92d2-5b65-8a66-fee21dc1b490",
+      "version": "3.8.3+0"
+    },
+    "ea2cea3b-5b76-57ae-a6ef-0a8af62496e1": {
+      "name": "Qt5Base_jll",
+      "record": {
+        "jll": {
+          "artifact": "Qt5Base",
+          "name": "Qt5Base_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "0c03844e2231e12fda4d0086fd7cbe4098ee8dc5",
+          "source_url": "https://storage.julialang.net/package/ea2cea3b-5b76-57ae-a6ef-0a8af62496e1/0c03844e2231e12fda4d0086fd7cbe4098ee8dc5",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ea2cea3b-5b76-57ae-a6ef-0a8af62496e1",
+          "version": "5.15.3+2"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "0c03844e2231e12fda4d0086fd7cbe4098ee8dc5",
+      "state": "pending",
+      "uuid": "ea2cea3b-5b76-57ae-a6ef-0a8af62496e1",
+      "version": "5.15.3+2"
+    },
+    "ea2f1a96-1ddc-540d-b46f-429655e07cfa": {
+      "name": "Xorg_libXrender_jll",
+      "record": {
+        "jll": {
+          "artifact": "Xorg_libXrender",
+          "artifact_tree": "76d63433407efc51740a2a8073b32d9cdeb6eb85",
+          "declaration": "wrapper",
+          "name": "Xorg_libXrender_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libXrender",
+              "path": "lib/libXrender.so",
+              "soname": "libXrender.so.1"
+            }
+          ],
+          "source_tree": "a54cf54677c9f6eac0d97e9d757c233b56bc21b9",
+          "source_url": "https://storage.julialang.net/package/ea2f1a96-1ddc-540d-b46f-429655e07cfa/a54cf54677c9f6eac0d97e9d757c233b56bc21b9",
+          "uuid": "ea2f1a96-1ddc-540d-b46f-429655e07cfa",
+          "version": "0.9.13+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "a54cf54677c9f6eac0d97e9d757c233b56bc21b9",
+      "state": "applicable",
+      "uuid": "ea2f1a96-1ddc-540d-b46f-429655e07cfa",
+      "version": "0.9.13+0"
+    },
+    "ea96c060-9bc7-59d7-9cc7-60bd59623ed4": {
+      "name": "Conspire_jll",
+      "record": {
+        "jll": {
+          "artifact": "Conspire",
+          "artifact_tree": "78e8d317e1e16dfc7fe5363bc6d4d3a90b040c2b",
+          "declaration": "wrapper",
+          "name": "Conspire_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libconspire_wrapper",
+              "path": "lib/conspire_wrapper.so",
+              "soname": "conspire_wrapper.so"
+            }
+          ],
+          "source_tree": "4a4306e5a561abbe1388e80e4f3600642ea2d2a6",
+          "source_url": "https://storage.julialang.net/package/ea96c060-9bc7-59d7-9cc7-60bd59623ed4/4a4306e5a561abbe1388e80e4f3600642ea2d2a6",
+          "uuid": "ea96c060-9bc7-59d7-9cc7-60bd59623ed4",
+          "version": "0.1.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "4a4306e5a561abbe1388e80e4f3600642ea2d2a6",
+      "state": "applicable",
+      "uuid": "ea96c060-9bc7-59d7-9cc7-60bd59623ed4",
+      "version": "0.1.0+0"
+    },
+    "eacd9ca4-7f43-55e5-94d9-9be91740ea79": {
+      "name": "Exafmmt_jll",
+      "record": {
+        "jll": {
+          "artifact": "Exafmmt",
+          "name": "Exafmmt_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "9115c47d970a73fd080ffd99a9212f7650d51370",
+          "source_url": "https://storage.julialang.net/package/eacd9ca4-7f43-55e5-94d9-9be91740ea79/9115c47d970a73fd080ffd99a9212f7650d51370",
+          "unresolved": "Unselected artifact variants: cxxstring_abi, march",
+          "uuid": "eacd9ca4-7f43-55e5-94d9-9be91740ea79",
+          "version": "0.1.1+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi, march",
+        "status": "Unknown"
+      },
+      "source_tree": "9115c47d970a73fd080ffd99a9212f7650d51370",
+      "state": "pending",
+      "uuid": "eacd9ca4-7f43-55e5-94d9-9be91740ea79",
+      "version": "0.1.1+0"
+    },
+    "eb2c8555-dd0c-5034-8ba4-744b1f3a043f": {
+      "name": "bowtie_jll",
+      "record": {
+        "jll": {
+          "artifact": "bowtie",
+          "name": "bowtie_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "38315b41b47e5997b816c262c82d1ca4178ac205",
+          "source_url": "https://storage.julialang.net/package/eb2c8555-dd0c-5034-8ba4-744b1f3a043f/38315b41b47e5997b816c262c82d1ca4178ac205",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "eb2c8555-dd0c-5034-8ba4-744b1f3a043f",
+          "version": "2.5.1+2"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "38315b41b47e5997b816c262c82d1ca4178ac205",
+      "state": "pending",
+      "uuid": "eb2c8555-dd0c-5034-8ba4-744b1f3a043f",
+      "version": "2.5.1+2"
+    },
+    "eb4b1da6-20f6-5c66-9826-fdb8ad410d0e": {
+      "name": "Typst_jll",
+      "record": {
+        "jll": {
+          "artifact": "Typst",
+          "artifact_tree": "d36cada4553cfb11a7e9421c3d88e995e20b5f3a",
+          "declaration": "wrapper",
+          "name": "Typst_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "typst",
+              "path": "bin/typst"
+            }
+          ],
+          "source_tree": "8dcc33a66d475012415a682c9eefbcf9fed57e26",
+          "source_url": "https://storage.julialang.net/package/eb4b1da6-20f6-5c66-9826-fdb8ad410d0e/8dcc33a66d475012415a682c9eefbcf9fed57e26",
+          "uuid": "eb4b1da6-20f6-5c66-9826-fdb8ad410d0e",
+          "version": "0.15.1+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "8dcc33a66d475012415a682c9eefbcf9fed57e26",
+      "state": "applicable",
+      "uuid": "eb4b1da6-20f6-5c66-9826-fdb8ad410d0e",
+      "version": "0.15.1+0"
+    },
+    "eb89d173-8f78-57a0-9e6e-c2e8c44a5e61": {
+      "name": "Packmol_jll",
+      "record": {
+        "jll": {
+          "artifact": "Packmol",
+          "name": "Packmol_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "337fd698b09d21ce3b6a03e3f0ac5b7e9129a894",
+          "source_url": "https://storage.julialang.net/package/eb89d173-8f78-57a0-9e6e-c2e8c44a5e61/337fd698b09d21ce3b6a03e3f0ac5b7e9129a894",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "eb89d173-8f78-57a0-9e6e-c2e8c44a5e61",
+          "version": "21.2.3+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "337fd698b09d21ce3b6a03e3f0ac5b7e9129a894",
+      "state": "pending",
+      "uuid": "eb89d173-8f78-57a0-9e6e-c2e8c44a5e61",
+      "version": "21.2.3+0"
+    },
+    "eb928a42-fffd-568d-ab9c-3f5d54fc65b9": {
+      "name": "prrte_jll",
+      "record": {
+        "jll": {
+          "artifact": "prrte",
+          "artifact_tree": "6dad6b0b0eed167ec9148e0bd0a65380452d6db9",
+          "declaration": "wrapper",
+          "name": "prrte_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "prte",
+              "path": "bin/prte"
+            },
+            {
+              "kind": "executable",
+              "name": "prte_info",
+              "path": "bin/prte_info"
+            },
+            {
+              "kind": "executable",
+              "name": "prterun",
+              "path": "bin/prterun"
+            },
+            {
+              "kind": "executable",
+              "name": "prun",
+              "path": "bin/prun"
+            }
+          ],
+          "source_tree": "05d0af8d1612eca109f86a2e230ea93d0271f7a5",
+          "source_url": "https://storage.julialang.net/package/eb928a42-fffd-568d-ab9c-3f5d54fc65b9/05d0af8d1612eca109f86a2e230ea93d0271f7a5",
+          "uuid": "eb928a42-fffd-568d-ab9c-3f5d54fc65b9",
+          "version": "4.1.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "05d0af8d1612eca109f86a2e230ea93d0271f7a5",
+      "state": "applicable",
+      "uuid": "eb928a42-fffd-568d-ab9c-3f5d54fc65b9",
+      "version": "4.1.0+0"
+    },
+    "ebc12d66-1ae6-5e16-bc1b-c04a92e425de": {
+      "name": "Gingko_jll",
+      "record": {
+        "jll": {
+          "artifact": "Gingko",
+          "name": "Gingko_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "04e934d263380bfea8ab6f99075dc29fdd739e7a",
+          "source_url": "https://storage.julialang.net/package/ebc12d66-1ae6-5e16-bc1b-c04a92e425de/04e934d263380bfea8ab6f99075dc29fdd739e7a",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ebc12d66-1ae6-5e16-bc1b-c04a92e425de",
+          "version": "1.4.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "04e934d263380bfea8ab6f99075dc29fdd739e7a",
+      "state": "pending",
+      "uuid": "ebc12d66-1ae6-5e16-bc1b-c04a92e425de",
+      "version": "1.4.0+0"
+    },
+    "ec15993a-68c6-5861-8652-ef539d7ffb0b": {
+      "name": "GCC_jll",
+      "record": {
+        "jll": {
+          "artifact": "GCC",
+          "name": "GCC_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "32eeca4c0c7a19d6dc7b40febd2b7588dbd07275",
+          "source_url": "https://storage.julialang.net/package/ec15993a-68c6-5861-8652-ef539d7ffb0b/32eeca4c0c7a19d6dc7b40febd2b7588dbd07275",
+          "unresolved": "Unselected artifact variants: target_arch, target_call_abi, target_libc, target_os, target_os_version",
+          "uuid": "ec15993a-68c6-5861-8652-ef539d7ffb0b",
+          "version": "15.3.1"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: target_arch, target_call_abi, target_libc, target_os, target_os_version",
+        "status": "Unknown"
+      },
+      "source_tree": "32eeca4c0c7a19d6dc7b40febd2b7588dbd07275",
+      "state": "pending",
+      "uuid": "ec15993a-68c6-5861-8652-ef539d7ffb0b",
+      "version": "15.3.1"
+    },
+    "ec38b58b-a3a2-58d8-a716-642f1d7feaa0": {
+      "name": "Valhalla_jll",
+      "record": {
+        "jll": {
+          "artifact": "Valhalla",
+          "name": "Valhalla_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "36a0a9983b89a7ad211f8121a12d28826da47676",
+          "source_url": "https://storage.julialang.net/package/ec38b58b-a3a2-58d8-a716-642f1d7feaa0/36a0a9983b89a7ad211f8121a12d28826da47676",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ec38b58b-a3a2-58d8-a716-642f1d7feaa0",
+          "version": "3.5.1+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "36a0a9983b89a7ad211f8121a12d28826da47676",
+      "state": "pending",
+      "uuid": "ec38b58b-a3a2-58d8-a716-642f1d7feaa0",
+      "version": "3.5.1+0"
+    },
+    "ec39d2da-6bdf-580b-ada4-cd6e059515c9": {
+      "name": "libgiac_julia_jll",
+      "record": {
+        "jll": {
+          "artifact": "libgiac_julia",
+          "name": "libgiac_julia_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "cbd768432d56138796e79351e9d63f2a1ee4da6f",
+          "source_url": "https://storage.julialang.net/package/ec39d2da-6bdf-580b-ada4-cd6e059515c9/cbd768432d56138796e79351e9d63f2a1ee4da6f",
+          "unresolved": "Unselected artifact variants: cxxstring_abi, julia_version",
+          "uuid": "ec39d2da-6bdf-580b-ada4-cd6e059515c9",
+          "version": "0.5.2+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi, julia_version",
+        "status": "Unknown"
+      },
+      "source_tree": "cbd768432d56138796e79351e9d63f2a1ee4da6f",
+      "state": "pending",
+      "uuid": "ec39d2da-6bdf-580b-ada4-cd6e059515c9",
+      "version": "0.5.2+0"
+    },
+    "ec84b674-ba8e-5d96-8ba1-2a689ba10484": {
+      "name": "Xorg_libXrandr_jll",
+      "record": {
+        "jll": {
+          "artifact": "Xorg_libXrandr",
+          "artifact_tree": "1a7a9b96fbc256ab76474d09853a33d5fce4ece3",
+          "declaration": "wrapper",
+          "name": "Xorg_libXrandr_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libXrandr",
+              "path": "lib/libXrandr.so",
+              "soname": "libXrandr.so.2"
+            }
+          ],
+          "source_tree": "6c174ef70c96c76f4c3f4d3cfbe09d018bcd1b53",
+          "source_url": "https://storage.julialang.net/package/ec84b674-ba8e-5d96-8ba1-2a689ba10484/6c174ef70c96c76f4c3f4d3cfbe09d018bcd1b53",
+          "uuid": "ec84b674-ba8e-5d96-8ba1-2a689ba10484",
+          "version": "1.5.6+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "6c174ef70c96c76f4c3f4d3cfbe09d018bcd1b53",
+      "state": "applicable",
+      "uuid": "ec84b674-ba8e-5d96-8ba1-2a689ba10484",
+      "version": "1.5.6+0"
+    },
+    "ed0789fa-10db-50b3-94da-03266d70be0f": {
+      "name": "qwt_jll",
+      "record": {
+        "jll": {
+          "artifact": "qwt",
+          "artifact_tree": "52f58d71fbcc7d784c888f93034bad4bec284575",
+          "declaration": "wrapper",
+          "name": "qwt_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "qwt",
+              "path": "lib/libqwt.so",
+              "soname": "libqwt.so.6.3"
+            }
+          ],
+          "source_tree": "5fc757b198d60a0775f0a5b7b63d90670a00dbe3",
+          "source_url": "https://storage.julialang.net/package/ed0789fa-10db-50b3-94da-03266d70be0f/5fc757b198d60a0775f0a5b7b63d90670a00dbe3",
+          "uuid": "ed0789fa-10db-50b3-94da-03266d70be0f",
+          "version": "6.0.0+1"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "5fc757b198d60a0775f0a5b7b63d90670a00dbe3",
+      "state": "applicable",
+      "uuid": "ed0789fa-10db-50b3-94da-03266d70be0f",
+      "version": "6.0.0+1"
+    },
+    "ed080073-db63-57db-a029-74e11ae80737": {
+      "name": "libasyncns_jll",
+      "record": {
+        "jll": {
+          "artifact": "libasyncns",
+          "artifact_tree": "a060c48acc19442c7d69f27469fa408ee6401af2",
+          "declaration": "wrapper",
+          "name": "libasyncns_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libasyncns",
+              "path": "lib/libasyncns.so",
+              "soname": "libasyncns.so.0"
+            }
+          ],
+          "source_tree": "38a54b0ebad9bc225a38106ff66b7827fac5bd9e",
+          "source_url": "https://storage.julialang.net/package/ed080073-db63-57db-a029-74e11ae80737/38a54b0ebad9bc225a38106ff66b7827fac5bd9e",
+          "uuid": "ed080073-db63-57db-a029-74e11ae80737",
+          "version": "0.8.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "38a54b0ebad9bc225a38106ff66b7827fac5bd9e",
+      "state": "applicable",
+      "uuid": "ed080073-db63-57db-a029-74e11ae80737",
+      "version": "0.8.0+0"
+    },
+    "ed1357da-d9e6-57e3-b342-6130e0ca2d5e": {
+      "name": "Goalign_jll",
+      "record": {
+        "jll": {
+          "artifact": "Goalign",
+          "artifact_tree": "9d864caabaea5b80296a3522c5e0c0856930d17a",
+          "declaration": "wrapper",
+          "name": "Goalign_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "goalign",
+              "path": "bin/goalign"
+            }
+          ],
+          "source_tree": "dcd9597eb9509be666afaeb8ad3a3ca1e8bee6a6",
+          "source_url": "https://storage.julialang.net/package/ed1357da-d9e6-57e3-b342-6130e0ca2d5e/dcd9597eb9509be666afaeb8ad3a3ca1e8bee6a6",
+          "uuid": "ed1357da-d9e6-57e3-b342-6130e0ca2d5e",
+          "version": "0.3.5+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "dcd9597eb9509be666afaeb8ad3a3ca1e8bee6a6",
+      "state": "applicable",
+      "uuid": "ed1357da-d9e6-57e3-b342-6130e0ca2d5e",
+      "version": "0.3.5+0"
+    },
+    "ed23c2a5-89c4-5d52-b0ca-9d53aadf8c45": {
+      "name": "kubectl_jll",
+      "record": {
+        "jll": {
+          "artifact": "kubectl",
+          "artifact_tree": "5d4f97afc577e64281e392251bc6afe7216a24ee",
+          "declaration": "wrapper",
+          "name": "kubectl_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "kubectl",
+              "path": "bin/kubectl"
+            }
+          ],
+          "source_tree": "9da6817ea1cc412c2f81e37c5c9e7a7f5a5c0563",
+          "source_url": "https://storage.julialang.net/package/ed23c2a5-89c4-5d52-b0ca-9d53aadf8c45/9da6817ea1cc412c2f81e37c5c9e7a7f5a5c0563",
+          "uuid": "ed23c2a5-89c4-5d52-b0ca-9d53aadf8c45",
+          "version": "1.30.1+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "9da6817ea1cc412c2f81e37c5c9e7a7f5a5c0563",
+      "state": "applicable",
+      "uuid": "ed23c2a5-89c4-5d52-b0ca-9d53aadf8c45",
+      "version": "1.30.1+0"
+    },
+    "ed5aba05-e74d-5cf7-8b09-107ba3463b8e": {
+      "name": "acl_jll",
+      "record": {
+        "jll": {
+          "artifact": "acl",
+          "artifact_tree": "31f99349056b1f6f07ea09ff2505865e5889d8a0",
+          "declaration": "wrapper",
+          "name": "acl_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libacl",
+              "path": "lib/libacl.so",
+              "soname": "libacl.so.1"
+            },
+            {
+              "kind": "executable",
+              "name": "chacl",
+              "path": "bin/chacl"
+            },
+            {
+              "kind": "executable",
+              "name": "getfacl",
+              "path": "bin/getfacl"
+            },
+            {
+              "kind": "executable",
+              "name": "setfacl",
+              "path": "bin/setfacl"
+            }
+          ],
+          "source_tree": "3ffd8bf314cf40835263d8186c27fcc2397c1c34",
+          "source_url": "https://storage.julialang.net/package/ed5aba05-e74d-5cf7-8b09-107ba3463b8e/3ffd8bf314cf40835263d8186c27fcc2397c1c34",
+          "uuid": "ed5aba05-e74d-5cf7-8b09-107ba3463b8e",
+          "version": "2.4.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "3ffd8bf314cf40835263d8186c27fcc2397c1c34",
+      "state": "applicable",
+      "uuid": "ed5aba05-e74d-5cf7-8b09-107ba3463b8e",
+      "version": "2.4.0+0"
+    },
+    "ed655b5c-2aa3-5cc1-b78c-7837dafe1f1f": {
+      "name": "cephes_jll",
+      "record": {
+        "jll": {
+          "artifact": "cephes",
+          "artifact_tree": "1817f6e96804d1a8101da05ea5e2ad9eeca33b80",
+          "declaration": "wrapper",
+          "name": "cephes_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libcephes",
+              "path": "lib/libcephes.so",
+              "soname": "libcephes.so"
+            }
+          ],
+          "source_tree": "b0e6bcec48fa1b9f5a2dc797cb919491eedd05cf",
+          "source_url": "https://storage.julialang.net/package/ed655b5c-2aa3-5cc1-b78c-7837dafe1f1f/b0e6bcec48fa1b9f5a2dc797cb919491eedd05cf",
+          "uuid": "ed655b5c-2aa3-5cc1-b78c-7837dafe1f1f",
+          "version": "1.0.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "b0e6bcec48fa1b9f5a2dc797cb919491eedd05cf",
+      "state": "applicable",
+      "uuid": "ed655b5c-2aa3-5cc1-b78c-7837dafe1f1f",
+      "version": "1.0.0+0"
+    },
+    "eddcc1f7-2d42-55ad-abc0-463b4ff6875a": {
+      "name": "Atomsk_jll",
+      "record": {
+        "jll": {
+          "artifact": "Atomsk",
+          "name": "Atomsk_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "56fa01543edd6312f942c5d711f1cdc050526b00",
+          "source_url": "https://storage.julialang.net/package/eddcc1f7-2d42-55ad-abc0-463b4ff6875a/56fa01543edd6312f942c5d711f1cdc050526b00",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "eddcc1f7-2d42-55ad-abc0-463b4ff6875a",
+          "version": "0.12.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "56fa01543edd6312f942c5d711f1cdc050526b00",
+      "state": "pending",
+      "uuid": "eddcc1f7-2d42-55ad-abc0-463b4ff6875a",
+      "version": "0.12.0+0"
+    },
+    "ede63266-ebff-546c-83e0-1c6fb6d0efc8": {
+      "name": "Qt_jll",
+      "record": {
+        "jll": {
+          "artifact": "Qt",
+          "name": "Qt_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "32d763e4624ff5df9ad399aa29feeda5a5f5c43f",
+          "source_url": "https://storage.julialang.net/package/ede63266-ebff-546c-83e0-1c6fb6d0efc8/32d763e4624ff5df9ad399aa29feeda5a5f5c43f",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ede63266-ebff-546c-83e0-1c6fb6d0efc8",
+          "version": "5.15.2+3"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "32d763e4624ff5df9ad399aa29feeda5a5f5c43f",
+      "state": "pending",
+      "uuid": "ede63266-ebff-546c-83e0-1c6fb6d0efc8",
+      "version": "5.15.2+3"
+    },
+    "edf6cd94-1a94-567d-837e-37d1f3b87eed": {
+      "name": "GAP_pkg_cddinterface_jll",
+      "record": {
+        "jll": {
+          "artifact": "GAP_pkg_cddinterface",
+          "artifact_tree": "7a51e7a2a2b3f12c3060e87039b98225dc9e112b",
+          "declaration": "wrapper",
+          "name": "GAP_pkg_cddinterface_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "file",
+              "name": "CddInterface",
+              "path": "lib/gap/CddInterface.so"
+            }
+          ],
+          "source_tree": "602ad8a94ef441576a693f37519d7ed71a3e399f",
+          "source_url": "https://storage.julialang.net/package/edf6cd94-1a94-567d-837e-37d1f3b87eed/602ad8a94ef441576a693f37519d7ed71a3e399f",
+          "uuid": "edf6cd94-1a94-567d-837e-37d1f3b87eed",
+          "version": "202600.30200.1+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "602ad8a94ef441576a693f37519d7ed71a3e399f",
+      "state": "applicable",
+      "uuid": "edf6cd94-1a94-567d-837e-37d1f3b87eed",
+      "version": "202600.30200.1+0"
+    },
+    "ee02ff01-307c-5f43-b4c2-04ffc4645b0f": {
+      "name": "faust_jll",
+      "record": {
+        "jll": {
+          "artifact": "faust",
+          "name": "faust_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "20b4d6da8751dffb82c592a0f012a83c3aa4228b",
+          "source_url": "https://storage.julialang.net/package/ee02ff01-307c-5f43-b4c2-04ffc4645b0f/20b4d6da8751dffb82c592a0f012a83c3aa4228b",
+          "unresolved": "Unselected artifact variants: cxxstring_abi, llvm_version",
+          "uuid": "ee02ff01-307c-5f43-b4c2-04ffc4645b0f",
+          "version": "2.40.10+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi, llvm_version",
+        "status": "Unknown"
+      },
+      "source_tree": "20b4d6da8751dffb82c592a0f012a83c3aa4228b",
+      "state": "pending",
+      "uuid": "ee02ff01-307c-5f43-b4c2-04ffc4645b0f",
+      "version": "2.40.10+0"
+    },
+    "ee1fde0b-3d02-5ea6-8484-8dfef6360eab": {
+      "name": "Dbus_jll",
+      "record": {
+        "jll": {
+          "artifact": "Dbus",
+          "artifact_tree": "7882cd1425db289a3e1703b83c7e8678e7f397d9",
+          "declaration": "wrapper",
+          "name": "Dbus_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libdbus",
+              "path": "lib/libdbus-1.so",
+              "soname": "libdbus-1.so.3"
+            },
+            {
+              "kind": "executable",
+              "name": "dbus_daemon",
+              "path": "bin/dbus-daemon"
+            }
+          ],
+          "source_tree": "473e9afc9cf30814eb67ffa5f2db7df82c3ad9fd",
+          "source_url": "https://storage.julialang.net/package/ee1fde0b-3d02-5ea6-8484-8dfef6360eab/473e9afc9cf30814eb67ffa5f2db7df82c3ad9fd",
+          "uuid": "ee1fde0b-3d02-5ea6-8484-8dfef6360eab",
+          "version": "1.16.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "473e9afc9cf30814eb67ffa5f2db7df82c3ad9fd",
+      "state": "applicable",
+      "uuid": "ee1fde0b-3d02-5ea6-8484-8dfef6360eab",
+      "version": "1.16.2+0"
+    },
+    "ee697234-451c-51c9-b102-303d89a9c3a0": {
+      "name": "ReferenceBLAS_jll",
+      "record": {
+        "jll": {
+          "artifact": "ReferenceBLAS",
+          "name": "ReferenceBLAS_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "37e2817c58e8d2a444d8f44fe450e22a05cb9ec6",
+          "source_url": "https://storage.julialang.net/package/ee697234-451c-51c9-b102-303d89a9c3a0/37e2817c58e8d2a444d8f44fe450e22a05cb9ec6",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "ee697234-451c-51c9-b102-303d89a9c3a0",
+          "version": "3.12.1+1"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "37e2817c58e8d2a444d8f44fe450e22a05cb9ec6",
+      "state": "pending",
+      "uuid": "ee697234-451c-51c9-b102-303d89a9c3a0",
+      "version": "3.12.1+1"
+    },
+    "eead4c12-a8c2-5c95-a405-009094e72470": {
+      "name": "web3go_jll",
+      "record": {
+        "jll": {
+          "artifact": "web3go",
+          "artifact_tree": "35fdd16c70d16f0891f629eff85ea2352482985e",
+          "declaration": "wrapper",
+          "name": "web3go_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "web3",
+              "path": "bin/web3"
+            }
+          ],
+          "source_tree": "2325a3d6ee84a56fc335ec01ad4c62f3a48c5eda",
+          "source_url": "https://storage.julialang.net/package/eead4c12-a8c2-5c95-a405-009094e72470/2325a3d6ee84a56fc335ec01ad4c62f3a48c5eda",
+          "uuid": "eead4c12-a8c2-5c95-a405-009094e72470",
+          "version": "0.2.89+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "2325a3d6ee84a56fc335ec01ad4c62f3a48c5eda",
+      "state": "applicable",
+      "uuid": "eead4c12-a8c2-5c95-a405-009094e72470",
+      "version": "0.2.89+0"
+    },
+    "eead6e0c-2d5b-5641-a95c-b722de96d551": {
+      "name": "PRIMA_jll",
+      "record": {
+        "jll": {
+          "artifact": "PRIMA",
+          "name": "PRIMA_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "1c26e9beed38fc77902023e93fc2358645495c8f",
+          "source_url": "https://storage.julialang.net/package/eead6e0c-2d5b-5641-a95c-b722de96d551/1c26e9beed38fc77902023e93fc2358645495c8f",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "eead6e0c-2d5b-5641-a95c-b722de96d551",
+          "version": "0.7.2+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "1c26e9beed38fc77902023e93fc2358645495c8f",
+      "state": "pending",
+      "uuid": "eead6e0c-2d5b-5641-a95c-b722de96d551",
+      "version": "0.7.2+0"
+    },
+    "eeb7bb4a-9a32-53d0-9978-007222276d6f": {
+      "name": "figtree_jll",
+      "record": {
+        "jll": {
+          "artifact": "figtree",
+          "artifact_tree": "603afccbcc0a904b7b1257c0cfac3ddcae1a1bc9",
+          "declaration": "wrapper",
+          "name": "figtree_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libann_figtree_version",
+              "path": "lib/libann_figtree_version.so",
+              "soname": "libann_figtree_version.so"
+            },
+            {
+              "kind": "library",
+              "name": "libfigtree",
+              "path": "lib/libfigtree.so",
+              "soname": "libfigtree.so"
+            }
+          ],
+          "source_tree": "6cf958e7436f917aab5fbffb25dfac632ed0f882",
+          "source_url": "https://storage.julialang.net/package/eeb7bb4a-9a32-53d0-9978-007222276d6f/6cf958e7436f917aab5fbffb25dfac632ed0f882",
+          "uuid": "eeb7bb4a-9a32-53d0-9978-007222276d6f",
+          "version": "0.9.3+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "6cf958e7436f917aab5fbffb25dfac632ed0f882",
+      "state": "applicable",
+      "uuid": "eeb7bb4a-9a32-53d0-9978-007222276d6f",
+      "version": "0.9.3+0"
+    },
+    "eed1d86a-c4b9-5957-a3fd-78c3dc15849c": {
+      "name": "Darknet_CUDA_jll",
+      "record": {
+        "jll": {
+          "artifact": "Darknet_CUDA",
+          "name": "Darknet_CUDA_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "621d6538c30cc5af3354083784a2ca9f952c5da3",
+          "source_url": "https://storage.julialang.net/package/eed1d86a-c4b9-5957-a3fd-78c3dc15849c/621d6538c30cc5af3354083784a2ca9f952c5da3",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "eed1d86a-c4b9-5957-a3fd-78c3dc15849c",
+          "version": "2020.6.5+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "621d6538c30cc5af3354083784a2ca9f952c5da3",
+      "state": "pending",
+      "uuid": "eed1d86a-c4b9-5957-a3fd-78c3dc15849c",
+      "version": "2020.6.5+0"
+    },
+    "eed32e3e-a7c5-5bf9-9121-5cf3ab653887": {
+      "name": "squashfs_tools_jll",
+      "record": {
+        "jll": {
+          "artifact": "squashfs_tools",
+          "artifact_tree": "5a4885e7ee8a066b9168734634afb568e88d0437",
+          "declaration": "wrapper",
+          "name": "squashfs_tools_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "mksquashfs",
+              "path": "bin/mksquashfs"
+            },
+            {
+              "kind": "executable",
+              "name": "unsquashfs",
+              "path": "bin/unsquashfs"
+            }
+          ],
+          "source_tree": "fc5953521f0535f4ea4c51682506dd0456dc56c8",
+          "source_url": "https://storage.julialang.net/package/eed32e3e-a7c5-5bf9-9121-5cf3ab653887/fc5953521f0535f4ea4c51682506dd0456dc56c8",
+          "uuid": "eed32e3e-a7c5-5bf9-9121-5cf3ab653887",
+          "version": "4.7.5+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "fc5953521f0535f4ea4c51682506dd0456dc56c8",
+      "state": "applicable",
+      "uuid": "eed32e3e-a7c5-5bf9-9121-5cf3ab653887",
+      "version": "4.7.5+0"
+    },
+    "eef66a8b-8d7a-5724-a8d2-7c31ae1e29ed": {
+      "name": "libcap_jll",
+      "record": {
+        "jll": {
+          "artifact": "libcap",
+          "artifact_tree": "bfef28c8d196e5dc0d71f5672ecbe5577c08c577",
+          "declaration": "wrapper",
+          "name": "libcap_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "file",
+              "name": "capability_h",
+              "path": "include/sys/capability.h"
+            },
+            {
+              "kind": "library",
+              "name": "libcap",
+              "path": "lib/libcap.so",
+              "soname": "libcap.so.2"
+            }
+          ],
+          "source_tree": "d69a17d571924ac299fb28f2fb59ad43c9f4c6f2",
+          "source_url": "https://storage.julialang.net/package/eef66a8b-8d7a-5724-a8d2-7c31ae1e29ed/d69a17d571924ac299fb28f2fb59ad43c9f4c6f2",
+          "uuid": "eef66a8b-8d7a-5724-a8d2-7c31ae1e29ed",
+          "version": "2.76.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "d69a17d571924ac299fb28f2fb59ad43c9f4c6f2",
+      "state": "applicable",
+      "uuid": "eef66a8b-8d7a-5724-a8d2-7c31ae1e29ed",
+      "version": "2.76.0+0"
+    },
+    "eef8b2eb-50cb-54da-ad81-a1e64fa68590": {
+      "name": "Clay_jll",
+      "record": {
+        "jll": {
+          "artifact": "Clay",
+          "artifact_tree": "d956f13c857383b37a0b57980087521ff7904efe",
+          "declaration": "wrapper",
+          "name": "Clay_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libclay",
+              "path": "lib/libclay.so",
+              "soname": "libclay.so"
+            }
+          ],
+          "source_tree": "8595f7d4fe7b8f1323b41243cc7062472cff225a",
+          "source_url": "https://storage.julialang.net/package/eef8b2eb-50cb-54da-ad81-a1e64fa68590/8595f7d4fe7b8f1323b41243cc7062472cff225a",
+          "uuid": "eef8b2eb-50cb-54da-ad81-a1e64fa68590",
+          "version": "0.1.2+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "8595f7d4fe7b8f1323b41243cc7062472cff225a",
+      "state": "applicable",
+      "uuid": "eef8b2eb-50cb-54da-ad81-a1e64fa68590",
+      "version": "0.1.2+0"
+    },
+    "ef259003-9f3a-5fc7-ae68-dce6b88dc7d6": {
+      "name": "MuesliMaterials_jll",
+      "record": {
+        "jll": {
+          "artifact": "MuesliMaterials",
+          "name": "MuesliMaterials_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "8222cce2619b20d02dd300f7af8e46e06cd15b16",
+          "source_url": "https://storage.julialang.net/package/ef259003-9f3a-5fc7-ae68-dce6b88dc7d6/8222cce2619b20d02dd300f7af8e46e06cd15b16",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ef259003-9f3a-5fc7-ae68-dce6b88dc7d6",
+          "version": "2.0.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "8222cce2619b20d02dd300f7af8e46e06cd15b16",
+      "state": "pending",
+      "uuid": "ef259003-9f3a-5fc7-ae68-dce6b88dc7d6",
+      "version": "2.0.0+0"
+    },
+    "ef34ea38-0a9e-523f-b228-55b6d5c13eb1": {
+      "name": "spectra_jll",
+      "record": {
+        "jll": {
+          "artifact": "spectra",
+          "artifact_tree": "83b2c50756ca8e5442e01cd798d51e8c80b7142c",
+          "declaration": "wrapper",
+          "name": "spectra_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "cb19bc390dc2a71113b04e686dd9923645b6b760",
+          "source_url": "https://storage.julialang.net/package/ef34ea38-0a9e-523f-b228-55b6d5c13eb1/cb19bc390dc2a71113b04e686dd9923645b6b760",
+          "unresolved": "Incomplete or unsupported static declarations",
+          "uuid": "ef34ea38-0a9e-523f-b228-55b6d5c13eb1",
+          "version": "1.2.0+0"
+        },
+        "providers": [],
+        "reason": "Incomplete or unsupported static declarations",
+        "status": "Unknown"
+      },
+      "source_tree": "cb19bc390dc2a71113b04e686dd9923645b6b760",
+      "state": "pending",
+      "uuid": "ef34ea38-0a9e-523f-b228-55b6d5c13eb1",
+      "version": "1.2.0+0"
+    },
+    "ef3b0bb0-9dc6-5204-90f3-946fd7d0da3e": {
+      "name": "HELICS_jll",
+      "record": {
+        "jll": {
+          "artifact": "HELICS",
+          "name": "HELICS_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "40de431d80b0fc4a7d6315d5912418ddfd819686",
+          "source_url": "https://storage.julialang.net/package/ef3b0bb0-9dc6-5204-90f3-946fd7d0da3e/40de431d80b0fc4a7d6315d5912418ddfd819686",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ef3b0bb0-9dc6-5204-90f3-946fd7d0da3e",
+          "version": "3.6.1+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "40de431d80b0fc4a7d6315d5912418ddfd819686",
+      "state": "pending",
+      "uuid": "ef3b0bb0-9dc6-5204-90f3-946fd7d0da3e",
+      "version": "3.6.1+0"
+    },
+    "ef6e0fe3-e6ef-59c0-bde6-4989574699e0": {
+      "name": "NVPTX_LLVM_Backend_jll",
+      "record": {
+        "jll": {
+          "artifact": "NVPTX_LLVM_Backend",
+          "name": "NVPTX_LLVM_Backend_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "ba00d1986c083cfdd75cbb3d10146d7b85d236c0",
+          "source_url": "https://storage.julialang.net/package/ef6e0fe3-e6ef-59c0-bde6-4989574699e0/ba00d1986c083cfdd75cbb3d10146d7b85d236c0",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ef6e0fe3-e6ef-59c0-bde6-4989574699e0",
+          "version": "23.1.2+5"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "ba00d1986c083cfdd75cbb3d10146d7b85d236c0",
+      "state": "pending",
+      "uuid": "ef6e0fe3-e6ef-59c0-bde6-4989574699e0",
+      "version": "23.1.2+5"
+    },
+    "ef860afa-341e-548b-93de-15e6b165854a": {
+      "name": "pugixml_jll",
+      "record": {
+        "jll": {
+          "artifact": "pugixml",
+          "name": "pugixml_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "44d4559d7dfce172eafd7885ee082c955aff8deb",
+          "source_url": "https://storage.julialang.net/package/ef860afa-341e-548b-93de-15e6b165854a/44d4559d7dfce172eafd7885ee082c955aff8deb",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "ef860afa-341e-548b-93de-15e6b165854a",
+          "version": "1.16.0+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "44d4559d7dfce172eafd7885ee082c955aff8deb",
+      "state": "pending",
+      "uuid": "ef860afa-341e-548b-93de-15e6b165854a",
+      "version": "1.16.0+0"
+    },
+    "ef9ae936-2359-5275-affc-9ef3e9d423a4": {
+      "name": "Xorg_xf86vidmodeproto_jll",
+      "record": {
+        "jll": {
+          "artifact": "Xorg_xf86vidmodeproto",
+          "artifact_tree": "c199ff71c3f40211da070e2ea14f007c6110a035",
+          "declaration": "wrapper",
+          "name": "Xorg_xf86vidmodeproto_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "0116611baaba796b7294cd4f6b4f5958cc65f6b9",
+          "source_url": "https://storage.julialang.net/package/ef9ae936-2359-5275-affc-9ef3e9d423a4/0116611baaba796b7294cd4f6b4f5958cc65f6b9",
+          "unresolved": "Incomplete or unsupported static declarations",
+          "uuid": "ef9ae936-2359-5275-affc-9ef3e9d423a4",
+          "version": "2.3.1+1"
+        },
+        "providers": [],
+        "reason": "Incomplete or unsupported static declarations",
+        "status": "Unknown"
+      },
+      "source_tree": "0116611baaba796b7294cd4f6b4f5958cc65f6b9",
+      "state": "pending",
+      "uuid": "ef9ae936-2359-5275-affc-9ef3e9d423a4",
+      "version": "2.3.1+1"
+    },
+    "efcefdf7-47ab-520b-bdef-62a2eaa19f15": {
+      "name": "PCRE2_jll",
+      "record": {
+        "jll": {
+          "artifact": "PCRE2",
+          "name": "PCRE2_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "936ee5ab4aa315d963cf20320f54e25f09bec842",
+          "source_url": "https://storage.julialang.net/package/efcefdf7-47ab-520b-bdef-62a2eaa19f15/936ee5ab4aa315d963cf20320f54e25f09bec842",
+          "unresolved": "Unselected artifact variants: sanitize",
+          "uuid": "efcefdf7-47ab-520b-bdef-62a2eaa19f15",
+          "version": "10.50.0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: sanitize",
+        "status": "Unknown"
+      },
+      "source_tree": "936ee5ab4aa315d963cf20320f54e25f09bec842",
+      "state": "pending",
+      "uuid": "efcefdf7-47ab-520b-bdef-62a2eaa19f15",
+      "version": "10.50.0"
+    },
+    "efd4563f-dd60-5f77-b4e3-8d1993cf4f0d": {
+      "name": "gocloc_jll",
+      "record": {
+        "jll": {
+          "artifact": "gocloc",
+          "artifact_tree": "f16fc36450591b8307f9d669c8c43c7d5e26a523",
+          "declaration": "wrapper",
+          "name": "gocloc_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "executable",
+              "name": "gocloc",
+              "path": "bin/gocloc"
+            }
+          ],
+          "source_tree": "c48d90786a5445a949bcfebc7abd10c636c0bfc7",
+          "source_url": "https://storage.julialang.net/package/efd4563f-dd60-5f77-b4e3-8d1993cf4f0d/c48d90786a5445a949bcfebc7abd10c636c0bfc7",
+          "uuid": "efd4563f-dd60-5f77-b4e3-8d1993cf4f0d",
+          "version": "0.4.1+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "c48d90786a5445a949bcfebc7abd10c636c0bfc7",
+      "state": "applicable",
+      "uuid": "efd4563f-dd60-5f77-b4e3-8d1993cf4f0d",
+      "version": "0.4.1+0"
+    },
+    "efd95c89-babc-5260-8753-618084eaf9d7": {
+      "name": "Tesseract_jll",
+      "record": {
+        "jll": {
+          "artifact": "Tesseract",
+          "name": "Tesseract_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "88deefec244e5069dfd7ab977c7b1bdba575fd38",
+          "source_url": "https://storage.julialang.net/package/efd95c89-babc-5260-8753-618084eaf9d7/88deefec244e5069dfd7ab977c7b1bdba575fd38",
+          "unresolved": "Unselected artifact variants: cxxstring_abi",
+          "uuid": "efd95c89-babc-5260-8753-618084eaf9d7",
+          "version": "5.5.5+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: cxxstring_abi",
+        "status": "Unknown"
+      },
+      "source_tree": "88deefec244e5069dfd7ab977c7b1bdba575fd38",
+      "state": "pending",
+      "uuid": "efd95c89-babc-5260-8753-618084eaf9d7",
+      "version": "5.5.5+0"
+    },
+    "efe28fd5-8261-553b-a9e1-b2916fc3738e": {
+      "name": "OpenSpecFun_jll",
+      "record": {
+        "jll": {
+          "artifact": "OpenSpecFun",
+          "name": "OpenSpecFun_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [],
+          "source_tree": "1346c9208249809840c91b26703912dff463d335",
+          "source_url": "https://storage.julialang.net/package/efe28fd5-8261-553b-a9e1-b2916fc3738e/1346c9208249809840c91b26703912dff463d335",
+          "unresolved": "Unselected artifact variants: libgfortran_version",
+          "uuid": "efe28fd5-8261-553b-a9e1-b2916fc3738e",
+          "version": "0.5.6+0"
+        },
+        "providers": [],
+        "reason": "Unselected artifact variants: libgfortran_version",
+        "status": "Unknown"
+      },
+      "source_tree": "1346c9208249809840c91b26703912dff463d335",
+      "state": "pending",
+      "uuid": "efe28fd5-8261-553b-a9e1-b2916fc3738e",
+      "version": "0.5.6+0"
+    }
+  },
+  "format": 1,
+  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
+  "generator": "0.2.0"
+}

@@ -1,0 +1,59 @@
+{
+  "Bzip2_jll": [
+    "bzip2"
+  ],
+  "Expat_jll": [
+    "libexpat"
+  ],
+  "FreeType2_jll": [
+    "libfreetype6"
+  ],
+  "HarfBuzz_ICU_jll": [
+    "libharfbuzz"
+  ],
+  "HarfBuzz_jll": [
+    "libharfbuzz"
+  ],
+  "JpegTurbo_jll": [
+    "libjpeg-turbo"
+  ],
+  "LibGD_jll": [
+    "libgd"
+  ],
+  "Libffi_jll": [
+    "libffi"
+  ],
+  "Libglvnd_jll": [
+    "libegl",
+    "libgl",
+    "libglvnd",
+    "libglx"
+  ],
+  "Libiconv_jll": [
+    "libiconv"
+  ],
+  "Libuuid_jll": [
+    "libuuid"
+  ],
+  "Pango_jll": [
+    "libpango"
+  ],
+  "XZ_jll": [
+    "liblzma"
+  ],
+  "Zstd_jll": [
+    "zstd"
+  ],
+  "libdeflate_jll": [
+    "libdeflate"
+  ],
+  "libdrm_jll": [
+    "libdrm"
+  ],
+  "libedit_jll": [
+    "libedit"
+  ],
+  "util_linux_jll": [
+    "libuuid"
+  ]
+}

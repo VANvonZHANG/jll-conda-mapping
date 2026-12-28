@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Static mapping files",
+  "oneOf": [
+    {"$ref": "#/$defs/names"},
+    {"$ref": "#/$defs/index"},
+    {"$ref": "#/$defs/shard"},
+    {"$ref": "#/$defs/coverage"}
+  ],
+  "$defs": {
+    "strings": {
+      "type": "array", "uniqueItems": true, "minItems": 1,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "names": {"type": "object", "additionalProperties": {"$ref": "#/$defs/strings"}},
+    "header": {
+      "type": "object",
+      "required": ["format", "generator", "general_commit"],
+      "properties": {
+        "format": {"const": 1},
+        "generator": {"type": "string", "minLength": 1},
+        "general_commit": {"type": "string", "pattern": "^[a-f0-9]{40}$"}
+      }
+    },
+    "index": {
+      "$ref": "#/$defs/header",
+      "required": ["lookup", "sha256"],
+      "unevaluatedProperties": false,
+      "properties": {
+        "lookup": {
+          "type": "object", "required": ["jll", "product", "build"],
+          "additionalProperties": {"$ref": "#/$defs/names"}
+        },
+        "sha256": {
+          "type": "object", "required": ["conda-forge.json", "coverage.json"],
+          "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+        }
+      }
+    },
+    "shard": {
+      "$ref": "#/$defs/header",
+      "required": ["entries"],
+      "unevaluatedProperties": false,
+      "properties": {
+        "entries": {
+          "type": "object", "minProperties": 1,
+          "additionalProperties": {"$ref": "#/$defs/row"}
+        }
+      }
+    },
+    "row": {
+      "type": "object", "required": ["uuid", "name", "state"],
+      "additionalProperties": false,
+      "properties": {
+        "uuid": {"type": "string", "pattern": "^[a-f0-9-]{36}$"},
+        "name": {"type": "string", "pattern": "_jll$"},
+        "version": {"type": "string"},
+        "source_tree": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
+        "state": {"enum": ["applicable", "inapplicable", "pending", "unscanned"]},
+        "reason": {"type": "string", "minLength": 1},
+        "record": {"$ref": "candidates-v1.json#/$defs/record"},
+        "history": {"type": "array", "items": {"$ref": "candidates-v1.json#/$defs/record"}}
+      },
+      "oneOf": [{"required": ["record"]}, {"required": ["reason"]}]
+    },
+    "coverage": {
+      "$ref": "#/$defs/header",
+      "required": ["platform", "registered", "applicable", "inapplicable", "pending", "unscanned", "candidate", "complete", "partial_only", "no_match", "historical_records", "conda_builds"],
+      "properties": {"platform": {"const": "x86_64-linux-gnu"}},
+      "unevaluatedProperties": {"type": "integer", "minimum": 0}
+    }
+  }
+}

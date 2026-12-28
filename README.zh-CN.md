@@ -8,25 +8,28 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 ## 进度与范围
 
-[首批样例](sample/candidates.json)包含 6 个 JLL 和 7 个 conda-forge 构建。其中 5 个 JLL 至少有一个候选构建覆盖全部声明产品。HDF5 缺少选择变体的条件，结果仍为未知。扩大覆盖范围、每日更新和兼容性审核均在计划中。
+从[名称表](mappings/v1/conda-forge.json)、[精确索引](mappings/v1/index.json)和[覆盖报告](mappings/v1/coverage.json)开始。[查询指南](docs/queries.md)介绍如何在同一个提交上按 JLL、构建或产品查询。
 
-## 重放样例
+清单包含 1,960 个已注册 JLL。其中 1,959 个有符合条件的稳定版，均已扫描。能确定目标平台和产品需求的有 972 个。在[抽样的 31 个 conda-forge 构建](docs/channel.md)中，18 个近期 JLL 找到了候选。其中 13 个由单一构建覆盖全部产品，另外 5 个仅部分匹配。大多数渠道构建和历史 JLL 版本尚未扫描。每日更新和兼容性审核仍在计划中。
+
+## 重放映射
 
 在安装了 Pixi 的 Linux x86-64 上，从仓库根目录运行以下命令。
 
 ```sh
 pixi run --locked test
 pixi run --locked generate
-git diff --exit-code -- sample/candidates.json
+pixi run --locked views
+git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
-环境准备好后，重放只用[本地元数据](sample/inputs.json)。在干净的工作区中，最后一条命令不会显示差异。在线更新输入请参阅[采集说明](sample/README.md)，字段定义见 [JSON Schema](schema/candidates-v1.json)。
+环境准备好后，重放只用本地元数据。在干净的工作区中，最后一条命令不会显示差异。[注册表扫描](docs/registry.md)、[原始样例](sample/README.md)和[补充文件清单](docs/channel.md)分别提供在线更新命令。
 
 ## 如何解读匹配结果
 
 候选表示找到了可能的提供者。即使文件齐全，接口和运行时兼容性仍需验证。复用前，使用方还要核对具体构建、适用证据、批准记录和本机环境。本项目不安装软件，也不更改环境。
 
-计划通过 GitHub 发布静态 JSON。读取名称索引和精确记录时，使用同一个 Git 提交，也可以离线保存该版本。读取 JSON 无需 Julia、Python 或 Pixi。开发者通过 Pixi 运行 Python 生成器。
+映射通过 GitHub 提供静态 JSON。读取名称索引和精确记录时，使用同一个 Git 提交，也可以离线保存该版本。读取 JSON 无需 Julia、Python 或 Pixi。开发者通过 Pixi 运行 Python 生成器。
 
 ## 数据来源与许可
 
