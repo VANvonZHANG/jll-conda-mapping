@@ -1,0 +1,696 @@
+{
+  "builds": [
+    {
+      "build": {
+        "build": "hb78ec9c_7",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "zstd",
+        "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+        "version": "1.5.7"
+      },
+      "files": {
+        "bin/unzstd": {
+          "link_target": "zstd"
+        },
+        "bin/zstd": {
+          "executable": true
+        },
+        "bin/zstdcat": {
+          "link_target": "zstd"
+        },
+        "bin/zstdgrep": {
+          "executable": true
+        },
+        "bin/zstdless": {
+          "executable": true
+        },
+        "bin/zstdmt": {
+          "link_target": "zstd"
+        },
+        "etc/conda/test-files/zstd/1/cf_test/CMakeLists.txt": {
+          "executable": false
+        },
+        "include/zdict.h": {
+          "executable": false
+        },
+        "include/zstd.h": {
+          "executable": false
+        },
+        "include/zstd_errors.h": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfig.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfigVersion.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets-release.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets.cmake": {
+          "executable": false
+        },
+        "lib/libzstd.so": {
+          "link_target": "libzstd.so.1"
+        },
+        "lib/libzstd.so.1": {
+          "link_target": "libzstd.so.1.5.7"
+        },
+        "lib/libzstd.so.1.5.7": {
+          "executable": true
+        },
+        "lib/pkgconfig/libzstd.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h5c3369b_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "zstd",
+        "sha256": "9be09472e95d66a2785b4cea74e7705b3da1e31202d5fcf6127aaa4d8557eb61",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+        "version": "1.6.0"
+      },
+      "files": {
+        "bin/unzstd": {
+          "link_target": "zstd"
+        },
+        "bin/zstd": {
+          "executable": true
+        },
+        "bin/zstdcat": {
+          "link_target": "zstd"
+        },
+        "bin/zstdgrep": {
+          "executable": true
+        },
+        "bin/zstdless": {
+          "executable": true
+        },
+        "bin/zstdmt": {
+          "link_target": "zstd"
+        },
+        "etc/conda/test-files/zstd/1/cf_test/CMakeLists.txt": {
+          "executable": false
+        },
+        "include/zdict.h": {
+          "executable": false
+        },
+        "include/zstd.h": {
+          "executable": false
+        },
+        "include/zstd_errors.h": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfig.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdConfigVersion.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets_shared-release.cmake": {
+          "executable": false
+        },
+        "lib/cmake/zstd/zstdTargets_shared.cmake": {
+          "executable": false
+        },
+        "lib/libzstd.so": {
+          "link_target": "libzstd.so.1"
+        },
+        "lib/libzstd.so.1": {
+          "link_target": "libzstd.so.1.6.0"
+        },
+        "lib/libzstd.so.1.6.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/libzstd.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "ha770c72_0",
+        "channel": "conda-forge",
+        "depends": [
+          "libharfbuzz-devel 15.0.0 h23af247_0"
+        ],
+        "name": "harfbuzz",
+        "sha256": "66e49a0888ad60b69766c8a82a4c5b8be0000b1b0d595710ffaba079fd717e5e",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/harfbuzz-15.0.0-ha770c72_0.conda",
+        "version": "15.0.0"
+      },
+      "files": {}
+    },
+    {
+      "build": {
+        "build": "h23af247_0",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "cairo >=1.18.6,<2.0a0",
+          "graphite2 >=1.3.15,<2.0a0",
+          "icu >=78.3,<79.0a0",
+          "libfreetype >=2.14.3",
+          "libfreetype6 >=2.14.3",
+          "libgcc >=15",
+          "libglib >=2.90.0,<3.0a0",
+          "libpng >=1.6.59,<1.7.0a0",
+          "libstdcxx >=15",
+          "libzlib >=1.3.2,<2.0a0"
+        ],
+        "name": "libharfbuzz",
+        "sha256": "d3190aedc31b449627ba5bdb8423a62fd234623ab99959c0a5a580e4d6ef6420",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.0.0-h23af247_0.conda",
+        "version": "15.0.0"
+      },
+      "files": {
+        "lib/girepository-1.0/HarfBuzz-0.0.typelib": {
+          "executable": false
+        },
+        "lib/libharfbuzz-cairo.so": {
+          "link_target": "libharfbuzz-cairo.so.0.61500.0"
+        },
+        "lib/libharfbuzz-cairo.so.0": {
+          "link_target": "libharfbuzz-cairo.so.0.61500.0"
+        },
+        "lib/libharfbuzz-cairo.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-gobject.so": {
+          "link_target": "libharfbuzz-gobject.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gobject.so.0": {
+          "link_target": "libharfbuzz-gobject.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gobject.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-gpu.so": {
+          "link_target": "libharfbuzz-gpu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gpu.so.0": {
+          "link_target": "libharfbuzz-gpu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-gpu.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-icu.so": {
+          "link_target": "libharfbuzz-icu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-icu.so.0": {
+          "link_target": "libharfbuzz-icu.so.0.61500.0"
+        },
+        "lib/libharfbuzz-icu.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-raster.so": {
+          "link_target": "libharfbuzz-raster.so.0.61500.0"
+        },
+        "lib/libharfbuzz-raster.so.0": {
+          "link_target": "libharfbuzz-raster.so.0.61500.0"
+        },
+        "lib/libharfbuzz-raster.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-subset.so": {
+          "link_target": "libharfbuzz-subset.so.0.61500.0"
+        },
+        "lib/libharfbuzz-subset.so.0": {
+          "link_target": "libharfbuzz-subset.so.0.61500.0"
+        },
+        "lib/libharfbuzz-subset.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz-vector.so": {
+          "link_target": "libharfbuzz-vector.so.0.61500.0"
+        },
+        "lib/libharfbuzz-vector.so.0": {
+          "link_target": "libharfbuzz-vector.so.0.61500.0"
+        },
+        "lib/libharfbuzz-vector.so.0.61500.0": {
+          "executable": true
+        },
+        "lib/libharfbuzz.so": {
+          "link_target": "libharfbuzz.so.0.61500.0"
+        },
+        "lib/libharfbuzz.so.0": {
+          "link_target": "libharfbuzz.so.0.61500.0"
+        },
+        "lib/libharfbuzz.so.0.61500.0": {
+          "executable": true
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "h0cb94f2_3",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libiconv",
+        "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "version": "1.18"
+      },
+      "files": {
+        "include/iconv.h": {
+          "executable": false
+        },
+        "include/libcharset.h": {
+          "executable": false
+        },
+        "include/localcharset.h": {
+          "executable": false
+        },
+        "lib/libcharset.a": {
+          "executable": false
+        },
+        "lib/libcharset.so": {
+          "link_target": "libcharset.so.1.0.0"
+        },
+        "lib/libcharset.so.1": {
+          "link_target": "libcharset.so.1.0.0"
+        },
+        "lib/libcharset.so.1.0.0": {
+          "executable": true
+        },
+        "lib/libiconv.a": {
+          "executable": false
+        },
+        "lib/libiconv.so": {
+          "link_target": "libiconv.so.2.7.0"
+        },
+        "lib/libiconv.so.2": {
+          "link_target": "libiconv.so.2.7.0"
+        },
+        "lib/libiconv.so.2.7.0": {
+          "executable": true
+        },
+        "share/locale/af/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/be/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/bg/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ca/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/cs/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/da/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/de/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/el/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/eo/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/es/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/et/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/fi/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/fr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ga/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/gl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/hr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/hu/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/id/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/it/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ja/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ka/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ko/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/lt/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/nl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/pl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/pt_BR/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/rm/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ro/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/ru/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sk/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sl/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sq/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/sv/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/tr/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/uk/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/vi/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/wa/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/zh_CN/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        },
+        "share/locale/zh_TW/LC_MESSAGES/libiconv.mo": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hcfc3c73_1",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=15"
+        ],
+        "name": "libuuid",
+        "sha256": "0e2e8f2daa9306e67f046e31092d637431d8cf0a26c407ab22401d108c2d4631",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda",
+        "version": "2.42.4"
+      },
+      "files": {
+        "include/uuid/uuid.h": {
+          "executable": false
+        },
+        "lib/libuuid.so": {
+          "link_target": "libuuid.so.1.3.0"
+        },
+        "lib/libuuid.so.1": {
+          "link_target": "libuuid.so.1.3.0"
+        },
+        "lib/libuuid.so.1.3.0": {
+          "executable": true
+        },
+        "lib/pkgconfig/uuid.pc": {
+          "executable": false
+        }
+      }
+    },
+    {
+      "build": {
+        "build": "hda65f42_10",
+        "channel": "conda-forge",
+        "depends": [
+          "__glibc >=2.17,<3.0.a0",
+          "libgcc >=14"
+        ],
+        "name": "bzip2",
+        "sha256": "1a0d382c515ebf55f8ee1f38c8b81bc95af5c2acc42ad53b66bc5df932032f96",
+        "subdir": "linux-64",
+        "url": "https://conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda",
+        "version": "1.0.8"
+      },
+      "files": {
+        "bin/bunzip2": {
+          "executable": true
+        },
+        "bin/bzcat": {
+          "executable": true
+        },
+        "bin/bzcmp": {
+          "link_target": "bzdiff"
+        },
+        "bin/bzdiff": {
+          "executable": true
+        },
+        "bin/bzegrep": {
+          "link_target": "bzgrep"
+        },
+        "bin/bzfgrep": {
+          "link_target": "bzgrep"
+        },
+        "bin/bzgrep": {
+          "executable": true
+        },
+        "bin/bzip2": {
+          "executable": true
+        },
+        "bin/bzip2recover": {
+          "executable": true
+        },
+        "bin/bzless": {
+          "link_target": "bzmore"
+        },
+        "bin/bzmore": {
+          "executable": true
+        },
+        "include/bzlib.h": {
+          "executable": false
+        },
+        "lib/libbz2.a": {
+          "executable": false
+        },
+        "lib/libbz2.so": {
+          "link_target": "libbz2.so.1.0.8"
+        },
+        "lib/libbz2.so.1.0": {
+          "link_target": "libbz2.so.1.0.8"
+        },
+        "lib/libbz2.so.1.0.8": {
+          "executable": true
+        },
+        "share/man/man1/bzcmp.1": {
+          "executable": false
+        },
+        "share/man/man1/bzdiff.1": {
+          "executable": false
+        },
+        "share/man/man1/bzegrep.1": {
+          "executable": false
+        },
+        "share/man/man1/bzfgrep.1": {
+          "executable": false
+        },
+        "share/man/man1/bzgrep.1": {
+          "executable": false
+        },
+        "share/man/man1/bzip2.1": {
+          "executable": false
+        },
+        "share/man/man1/bzless.1": {
+          "executable": false
+        },
+        "share/man/man1/bzmore.1": {
+          "executable": false
+        }
+      }
+    }
+  ],
+  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
+  "jlls": [
+    {
+      "artifact": "Zstd",
+      "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+      "commit": "7d256e50d3a0609481a3eafcdb8b2788b4ecc7c5",
+      "declaration": "wrapper",
+      "name": "Zstd_jll",
+      "platform": "x86_64-linux-gnu",
+      "products": [
+        {
+          "kind": "library",
+          "name": "libzstd",
+          "path": "lib/libzstd.so",
+          "soname": "libzstd.so.1"
+        },
+        {
+          "kind": "executable",
+          "name": "zstd",
+          "path": "bin/zstd"
+        },
+        {
+          "kind": "executable",
+          "name": "zstdmt",
+          "path": "bin/zstdmt"
+        }
+      ],
+      "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+      "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+      "version": "1.5.7+2"
+    },
+    {
+      "artifact": "HarfBuzz",
+      "artifact_tree": "f45351dbcf521c251908b40e078e1e3a534bd28d",
+      "commit": "06fb21139c7e81506d168ff76cd4913c980572dd",
+      "declaration": "wrapper",
+      "name": "HarfBuzz_jll",
+      "platform": "x86_64-linux-gnu",
+      "products": [
+        {
+          "kind": "library",
+          "name": "libharfbuzz",
+          "path": "lib/libharfbuzz.so",
+          "soname": "libharfbuzz.so.0"
+        },
+        {
+          "kind": "library",
+          "name": "libharfbuzz_subset",
+          "path": "lib/libharfbuzz-subset.so",
+          "soname": "libharfbuzz-subset.so.0"
+        },
+        {
+          "kind": "library",
+          "name": "libharfbuzz_gobject",
+          "path": "lib/libharfbuzz-gobject.so",
+          "soname": "libharfbuzz-gobject.so.0"
+        }
+      ],
+      "source_tree": "f700c32c1e9e11b576592043f270e6b33868a56f",
+      "uuid": "2e76f6c2-a576-52d4-95c1-20adfe4de566",
+      "version": "100.15000.0+0"
+    },
+    {
+      "artifact": "HDF5",
+      "commit": "c3dad3fdb38408c93216b91cdb923edf814b3a27",
+      "name": "HDF5_jll",
+      "platform": "x86_64-linux-gnu",
+      "products": [],
+      "source_tree": "caef4fa1ab890354d01838aa829bb957c7fca1ce",
+      "unresolved": "Unselected artifact variants: cxxstring_abi, libgfortran_version, mpi",
+      "uuid": "0234f1f7-429e-5d53-9886-15a909be8d59",
+      "version": "2.3.1+0"
+    },
+    {
+      "artifact": "Bzip2",
+      "artifact_tree": "2eb005233fa31b83b2c52cbd5af50c487427158a",
+      "commit": "bf60ecaf60d3ad1d80925b9a11c781b51528b0ec",
+      "declaration": "JLL.toml",
+      "name": "Bzip2_jll",
+      "platform": "x86_64-linux-gnu",
+      "products": [
+        {
+          "kind": "library",
+          "name": "libbzip2",
+          "path": "lib/libbz2.so.1.0.9",
+          "soname": "libbz2.so.1.0"
+        }
+      ],
+      "source_tree": "4d0b66ab0ba8ed6fccfd82631775b22fc1f6823a",
+      "upstream_tree": "6a8690fc8d26c815e798c588f796eabe9d684cf0",
+      "upstream_url": "https://sourceware.org/git/bzip2.git",
+      "upstream_version": "1.0.8",
+      "uuid": "6e34b625-4abd-537c-b88f-471c36dfa7a0",
+      "version": "1.0.10"
+    },
+    {
+      "artifact": "Libiconv",
+      "artifact_tree": "5acd766faaca59c3c1f3cfa67e2bf6dcf1e3e883",
+      "commit": "656e11243e06999992da7c3871aa406ce380daa0",
+      "declaration": "wrapper",
+      "name": "Libiconv_jll",
+      "platform": "x86_64-linux-gnu",
+      "products": [
+        {
+          "kind": "library",
+          "name": "libcharset",
+          "path": "lib/libcharset.so",
+          "soname": "libcharset.so.1"
+        },
+        {
+          "kind": "library",
+          "name": "libiconv",
+          "path": "lib/libiconv.so",
+          "soname": "libiconv.so.2"
+        }
+      ],
+      "source_tree": "be484f5c92fad0bd8acfef35fe017900b0b73809",
+      "uuid": "94ce4f54-9a6c-5748-9c1c-f9c7231a4531",
+      "version": "1.18.0+0"
+    },
+    {
+      "artifact": "Libuuid",
+      "artifact_tree": "5566f0d0b977a86fbc02bc4ddc598a9ef028eeef",
+      "commit": "1139caa78d19946f7567bcf858def44528fc3598",
+      "declaration": "wrapper",
+      "name": "Libuuid_jll",
+      "platform": "x86_64-linux-gnu",
+      "products": [
+        {
+          "kind": "library",
+          "name": "libuuid",
+          "path": "lib/libuuid.so",
+          "soname": "libuuid.so.1"
+        }
+      ],
+      "source_tree": "9e887184f306b28dbfcff88cefbb0ec80f1aa9e0",
+      "uuid": "38a345b3-de98-5d2b-a5d3-14cd9215e700",
+      "version": "2.42.4+0"
+    }
+  ]
+}
