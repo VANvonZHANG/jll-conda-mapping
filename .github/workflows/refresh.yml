@@ -1,0 +1,109 @@
+name: Refresh candidates
+
+on:
+  schedule:
+    - cron: '17 4 * * 1-6'
+    - cron: '17 4 * * 0'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Reread all selected source trees and inventories
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-candidates
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      digest: ${{ steps.snapshot.outputs.digest }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: prefix-dev/setup-pixi@28eb668aafebd9dede9d97c4ba1cd9989a4d0004
+        with:
+          pixi-version: v0.86.0
+          locked: true
+          cache: false
+      - run: pixi run --locked test
+      - name: Collect and verify metadata
+        id: snapshot
+        env:
+          FULL: ${{ inputs.full || github.event.schedule == '17 4 * * 0' }}
+        run: |
+          args=()
+          if [[ "$FULL" == true ]]; then args+=(--full); fi
+          pixi run --locked refresh "$RUNNER_TEMP/next" "${args[@]}"
+          pixi run --locked verify "$RUNNER_TEMP/next"
+          if ! cmp -s data/general.json "$RUNNER_TEMP/next/data/general.json" ||
+             ! cmp -s data/scans.json "$RUNNER_TEMP/next/data/scans.json" ||
+             ! cmp -s data/channel.json "$RUNNER_TEMP/next/data/channel.json" ||
+             ! diff -qr mappings/v1 "$RUNNER_TEMP/next/mappings/v1"; then
+            cd "$RUNNER_TEMP/next"
+            echo "digest=$(sha256sum data/*.json | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: steps.snapshot.outputs.digest != ''
+        with:
+          name: candidate-metadata
+          path: |
+            ${{ runner.temp }}/next/data/*.json
+            ${{ runner.temp }}/next/mappings/v1/*.json
+            ${{ runner.temp }}/next/mappings/v1/conda-forge/*.json
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: collect
+    if: github.ref == 'refs/heads/main' && needs.collect.outputs.digest != ''
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: prefix-dev/setup-pixi@28eb668aafebd9dede9d97c4ba1cd9989a4d0004
+        with:
+          pixi-version: v0.86.0
+          locked: true
+          cache: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: candidate-metadata
+          path: ${{ runner.temp }}/next
+      - name: Check the collected input digest
+        env:
+          EXPECTED: ${{ needs.collect.outputs.digest }}
+        run: |
+          cd "$RUNNER_TEMP/next"
+          test "$(sha256sum data/*.json | sha256sum | cut -d' ' -f1)" = "$EXPECTED"
+      - name: Replay and commit changed metadata
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export GIT_ASKPASS="$RUNNER_TEMP/askpass"
+          cat > "$GIT_ASKPASS" <<'SCRIPT'
+          #!/bin/sh
+          case "$1" in
+            Username*) echo x-access-token ;;
+            Password*) echo "$GH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          SCRIPT
+          chmod 700 "$GIT_ASKPASS"
+          .pixi/envs/default/bin/python -m mapping.commit "$RUNNER_TEMP/next" "$GITHUB_SHA"
