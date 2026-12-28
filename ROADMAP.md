@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through D are on the default branch. This revision includes the [phase E project checks](docs/projects.md). They replay five projects by environment with the original locks. Approvals and runtime checks remain open.
+Phases A through E are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase F aims to reduce package downloads during collection.
 
 ## A. First replay
 
@@ -41,3 +41,14 @@ Trace each approval to [scoped evidence](docs/evidence.md) and [interface and de
 Keep original locks. Separate candidates, file coverage, approvals, actual usability, and unchecked cases. Report potential archive sizes separately from measured savings.
 
 - [E · #13](https://github.com/VANvonZHANG/jll-conda-mapping/issues/13) Replay public lockfiles and report actual coverage
+
+## F. Read metadata first
+
+Routine scans should read only metadata. Full archive checks should require an explicit request. Record why a listing was unavailable. A declared path alone cannot establish a link target, execute permissions or archive integrity. Existing online collectors still fetch full archives until F5 changes the defaults.
+
+- [F1 · #31](https://github.com/VANvonZHANG/jll-conda-mapping/issues/31) Read Conda file lists with bounded HTTP ranges
+- [F2 · #32](https://github.com/VANvonZHANG/jll-conda-mapping/issues/32) Reuse file metadata by pinned archive digest
+- [F3 · #33](https://github.com/VANvonZHANG/jll-conda-mapping/issues/33) Read pinned Julia declarations selectively
+- [F4 · #34](https://github.com/VANvonZHANG/jll-conda-mapping/issues/34) Keep declared paths separate from verified evidence
+- [F5 · #35](https://github.com/VANvonZHANG/jll-conda-mapping/issues/35) Use metadata for routine scans and make full reads explicit
+- [F6 · #36](https://github.com/VANvonZHANG/jll-conda-mapping/issues/36) Compare metadata coverage and transfer on the five pinned projects
