@@ -3288,6 +3288,36 @@
         "providers": [
           {
             "build": {
+              "build": "h7cc23a3_0",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "liblzma",
+              "sha256": "1c8eed71afb44eb91bb021853327bf9ae32d42087cb099a2af129000b1cebabb",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.5-h7cc23a3_0.conda",
+              "version": "5.8.5"
+            },
+            "coverage": "partial",
+            "matches": [
+              {
+                "path": "lib/liblzma.so.5",
+                "product": "liblzma",
+                "via": "soname"
+              }
+            ],
+            "missing": [
+              "liblzma_a",
+              "lzmadec",
+              "lzmainfo",
+              "xz",
+              "xzdec"
+            ]
+          },
+          {
+            "build": {
               "build": "hb03c661_1",
               "channel": "conda-forge",
               "depends": [
@@ -3387,6 +3417,6 @@
     }
   },
   "format": 1,
-  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
-  "generator": "0.2.0"
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "generator": "0.3.0"
 }

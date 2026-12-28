@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 阶段已合入主分支。当前版本包含 B 阶段的[注册表扫描](docs/registry.md)、[拆包检查](docs/splits.md)和[静态查询](docs/queries.md)。C 至 E 阶段仍在计划中。
+A、B 阶段已合入主分支。当前版本包含 C 阶段的[增量刷新和中断恢复](docs/refresh.md)。D、E 阶段仍在计划中。
 
 ## A. 首次重放
 

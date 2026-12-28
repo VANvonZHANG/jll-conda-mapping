@@ -13213,6 +13213,47 @@
             "missing": [
               "libjpeg"
             ]
+          },
+          {
+            "build": {
+              "build": "hebe6cf0_2",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libjpeg-turbo",
+              "sha256": "544b3fecd378ac7396c45b0dd29f58de5607b2c081f3171b2f9bb8ab3df6366a",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libjpeg-turbo-3.2.2-hebe6cf0_2.conda",
+              "version": "3.2.2"
+            },
+            "coverage": "partial",
+            "matches": [
+              {
+                "path": "bin/cjpeg",
+                "product": "cjpeg",
+                "via": "path"
+              },
+              {
+                "path": "bin/djpeg",
+                "product": "djpeg",
+                "via": "path"
+              },
+              {
+                "path": "bin/jpegtran",
+                "product": "jpegtran",
+                "via": "path"
+              },
+              {
+                "path": "lib/libturbojpeg.so.0.5.0",
+                "product": "libturbojpeg",
+                "via": "path"
+              }
+            ],
+            "missing": [
+              "libjpeg"
+            ]
           }
         ],
         "status": "Candidate"
@@ -14338,6 +14379,6 @@
     }
   },
   "format": 1,
-  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
-  "generator": "0.2.0"
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "generator": "0.3.0"
 }

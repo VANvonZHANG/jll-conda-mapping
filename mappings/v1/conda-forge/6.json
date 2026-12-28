@@ -1246,6 +1246,40 @@
         "providers": [
           {
             "build": {
+              "build": "h3ca84f1_1",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "cairo >=1.18.6,<2.0a0",
+                "graphite2 >=1.3.15,<2.0a0",
+                "icu >=79.1,<80.0a0",
+                "libfreetype >=2.15.0",
+                "libfreetype6 >=2.15.0",
+                "libgcc >=15",
+                "libglib >=2.90.2,<3.0a0",
+                "libpng >=1.6.59,<1.7.0a0",
+                "libstdcxx >=15",
+                "libzlib >=1.3.2,<2.0a0"
+              ],
+              "name": "libharfbuzz",
+              "sha256": "ae3336338cfacc44c7d4500dfeda2c2b71ca90fc4eda144952c05052d7115d16",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libharfbuzz-15.2.0-h3ca84f1_1.conda",
+              "version": "15.2.0"
+            },
+            "coverage": "complete",
+            "matches": [
+              {
+                "link_target": "libharfbuzz-icu.so.0.61520.0",
+                "path": "lib/libharfbuzz-icu.so",
+                "product": "libharfbuzz_icu",
+                "via": "path"
+              }
+            ],
+            "missing": []
+          },
+          {
+            "build": {
               "build": "h23af247_0",
               "channel": "conda-forge",
               "depends": [
@@ -4271,6 +4305,6 @@
     }
   },
   "format": 1,
-  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
-  "generator": "0.2.0"
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "generator": "0.3.0"
 }

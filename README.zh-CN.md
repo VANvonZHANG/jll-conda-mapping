@@ -10,7 +10,7 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 从[名称表](mappings/v1/conda-forge.json)、[精确索引](mappings/v1/index.json)和[覆盖报告](mappings/v1/coverage.json)开始。[查询指南](docs/queries.md)介绍如何在同一个提交上按 JLL、构建或产品查询。
 
-清单包含 1,960 个已注册 JLL。其中 1,959 个有符合条件的稳定版，均已扫描。能确定目标平台和产品需求的有 972 个。在[抽样的 31 个 conda-forge 构建](docs/channel.md)中，18 个近期 JLL 找到了候选。其中 13 个由单一构建覆盖全部产品，另外 5 个仅部分匹配。大多数渠道构建和历史 JLL 版本尚未扫描。每日更新和兼容性审核仍在计划中。
+[在线刷新](docs/refresh.md)会检查 General 中每个 JLL 最新的稳定版，并在[抽样包](docs/channel.md)范围内查找新构建。覆盖报告按当前版本统计，历史样例另计。大多数渠道构建和历史 JLL 版本尚未扫描。每日自动更新和兼容性审核仍在计划中。
 
 ## 重放映射
 

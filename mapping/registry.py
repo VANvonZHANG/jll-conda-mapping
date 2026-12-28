@@ -17,6 +17,8 @@ from jsonschema import Draft202012Validator, ValidationError
 
 from .julia import read_tree
 
+READER_VERSION = 1
+
 
 def latest(versions):
     releases = {}
@@ -30,7 +32,8 @@ def latest(versions):
     return releases[max(releases)]
 
 
-def census(archive):
+def census(archive, pins=()):
+    wanted = {(j['version'], j['source_tree']) for j in pins}
     versions = {}
     packages = {}
     with tarfile.open(fileobj=io.BytesIO(archive), mode="r|gz") as registry:
@@ -41,9 +44,13 @@ def census(archive):
             if path == "Registry.toml":
                 packages = tomllib.load(registry.extractfile(member))["packages"]
             elif path.startswith("jll/") and path.endswith("/Versions.toml"):
-                versions[path.removesuffix("/Versions.toml")] = latest(
-                    tomllib.load(registry.extractfile(member))
-                )
+                table = tomllib.load(registry.extractfile(member))
+                selection = latest(table)
+                retained = {v: info["git-tree-sha1"] for v, info in table.items()
+                            if not info.get("yanked") and (v, info["git-tree-sha1"]) in wanted}
+                if retained:
+                    selection["pinned_trees"] = retained
+                versions[path.removesuffix("/Versions.toml")] = selection
     if not packages:
         raise ValueError("Missing General package list")
     return {
@@ -88,6 +95,7 @@ def scan(inventory, limit, fetch=download):
         results = list(pool.map(inspect, selected[:limit]))
     return {
         "general_commit": inventory["general_commit"],
+        "reader_version": READER_VERSION,
         "scans": {uuid: result for uuid, result, _ in results},
     }, sum(size for _, _, size in results)
 
@@ -114,9 +122,10 @@ def main():
     start = time.monotonic()
     path = Path("data/general.json")
     if args.operation == "census":
-        commit = json.loads(Path("sample/pins.json").read_text())["general_commit"]
+        commit = json.loads(path.read_text())["general_commit"]
+        pins = json.loads(Path("sample/inputs.json").read_text())["jlls"]
         raw = download(f"https://codeload.github.com/JuliaRegistries/General/tar.gz/{commit}")
-        data = {"general_commit": commit, "packages": census(raw)}
+        data = {"general_commit": commit, "packages": census(raw, pins)}
         write_report(args.output or path, data, 1, len(raw), start)
     else:
         if args.limit is not None and (args.limit < 1 or not args.output or

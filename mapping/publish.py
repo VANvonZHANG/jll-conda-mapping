@@ -13,7 +13,7 @@ from .julia import PLATFORM
 from .query import references
 
 ROOT = Path("mappings/v1")
-GENERATOR = "0.2.0"
+GENERATOR = "0.3.0"
 
 
 def encode(value):
@@ -42,7 +42,7 @@ def current_row(uuid, entry, result, index):
 
 
 def relations(general, snapshot, sample, index):
-    if not general["general_commit"] == snapshot["general_commit"] == sample["general_commit"]:
+    if general["general_commit"] != snapshot["general_commit"]:
         raise ValueError("Mixed General revisions")
     packages = general["packages"]
     if snapshot["scans"].keys() - packages.keys():
@@ -50,6 +50,11 @@ def relations(general, snapshot, sample, index):
     rows = {uuid: current_row(uuid, entry, snapshot["scans"].get(uuid), index)
             for uuid, entry in packages.items()}
     for pin in sample["jlls"]:
+        if pin["uuid"] not in rows:
+            continue
+        entry = packages[pin["uuid"]]
+        if entry.get("pinned_trees", {}).get(pin["version"]) != pin["source_tree"]:
+            continue
         row = rows[pin["uuid"]]
         if pin["name"] != row["name"]:
             raise ValueError("Historical pin has a different registered name")
@@ -76,8 +81,8 @@ def coverage(rows, builds):
     }
 
 
-def views(general, snapshot, sample, extra):
-    index = ProductIndex(sample["builds"] + extra["builds"])
+def views(general, snapshot, sample, channel):
+    index = ProductIndex(channel["builds"])
     rows = relations(general, snapshot, sample, index)
     aliases = defaultdict(set)
     lookups = {key: defaultdict(set) for key in ("jll", "build", "product")}
@@ -117,7 +122,7 @@ def validate(files):
 
 
 def render():
-    inputs = ["data/general.json", "data/scans.json", "sample/inputs.json", "data/builds.json"]
+    inputs = ["data/general.json", "data/scans.json", "sample/inputs.json", "data/channel.json"]
     return views(*(json.loads(Path(path).read_text()) for path in inputs))
 
 

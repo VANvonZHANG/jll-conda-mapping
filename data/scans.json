@@ -1,5 +1,6 @@
 {
-  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "reader_version": 1,
   "scans": {
     "00038326-6c92-5172-8bc1-19e163662d45": {
       "jll": {

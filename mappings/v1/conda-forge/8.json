@@ -3264,6 +3264,32 @@
                 "libpciaccess >=0.19,<0.20.0a0"
               ],
               "name": "libdrm",
+              "sha256": "670145ee5beb3babe4cf9870bd41a228542cc8df78a08c3c08f29cae8b6e57df",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libdrm-2.4.134-h7cc23a3_0.conda",
+              "version": "2.4.134"
+            },
+            "coverage": "complete",
+            "matches": [
+              {
+                "link_target": "libdrm.so.2.134.0",
+                "path": "lib/libdrm.so",
+                "product": "libdrm",
+                "via": "path"
+              }
+            ],
+            "missing": []
+          },
+          {
+            "build": {
+              "build": "h7cc23a3_0",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15",
+                "libpciaccess >=0.19,<0.20.0a0"
+              ],
+              "name": "libdrm",
               "sha256": "ea46b0ca0fa16af1f8b329b740e6cd8b4577c5378fa8717b28a885f70668633d",
               "subdir": "linux-64",
               "url": "https://conda.anaconda.org/conda-forge/linux-64/libdrm-2.4.129-h7cc23a3_0.conda",
@@ -3629,6 +3655,6 @@
     }
   },
   "format": 1,
-  "general_commit": "a3c8dc70feedb095d1158340d3f600ad64407d2f",
-  "generator": "0.2.0"
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "generator": "0.3.0"
 }
