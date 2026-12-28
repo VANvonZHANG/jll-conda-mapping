@@ -12,7 +12,7 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 [在线刷新](docs/refresh.md)会检查 General 中每个 JLL 最新的稳定版，并在[抽样包](docs/channel.md)范围内查找新构建。覆盖报告按当前版本统计，历史样例另计。大多数渠道构建和历史 JLL 版本尚未扫描。[人工规则](docs/rules.md)保留自动匹配结果和修改依据。[维护工作流](.github/workflows/refresh.yml)每日检查一次，每周全量重读一次。有变化且校验通过时才提交。
 
-[兼容性证据](docs/evidence.md)按确切版本、构建和产品组合查询。运行证据还要匹配 Julia 构建、环境、调用方和工作负载。检查通过不代表获得复用批准。
+[兼容性证据](docs/evidence.md)按确切版本、构建和产品组合查询。运行证据还要匹配 Julia 构建、环境、调用方和工作负载。检查通过不代表获得复用批准。可离线重放 [Zstd 与 Libiconv 的接口和依赖对照](docs/qualification.md)。
 
 ## 重放映射
 

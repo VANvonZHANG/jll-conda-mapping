@@ -1,0 +1,533 @@
+{
+  "findings": [
+    {
+      "check": "product",
+      "method": "archive-digests-and-resolved-paths",
+      "observed_at": "2026-12-28T06:21:50Z",
+      "reason": "Both product paths resolve in verified archives",
+      "report_sha256": "bddb8b00d5b45853f5eca874be0692097c9cad50bd25ea0c6fea90a61639d4d7",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+          "name": "Zstd_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+          "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+          "version": "1.5.7+2"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "hb78ec9c_7",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libzlib >=1.3.2,<2.0a0"
+              ],
+              "name": "zstd",
+              "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+              "version": "1.5.7"
+            },
+            "kind": "library",
+            "name": "libzstd",
+            "path": "lib/libzstd.so",
+            "provider_path": "lib/libzstd.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md"
+      ]
+    },
+    {
+      "check": "interface",
+      "method": "elf-machine-soname-callable-exports",
+      "observed_at": "2026-12-28T06:21:50Z",
+      "reason": "Machine and SONAME match and every native callable export is present",
+      "report_sha256": "bddb8b00d5b45853f5eca874be0692097c9cad50bd25ea0c6fea90a61639d4d7",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+          "name": "Zstd_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+          "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+          "version": "1.5.7+2"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "hb78ec9c_7",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libzlib >=1.3.2,<2.0a0"
+              ],
+              "name": "zstd",
+              "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+              "version": "1.5.7"
+            },
+            "kind": "library",
+            "name": "libzstd",
+            "path": "lib/libzstd.so",
+            "provider_path": "lib/libzstd.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md"
+      ]
+    },
+    {
+      "check": "dependencies",
+      "method": "elf-needed-names",
+      "observed_at": "2026-12-28T06:21:50Z",
+      "reason": "DT_NEEDED matches the native library",
+      "report_sha256": "bddb8b00d5b45853f5eca874be0692097c9cad50bd25ea0c6fea90a61639d4d7",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+          "name": "Zstd_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+          "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+          "version": "1.5.7+2"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "hb78ec9c_7",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libzlib >=1.3.2,<2.0a0"
+              ],
+              "name": "zstd",
+              "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+              "version": "1.5.7"
+            },
+            "kind": "library",
+            "name": "libzstd",
+            "path": "lib/libzstd.so",
+            "provider_path": "lib/libzstd.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md"
+      ]
+    },
+    {
+      "check": "product",
+      "method": "archive-digests-and-resolved-paths",
+      "observed_at": "2026-12-28T06:21:51Z",
+      "reason": "Both product paths resolve in verified archives",
+      "report_sha256": "4566b51db462491952e731708d97624649922606f526c64843079eb3d7776f32",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+          "name": "Zstd_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+          "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+          "version": "1.5.7+2"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h5c3369b_0",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libzlib >=1.3.2,<2.0a0"
+              ],
+              "name": "zstd",
+              "sha256": "9be09472e95d66a2785b4cea74e7705b3da1e31202d5fcf6127aaa4d8557eb61",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+              "version": "1.6.0"
+            },
+            "kind": "library",
+            "name": "libzstd",
+            "path": "lib/libzstd.so",
+            "provider_path": "lib/libzstd.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md"
+      ]
+    },
+    {
+      "check": "interface",
+      "method": "elf-machine-soname-callable-exports",
+      "observed_at": "2026-12-28T06:21:51Z",
+      "reason": "Native comparison differs in missing functions ZSTD_copyCCtx, ZSTD_copyDCtx",
+      "report_sha256": "4566b51db462491952e731708d97624649922606f526c64843079eb3d7776f32",
+      "result": "fail",
+      "scope": {
+        "jll": {
+          "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+          "name": "Zstd_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+          "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+          "version": "1.5.7+2"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h5c3369b_0",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libzlib >=1.3.2,<2.0a0"
+              ],
+              "name": "zstd",
+              "sha256": "9be09472e95d66a2785b4cea74e7705b3da1e31202d5fcf6127aaa4d8557eb61",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+              "version": "1.6.0"
+            },
+            "kind": "library",
+            "name": "libzstd",
+            "path": "lib/libzstd.so",
+            "provider_path": "lib/libzstd.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md"
+      ]
+    },
+    {
+      "check": "dependencies",
+      "method": "elf-needed-names",
+      "observed_at": "2026-12-28T06:21:51Z",
+      "reason": "DT_NEEDED matches the native library",
+      "report_sha256": "4566b51db462491952e731708d97624649922606f526c64843079eb3d7776f32",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+          "name": "Zstd_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+          "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+          "version": "1.5.7+2"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h5c3369b_0",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libzlib >=1.3.2,<2.0a0"
+              ],
+              "name": "zstd",
+              "sha256": "9be09472e95d66a2785b4cea74e7705b3da1e31202d5fcf6127aaa4d8557eb61",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+              "version": "1.6.0"
+            },
+            "kind": "library",
+            "name": "libzstd",
+            "path": "lib/libzstd.so",
+            "provider_path": "lib/libzstd.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md"
+      ]
+    },
+    {
+      "check": "product",
+      "method": "archive-digests-and-resolved-paths",
+      "observed_at": "2026-12-28T06:21:53Z",
+      "reason": "Both product paths resolve in verified archives",
+      "report_sha256": "0f322b4fa1fec5d21b550c3ae361bb5d9121bdc742c5e030f431e8cd5ad260ac",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "5acd766faaca59c3c1f3cfa67e2bf6dcf1e3e883",
+          "name": "Libiconv_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "be484f5c92fad0bd8acfef35fe017900b0b73809",
+          "uuid": "94ce4f54-9a6c-5748-9c1c-f9c7231a4531",
+          "version": "1.18.0+0"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h0cb94f2_3",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libiconv",
+              "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+              "version": "1.18"
+            },
+            "kind": "library",
+            "name": "libcharset",
+            "path": "lib/libcharset.so",
+            "provider_path": "lib/libcharset.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Libiconv_jll.jl/releases/download/Libiconv-v1.18.0+0/Libiconv.v1.18.0.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-libiconv.md"
+      ]
+    },
+    {
+      "check": "interface",
+      "method": "elf-machine-soname-callable-exports",
+      "observed_at": "2026-12-28T06:21:53Z",
+      "reason": "Machine and SONAME match and every native callable export is present",
+      "report_sha256": "0f322b4fa1fec5d21b550c3ae361bb5d9121bdc742c5e030f431e8cd5ad260ac",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "5acd766faaca59c3c1f3cfa67e2bf6dcf1e3e883",
+          "name": "Libiconv_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "be484f5c92fad0bd8acfef35fe017900b0b73809",
+          "uuid": "94ce4f54-9a6c-5748-9c1c-f9c7231a4531",
+          "version": "1.18.0+0"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h0cb94f2_3",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libiconv",
+              "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+              "version": "1.18"
+            },
+            "kind": "library",
+            "name": "libcharset",
+            "path": "lib/libcharset.so",
+            "provider_path": "lib/libcharset.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Libiconv_jll.jl/releases/download/Libiconv-v1.18.0+0/Libiconv.v1.18.0.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-libiconv.md"
+      ]
+    },
+    {
+      "check": "dependencies",
+      "method": "elf-needed-names",
+      "observed_at": "2026-12-28T06:21:53Z",
+      "reason": "DT_NEEDED matches the native library",
+      "report_sha256": "0f322b4fa1fec5d21b550c3ae361bb5d9121bdc742c5e030f431e8cd5ad260ac",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "5acd766faaca59c3c1f3cfa67e2bf6dcf1e3e883",
+          "name": "Libiconv_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "be484f5c92fad0bd8acfef35fe017900b0b73809",
+          "uuid": "94ce4f54-9a6c-5748-9c1c-f9c7231a4531",
+          "version": "1.18.0+0"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h0cb94f2_3",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libiconv",
+              "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+              "version": "1.18"
+            },
+            "kind": "library",
+            "name": "libcharset",
+            "path": "lib/libcharset.so",
+            "provider_path": "lib/libcharset.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Libiconv_jll.jl/releases/download/Libiconv-v1.18.0+0/Libiconv.v1.18.0.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-libiconv.md"
+      ]
+    },
+    {
+      "check": "product",
+      "method": "archive-digests-and-resolved-paths",
+      "observed_at": "2026-12-28T06:21:55Z",
+      "reason": "Both product paths resolve in verified archives",
+      "report_sha256": "d71ff3effa8bcd18d926cb494c0efdd83b657f7e9d7b29264a16f912ad422451",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "5acd766faaca59c3c1f3cfa67e2bf6dcf1e3e883",
+          "name": "Libiconv_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "be484f5c92fad0bd8acfef35fe017900b0b73809",
+          "uuid": "94ce4f54-9a6c-5748-9c1c-f9c7231a4531",
+          "version": "1.18.0+0"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h0cb94f2_3",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libiconv",
+              "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+              "version": "1.18"
+            },
+            "kind": "library",
+            "name": "libiconv",
+            "path": "lib/libiconv.so",
+            "provider_path": "lib/libiconv.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Libiconv_jll.jl/releases/download/Libiconv-v1.18.0+0/Libiconv.v1.18.0.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-libiconv.md"
+      ]
+    },
+    {
+      "check": "interface",
+      "method": "elf-machine-soname-callable-exports",
+      "observed_at": "2026-12-28T06:21:55Z",
+      "reason": "Machine and SONAME match and every native callable export is present",
+      "report_sha256": "d71ff3effa8bcd18d926cb494c0efdd83b657f7e9d7b29264a16f912ad422451",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "5acd766faaca59c3c1f3cfa67e2bf6dcf1e3e883",
+          "name": "Libiconv_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "be484f5c92fad0bd8acfef35fe017900b0b73809",
+          "uuid": "94ce4f54-9a6c-5748-9c1c-f9c7231a4531",
+          "version": "1.18.0+0"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h0cb94f2_3",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libiconv",
+              "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+              "version": "1.18"
+            },
+            "kind": "library",
+            "name": "libiconv",
+            "path": "lib/libiconv.so",
+            "provider_path": "lib/libiconv.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Libiconv_jll.jl/releases/download/Libiconv-v1.18.0+0/Libiconv.v1.18.0.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-libiconv.md"
+      ]
+    },
+    {
+      "check": "dependencies",
+      "method": "elf-needed-names",
+      "observed_at": "2026-12-28T06:21:55Z",
+      "reason": "DT_NEEDED matches the native library",
+      "report_sha256": "d71ff3effa8bcd18d926cb494c0efdd83b657f7e9d7b29264a16f912ad422451",
+      "result": "pass",
+      "scope": {
+        "jll": {
+          "artifact_tree": "5acd766faaca59c3c1f3cfa67e2bf6dcf1e3e883",
+          "name": "Libiconv_jll",
+          "platform": "x86_64-linux-gnu",
+          "source_tree": "be484f5c92fad0bd8acfef35fe017900b0b73809",
+          "uuid": "94ce4f54-9a6c-5748-9c1c-f9c7231a4531",
+          "version": "1.18.0+0"
+        },
+        "products": [
+          {
+            "build": {
+              "build": "h0cb94f2_3",
+              "channel": "conda-forge",
+              "depends": [
+                "__glibc >=2.17,<3.0.a0",
+                "libgcc >=15"
+              ],
+              "name": "libiconv",
+              "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+              "subdir": "linux-64",
+              "url": "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+              "version": "1.18"
+            },
+            "kind": "library",
+            "name": "libiconv",
+            "path": "lib/libiconv.so",
+            "provider_path": "lib/libiconv.so"
+          }
+        ]
+      },
+      "sources": [
+        "https://github.com/JuliaBinaryWrappers/Libiconv_jll.jl/releases/download/Libiconv-v1.18.0+0/Libiconv.v1.18.0.x86_64-linux-gnu.tar.gz",
+        "https://conda.anaconda.org/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda",
+        "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-libiconv.md"
+      ]
+    }
+  ],
+  "format": 1
+}

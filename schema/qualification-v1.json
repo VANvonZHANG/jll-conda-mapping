@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Static library comparisons keyed by scope digest",
+  "type": "object",
+  "required": ["format", "pairs"],
+  "additionalProperties": false,
+  "properties": {
+    "format": {"const": 1},
+    "pairs": {
+      "type": "object", "minProperties": 1,
+      "propertyNames": {"$ref": "#/$defs/digest"},
+      "additionalProperties": {"$ref": "#/$defs/report"}
+    }
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "text": {"type": "string", "minLength": 1},
+    "names": {"type": "array", "items": {"$ref": "#/$defs/text"}, "uniqueItems": true},
+    "side": {
+      "type": "object",
+      "required": ["url", "sha256", "path", "file_sha256", "machine", "soname", "needed", "exports", "functions"],
+      "additionalProperties": false,
+      "properties": {
+        "url": {"type": "string", "pattern": "^https://"},
+        "sha256": {"$ref": "#/$defs/digest"},
+        "path": {"type": "string", "pattern": "^(?!/|.*(?:^|/)\\.\\.?(?:/|$))[^\\\\\\s]+$"},
+        "file_sha256": {"$ref": "#/$defs/digest"},
+        "machine": {"$ref": "#/$defs/text"},
+        "soname": {"$ref": "#/$defs/text"},
+        "needed": {"$ref": "#/$defs/names"},
+        "exports": {"$ref": "#/$defs/names", "minItems": 1},
+        "functions": {"$ref": "#/$defs/names"}
+      }
+    },
+    "report": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tool", "observed_at", "native", "provider"],
+      "properties": {
+        "tool": {"$ref": "#/$defs/text"},
+        "observed_at": {"$ref": "#/$defs/text"},
+        "native": {"$ref": "#/$defs/side"},
+        "provider": {"$ref": "#/$defs/side"}
+      }
+    }
+  }
+}

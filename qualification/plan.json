@@ -1,0 +1,16 @@
+{
+  "Libiconv_jll": {
+    "native": {
+      "sha256": "33d766a1d3ef0a6e2936439bd8bb4d3baf35ef59a0e378b5cb2dfed2c785f871",
+      "url": "https://github.com/JuliaBinaryWrappers/Libiconv_jll.jl/releases/download/Libiconv-v1.18.0+0/Libiconv.v1.18.0.x86_64-linux-gnu.tar.gz"
+    },
+    "prior": "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-libiconv.md"
+  },
+  "Zstd_jll": {
+    "native": {
+      "sha256": "b01bec98171e4072ff2783cc9800998f827310b6c6dde9114710983f678dfa26",
+      "url": "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz"
+    },
+    "prior": "https://github.com/VANvonZHANG/rgv/blob/e781f74cbc684b8e618d8e752bc23d09c9191798/docs/reuse-records.md"
+  }
+}

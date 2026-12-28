@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 C 阶段已合入主分支。当前版本包含 D 阶段的[证据和反例查询](docs/evidence.md)。E 阶段仍在计划中。
+A 至 C 阶段已合入主分支。当前版本包含 D 阶段的[证据和反例查询](docs/evidence.md)、[接口和依赖检查](docs/qualification.md)。E 阶段仍在计划中。
 
 ## A. 首次重放
 
