@@ -41,12 +41,28 @@ class CollectProjects(unittest.TestCase):
             with (
                 patch("mapping.projects.ROOT", root),
                 patch("mapping.projects.download", remote.__getitem__),
-                patch("sys.argv", ["projects", "--collect", str(dest)]),
+                patch("sys.argv", ["projects", "--collect", str(dest), "--verify-archives"]),
             ):
                 main()
                 main()
             self.assertEqual({p.name for p in dest.iterdir()}, {"report.json", "inputs.json", "pins.json"})
             self.assertEqual(read_json(dest / "report.json")["totals"]["complete"], 1)
+            online = root / "listings"
+            allowed = {k: v for k, v in remote.items() if k.startswith("https://raw.githubusercontent.com/")}
+            with (
+                patch("mapping.projects.ROOT", dest),
+                patch("mapping.projects.download", allowed.__getitem__),
+                patch("mapping.metadata.build_opener") as opener,
+                patch("sys.argv", ["projects", "--collect", str(online)]),
+            ):
+                opener.return_value.open.side_effect = TimeoutError("sensitive text")
+                main()
+                request = opener.return_value.open.call_args.args[0]
+                self.assertTrue(request.get_header("Range"))
+                self.assertEqual(read_json(online / "declarations.json"), {
+                    hashlib.sha256(build).hexdigest(): {"reason": "Metadata unavailable"},
+                })
+                self.assertIn("jll", read_json(online / "identities.json")["scans"][tree])
             with patch("mapping.projects.ROOT", dest), patch("sys.argv", ["projects"]):
                 main()
                 (dest / "report.json").write_bytes(b"{}")

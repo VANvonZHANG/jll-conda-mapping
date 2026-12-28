@@ -4,12 +4,16 @@ import argparse
 import json
 import re
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from .julia import check_source
-from .live_channel import CHANNEL_READER_VERSION, refresh_builds
+from .live_channel import refresh_channel
 from .publish import ROOT, encode, views
 from .registry import READER_VERSION, census, download, scan
+from .selective_julia import selective
+
+UNAVAILABLE = {"reason": "Declaration unavailable"}
 
 
 def read_json(path):
@@ -38,8 +42,19 @@ def check_scan(uuid, result, previous):
         raise ValueError(f"Contradictory metadata for immutable tree of {uuid}")
 
 
-def update_scans(general, previous, fetch, *, full=False):
-    reusable = not full and previous.get("reader_version") == READER_VERSION
+def _select(pair):
+    uuid, entry = pair
+    result = selective({**entry, "uuid": uuid}, sizes=False)
+    if "jll" in result:
+        return uuid, {"jll": result["jll"]}
+    reason = result["reason"]
+    if reason == "HTTP 404" or reason.startswith("Missing "):
+        return uuid, UNAVAILABLE
+    raise ValueError(f"Failed scan for {uuid}: {reason}")
+
+
+def update_scans(general, previous, fetch, *, full=False, verify_archives=False):
+    reusable = not (full and verify_archives) and previous.get("reader_version") == READER_VERSION
     kept, changed = {}, {}
     for uuid, entry in general["packages"].items():
         if "version" not in entry:
@@ -51,10 +66,17 @@ def update_scans(general, previous, fetch, *, full=False):
         else:
             changed[uuid] = entry
 
-    delta, _ = scan({**general, "packages": changed}, None, fetch)
-    for uuid, result in delta["scans"].items():
-        check_scan(uuid, result, previous)
-    return {**delta, "scans": {**kept, **delta["scans"]}}
+    if verify_archives:
+        delta, _ = scan({**general, "packages": changed}, None, fetch)
+        results = delta["scans"]
+    else:
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            results = dict(pool.map(_select, changed.items()))
+    for uuid, result in results.items():
+        if result != UNAVAILABLE:
+            check_scan(uuid, result, previous)
+    return {"general_commit": general["general_commit"], "reader_version": READER_VERSION,
+            "scans": {**kept, **results}}
 
 
 def outputs(general, scans, sample, channel):
@@ -68,7 +90,7 @@ def outputs(general, scans, sample, channel):
     return files
 
 
-def refresh(revision=None, *, full=False, fetch=download):
+def refresh(revision=None, *, full=False, verify_archives=False, cache=None, fetch=download):
     sample = read_json("sample/inputs.json")
     seeds = sample["builds"] + read_json("data/builds.json")["builds"]
     previous = read_json("data/general.json")
@@ -77,10 +99,9 @@ def refresh(revision=None, *, full=False, fetch=download):
     if revision is None:
         revision = json.loads(fetch("https://api.github.com/repos/JuliaRegistries/General/commits/master"))["sha"]
     general = next_general(previous, sample["jlls"], revision, fetch)
-    scans = update_scans(general, old_scans, fetch, full=full)
-    rebuild = full or channel.get("reader_version") != CHANNEL_READER_VERSION
-    builds = refresh_builds(seeds, channel["builds"], fetch, full=rebuild)
-    return outputs(general, scans, sample, {"builds": builds, "reader_version": CHANNEL_READER_VERSION})
+    scans = update_scans(general, old_scans, fetch, full=full, verify_archives=verify_archives)
+    updated = refresh_channel(seeds, channel, fetch, full=full, verify_archives=verify_archives, cache=cache)
+    return outputs(general, scans, sample, updated)
 
 
 def read_stage(root):
@@ -116,8 +137,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("destination", type=Path)
     parser.add_argument("--general-commit")
-    parser.add_argument("--full", action="store_true")
+    parser.add_argument("--full", action="store_true", help="Recheck selected listings without the cache")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--cache", type=Path)
+    mode.add_argument("--verify-archives", action="store_true", help="Allow full archive reads")
     args = parser.parse_args()
-    files = refresh(args.general_commit, full=args.full)
+    files = refresh(args.general_commit, full=args.full, verify_archives=args.verify_archives, cache=args.cache)
     stage(args.destination, files)
     print(json.loads(files[str(ROOT / "coverage.json")]))

@@ -22,7 +22,7 @@ A [modern Conda archive](https://conda.org/learn/ceps/cep-0035/) separates the c
 
 `requests` counts range requests. `body_bytes` counts response body bytes read by the application. This excludes HTTP headers, TLS overhead and any unread data sent by a server that ignores a range. Neither field measures end-user savings.
 
-This command is opt-in. [Project collection](projects.md) and [scheduled refresh](refresh.md) still use complete archives for verified file inventories. The [roadmap](../ROADMAP.md) tracks the change to routine scans.
+[Project collection](projects.md) and [scheduled refresh](refresh.md) use metadata by default. Full inventory checks require `--verify-archives`.
 
 ## Reuse a listing
 
@@ -44,7 +44,7 @@ The result includes the pinned JLL and the file IDs read. Unresolved selectors s
 
 ## Compare declared and verified paths offline
 
-Supply a JSON object keyed by the archive SHA-256. Each value has either a `paths` object with manifest path types or a `reason` string for an unchecked build. This example queries HarfBuzz in Wflow.jl.
+Supply a JSON object keyed by the archive SHA-256. Each value has either a `paths` object with manifest path types or a `reason` string for an unchecked build. The [project collector](projects.md) writes this file. This example queries HarfBuzz in Wflow.jl.
 
 ```sh
 pixi run --locked discovery 3373195b17beba7ccc1c82f00db9859e82f74c6b declarations.json --environment Deltares/Wflow.jl default

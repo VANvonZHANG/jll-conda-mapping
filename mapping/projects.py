@@ -10,12 +10,14 @@ from pathlib import Path
 from urllib.error import HTTPError
 
 from .generate import match_product, product_names, product_paths
+from .observations import observations
 from .project_conda import inventories
 from .project_julia import declarations
 from .project_locks import locks
 from .publish import encode
 from .refresh import read_json, stage
 from .registry import download
+from .selective_julia import selective
 
 ROOT = Path("projects")
 
@@ -42,6 +44,19 @@ def collect(pins, fetch=fetch_source):
     for digest, build in snapshot["builds"].items():
         build["files"] = files[digest]
     return {**snapshot, "jlls": jlls, "pins": pins}
+
+
+def collect_metadata(pins, prior, cache=None, *, fetch=fetch_source):
+    snapshot = locks(pins, fetch)
+    results = {}
+    for tree, entry in snapshot.pop("packages").items():
+        old = prior.get(tree, {})
+        if entry.items() <= old.items():
+            results[tree] = {"jll": old}
+        else:
+            results[tree] = selective(entry)
+    listings, _ = observations(snapshot["builds"], cache)
+    return {**snapshot, "scans": results}, listings
 
 
 def environment(builds, digests):
@@ -143,8 +158,29 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--collect", type=Path, metavar="DEST",
                         help="Read pinned upstream sources and stage metadata in a new directory")
+    parser.add_argument("--cache", type=Path)
+    parser.add_argument("--verify-archives", action="store_true",
+                        help="Fetch complete archives and rebuild verified product coverage")
     args = parser.parse_args()
+    if not args.collect and (args.verify_archives or args.cache):
+        parser.error("Online options require --collect")
+    if args.verify_archives and args.cache:
+        parser.error("--cache stores declarations only")
     pins = read_json(ROOT / "pins.json")
+    if args.collect and not args.verify_archives:
+        previous = ROOT / "inputs.json"
+        prior = read_json(previous)["jlls"] if previous.exists() else {}
+        identities, listings = collect_metadata(pins, prior, args.cache)
+        stage(args.collect, {
+            "pins.json": encode(pins), "identities.json": encode(identities),
+            "declarations.json": encode(listings),
+        })
+        print(json.dumps({
+            "builds": len(listings), "unchecked": sum("reason" in row for row in listings.values()),
+            "jlls": len(identities["scans"]),
+            "unavailable_jlls": sum("reason" in row for row in identities["scans"].values()),
+        }))
+        return
     if args.collect:
         snapshot = collect(pins)
         report = replay(snapshot)

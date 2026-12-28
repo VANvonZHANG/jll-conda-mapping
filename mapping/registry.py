@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 
 from jsonschema import Draft202012Validator, ValidationError
 
-from .julia import read_tree
+from .julia import check_source, read_tree
 
 READER_VERSION = 1
 
@@ -122,7 +122,10 @@ def main():
     parser.add_argument("operation", choices=["census", "scan"])
     parser.add_argument("--limit", type=int)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--verify-archives", action="store_true", help="Allow full source tree downloads")
     args = parser.parse_args()
+    if args.operation == "scan" and not args.verify_archives:
+        parser.error("Use refresh for selective reads or scan --verify-archives to rebuild from source archives")
     start = time.monotonic()
     path = Path("data/general.json")
     if args.operation == "census":
@@ -136,7 +139,13 @@ def main():
                                        args.output.resolve() == Path("data/scans.json").resolve()):
             parser.error("A bounded scan requires a positive limit and a separate --output")
         data, size = scan(json.loads(path.read_text()), args.limit)
-        write_report(args.output or Path("data/scans.json"), data, len(data["scans"]), size, start)
+        output = args.output or Path("data/scans.json")
+        if output.resolve() == Path("data/scans.json").resolve():
+            for uuid, result in data["scans"].items():
+                if "reason" in result:
+                    raise ValueError(f"Incomplete scan for {uuid}. Use --output for diagnostics")
+                check_source(uuid, result["jll"])
+        write_report(output, data, len(data["scans"]), size, start)
 
 
 if __name__ == "__main__":

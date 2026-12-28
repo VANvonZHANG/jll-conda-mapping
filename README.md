@@ -10,7 +10,7 @@ For example, the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/5
 
 Start with the [name table](mappings/v1/conda-forge.json), [exact index](mappings/v1/index.json) and [coverage report](mappings/v1/coverage.json). The [query guide](docs/queries.md) explains JLL, build and product lookups at a pinned revision.
 
-The [online refresh](docs/refresh.md) checks the latest stable release of each JLL in General and looks for new builds of [sampled packages](docs/channel.md). Coverage counts current releases separately from historical examples. Most channel builds and older JLL versions remain unscanned. [Manual rules](docs/rules.md) preserve the automatic finding and the reason for each change. The [maintenance workflow](.github/workflows/refresh.yml) checks daily and rereads all selected sources weekly. Only verified changes produce a commit.
+The [online refresh](docs/refresh.md) checks the latest stable release of each JLL in General and looks for new builds of [sampled packages](docs/channel.md). Coverage counts current releases separately from historical examples. Most channel builds and older JLL versions remain unscanned. [Manual rules](docs/rules.md) preserve the automatic finding and the reason for each change. The [maintenance workflow](.github/workflows/refresh.yml) checks daily and rechecks new Conda listings weekly. Only verified changes produce a commit.
 
 [Compatibility evidence](docs/evidence.md) covers exact releases, builds and product combinations. Runtime evidence also identifies the Julia build, environment, caller and workload. Passing a check confers no approval. Replay the [Zstd and Libiconv comparisons](docs/qualification.md) offline.
 
@@ -18,7 +18,7 @@ The [online refresh](docs/refresh.md) checks the latest stable release of each J
 
 The [project report](projects/report.json) covers six Linux environments at [five pinned revisions](projects/pins.json). It lists callers, product paths, file owners and unresolved variants. Shared artifact trees count once. No project workloads ran and savings remain unmeasured. See the [replay guide](docs/projects.md).
 
-Use [`pixi run --locked metadata SHA256`](docs/metadata.md) online to list paths declared by one pinned `.conda` build. The command requests only the archive directory and metadata. It leaves link targets, execute permissions and the archive digest unchecked. The existing online refresh still downloads selected archives in full.
+Use [`pixi run --locked metadata SHA256`](docs/metadata.md) online to list paths declared by one pinned `.conda` build. The command requests only the archive directory and metadata. It leaves link targets, execute permissions and the archive digest unchecked. Routine refreshes and project scans use metadata. Request full reads explicitly with `--verify-archives`. Only verified inventories contribute to v1 file coverage.
 
 ## Replay the mappings
 

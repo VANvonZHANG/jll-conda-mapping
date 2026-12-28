@@ -1,6 +1,6 @@
 # Rebuild the additional channel inventories
 
-Run `pixi run --locked python -m mapping.channel` from the repository root with network access.
+Run `pixi run --locked channel --verify-archives` from the repository root with network access.
 Compare [the resulting metadata](../data/builds.json) with Git.
 
 The collector reads the package list in the [pinned Wflow Pixi v7 lockfile](https://github.com/Deltares/Wflow.jl/blob/556d70a190715cfc7acd91ea2fba04fdc57617a1/pixi.lock).

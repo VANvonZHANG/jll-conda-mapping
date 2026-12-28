@@ -10,7 +10,7 @@ For a new measurement on Linux, install GNU readelf and use a host with
 Run the following command with an unused destination.
 
 ```sh
-pixi run --locked qualify --collect ../comparison
+pixi run --locked qualify --verify-archives --collect ../comparison
 ```
 
 This is an explicit network operation, separate from scheduled collection.
