@@ -65,9 +65,13 @@ def download(url):
         return response.read()
 
 
-def scan(inventory, limit, fetch=download):
+def jll_validator():
     schema = json.loads(Path("schema/candidates-v1.json").read_text())
-    validator = Draft202012Validator({"$defs": schema["$defs"], "$ref": "#/$defs/jll"})
+    return Draft202012Validator({"$defs": schema["$defs"], "$ref": "#/$defs/jll"})
+
+
+def scan(inventory, limit, fetch=download):
+    validator = jll_validator()
     selected = [(k, v) for k, v in sorted(inventory["packages"].items()) if "version" in v]
 
     def inspect(pair):

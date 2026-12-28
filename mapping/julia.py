@@ -165,6 +165,13 @@ def declarations(identity, read, *, include_download=False):
     return result
 
 
+def check_source(uuid, jll):
+    failure = jll.get("unresolved")
+    if failure in {"Invalid package archive", "Project identity differs from General",
+                   "Missing or invalid project identity", "Unsupported package metadata entry"}:
+        raise ValueError(f"{uuid}: {failure}")
+
+
 def read_tree(uuid, entry, fetch, *, include_download=False):
     url = f"https://storage.julialang.net/package/{uuid}/{entry['source_tree']}"
     identity = {

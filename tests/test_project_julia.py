@@ -2,6 +2,8 @@ import unittest
 from unittest.mock import patch
 from urllib.request import Request
 
+from jsonschema import ValidationError
+
 from mapping.julia import read_tree
 from mapping.project_julia import ReleaseRedirect, declarations
 from test_tree import ARTIFACTS, ENTRY, PROJECT, UUID, WRAPPER, package
@@ -37,6 +39,16 @@ class ProjectDeclarations(unittest.TestCase):
         tree = ENTRY["source_tree"]
         packages = {tree: {**ENTRY, "uuid": UUID}}
         return declarations(packages, lambda url: source(artifacts))[tree]
+
+    def test_invalid_source_cannot_be_staged_as_an_unchecked_variant(self, opener):
+        packages = {ENTRY["source_tree"]: {**ENTRY, "uuid": UUID}}
+        wrong = package({"Project.toml": PROJECT.replace("Demo_jll", "Other_jll")})
+        for payload in (b"corrupt", wrong):
+            with self.assertRaises(ValueError):
+                declarations(packages, lambda url: payload)
+        with self.assertRaises(ValidationError):
+            self.inspect(ARTIFACTS.replace("b" * 40, "invalid") + DOWNLOAD)
+        opener.assert_not_called()
 
     def test_only_selected_archive_contributes_a_size(self, opener):
         response = opener.return_value.open.return_value.__enter__.return_value

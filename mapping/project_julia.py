@@ -5,7 +5,8 @@ from http.client import HTTPException
 from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from .julia import read_tree
+from .julia import check_source, read_tree
+from .registry import jll_validator
 
 
 class ReleaseRedirect(HTTPRedirectHandler):
@@ -47,9 +48,13 @@ def _archive(name, source):
 
 
 def declarations(packages, fetch):
+    validator = jll_validator()
+
     def inspect(entry):
         jll = read_tree(entry["uuid"], entry, fetch, include_download=True)
         source = jll.pop("download", None)
+        check_source(entry["uuid"], jll)
+        validator.validate(jll)
         if "unresolved" not in jll and (archive := _archive(entry["name"], source)):
             jll["archive"] = archive
         return entry["source_tree"], jll
