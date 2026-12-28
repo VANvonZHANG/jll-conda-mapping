@@ -153,6 +153,12 @@ def _info(source):
         return package.read(info)
 
 
+def valid_declaration(path, kind):
+    return (isinstance(path, str) and path.isprintable() and "\\" not in path
+            and all(part not in ("", ".", "..") for part in path.split("/"))
+            and kind in ("hardlink", "softlink", "directory"))
+
+
 def _paths(data):
     decoder = zstd.ZstdDecompressor(options={zstd.DecompressionParameter.window_log_max: 26})
     raw = decoder.decompress(data, max_length=64 * 1024 * 1024)
@@ -179,9 +185,7 @@ def _paths(data):
             raise ValueError("Invalid manifest entry")
         path = item.get("_path")
         kind = item.get("path_type", "hardlink")
-        if (not isinstance(path, str) or "\x00" in path or "\\" in path or path in paths
-                or any(part in ("", ".", "..") for part in path.split("/"))
-                or kind not in ("hardlink", "softlink", "directory")):
+        if not valid_declaration(path, kind) or path in paths:
             raise ValueError("Invalid declared path or type")
         paths[path] = kind
     return paths

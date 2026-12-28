@@ -1,5 +1,6 @@
 import io
 import json
+import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
@@ -14,8 +15,8 @@ class MetadataCommand(unittest.TestCase):
     def setUpClass(cls):
         cls.builds = json.loads(Path("projects/inputs.json").read_text())["builds"]
 
-    def run_command(self, digest):
-        with patch("sys.argv", ["metadata", digest]), redirect_stdout(io.StringIO()) as output:
+    def run_command(self, digest, *args):
+        with patch("sys.argv", ["metadata", digest, *args]), redirect_stdout(io.StringIO()) as output:
             code = main()
         return code, json.loads(output.getvalue())
 
@@ -38,6 +39,21 @@ class MetadataCommand(unittest.TestCase):
         self.assertNotIn("files", report["expected_build"])
         self.assertEqual(report["archive_verification"], "unchecked")
         self.assertEqual(report["paths"], {"lib/example.so": "softlink"})
+
+    def test_cache_hit_leaves_archive_verification_unchecked(self):
+        digest = next(k for k, row in self.builds.items() if row["url"].endswith(".conda"))
+        listing = Listing({"bin/tool": "hardlink"}, 3, 120)
+        with tempfile.TemporaryDirectory() as cache, patch(
+            "mapping.metadata_cli.inspect_build", return_value=listing
+        ) as inspect:
+            _, first = self.run_command(digest, "--cache", cache)
+            _, repeat = self.run_command(digest, "--cache", cache)
+        inspect.assert_called_once()
+        self.assertFalse(first["cache_hit"])
+        self.assertTrue(repeat["cache_hit"])
+        self.assertEqual((repeat["requests"], repeat["body_bytes"]), (0, 0))
+        self.assertEqual(repeat["archive_verification"], "unchecked")
+        self.assertEqual(repeat["paths"], listing.paths)
 
     def test_unknown_digest_or_inconsistent_pin_fails_before_network_access(self):
         digest = next(iter(self.builds))
