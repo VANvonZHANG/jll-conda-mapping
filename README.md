@@ -22,7 +22,7 @@ Use [`pixi run --locked metadata SHA256`](docs/metadata.md) online to list paths
 
 The [metadata comparison](docs/comparison.md) found all 162 first-path ownership records selected by the verified project report. Of 538 locked builds, 55 still lack a listing. No project ran.
 
-The [Conda census](docs/conda-census.md) counts 844,300 listed archives in conda-forge’s main `linux-64` index. It reads no package manifests. The verified file inventory still covers the sampled builds.
+The [Conda census](docs/conda-census.md) counts 844,318 listed archives in conda-forge’s main `linux-64` index. The [selection](docs/conda-census.md#select-builds) narrows this to 108,867 archives without reading package manifests. The verified file inventory still covers the sampled builds.
 
 ## Replay the mappings
 

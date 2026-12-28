@@ -7,13 +7,13 @@
   "formats": {
     "conda": {
       "incomplete": 0,
-      "known_archive_bytes": 6463034893778,
+      "known_archive_bytes": 6463065096502,
       "missing_sha256": 0,
       "missing_size": 0,
       "removed": 1363,
       "removed_rows": 0,
       "revoked": 0,
-      "rows": 525334
+      "rows": 525352
     },
     "tar.bz2": {
       "incomplete": 0,
@@ -27,10 +27,10 @@
     }
   },
   "source": {
-    "body_bytes": 62814689,
-    "body_sha256": "49fcb0027818df5f9c7df0d6136f5fe6bdf1a356b5fa2664ff249e5b7d7ee7eb",
-    "json_bytes": 487837118,
-    "json_sha256": "797acf71ba283a340d6f57bb923a16d8f16cc99e44d5dbe51cda9c215f51ea38",
+    "body_bytes": 62821411,
+    "body_sha256": "ddc50b5a8dcc8ffb082535f27e05774fe9be9e8d2937001516ca57b9af1e275d",
+    "json_bytes": 487844745,
+    "json_sha256": "be38e6fc411e34f6e87fea3defa717d2b82b56dc59f5c7a491a20c6234fa8a67",
     "label": "main",
     "repodata_version": 1,
     "subdir": "linux-64",

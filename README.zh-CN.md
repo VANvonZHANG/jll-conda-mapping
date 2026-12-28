@@ -22,7 +22,7 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 [元数据对照](docs/comparison.md)找到了已验证项目报告选中的全部 162 条首个路径归属记录。538 个锁定构建中仍有 55 个未取得清单。未运行任何项目。
 
-[Conda 普查](docs/conda-census.md)统计了 conda-forge 主标签 `linux-64` 索引中的 844,300 个归档。普查不读取包内文件清单。已验证的文件归属仍限于抽样构建。
+[Conda 普查](docs/conda-census.md)统计了 conda-forge 主标签 `linux-64` 索引中的 844,318 个归档。[构建选择](docs/conda-census.md#select-builds)将范围缩小到 108,867 个归档，两个步骤都不读取包内文件清单。已验证的文件归属仍限于抽样构建。
 
 ## 重放映射
 

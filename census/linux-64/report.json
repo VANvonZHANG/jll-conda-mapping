@@ -6,15 +6,15 @@
   "formats": {
     "conda": {
       "incomplete": 0,
-      "known_archive_bytes": 6463034893778,
-      "listed": 525334,
+      "known_archive_bytes": 6463065096502,
+      "listed": 525352,
       "missing_sha256": 0,
       "missing_size": 0,
       "removed": 1363,
       "removed_only": 1363,
       "removed_rows": 0,
       "revoked": 0,
-      "rows": 525334
+      "rows": 525352
     },
     "tar.bz2": {
       "incomplete": 0,
@@ -30,14 +30,14 @@
     }
   },
   "index_requests": 1,
-  "listed_archives": 844300,
+  "listed_archives": 844318,
   "manifests_read": 0,
-  "name_versions": 168360,
+  "name_versions": 168364,
   "names": 14491,
   "package_requests": 0,
   "sha256": {
-    "releases.json": "05fe05ed5454ddd2eb327430fc8c55b1b15f24cde900cf2e3c14d65b351514ad",
-    "source.json": "1691157732ef2c33db3086c53aa1a5730c5b1bfe73efa4a59d04c41243850520"
+    "releases.json": "bca819ddaf009501b565795036c807292119895e4e93578c62ae4b94f5a4fa07",
+    "source.json": "b7074c05dc6613111a2bd5edb7082707c8657e2e763774098010a7d3577b2014"
   },
-  "variants": 844300
+  "variants": 844318
 }
