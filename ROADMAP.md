@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A and B are on the default branch. This revision includes [incremental refresh and recovery](docs/refresh.md), [candidate corrections](docs/rules.md) and [daily verification and commits](.github/workflows/refresh.yml) from phase C. Phases D and E remain planned.
+Phases A through C are on the default branch. This revision includes [scoped evidence and counterexamples](docs/evidence.md) from phase D. Phase E remains planned.
 
 ## A. First replay
 

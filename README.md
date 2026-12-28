@@ -10,7 +10,9 @@ For example, the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/5
 
 Start with the [name table](mappings/v1/conda-forge.json), [exact index](mappings/v1/index.json) and [coverage report](mappings/v1/coverage.json). The [query guide](docs/queries.md) explains JLL, build and product lookups at a pinned revision.
 
-The [online refresh](docs/refresh.md) checks the latest stable release of each JLL in General and looks for new builds of [sampled packages](docs/channel.md). Coverage counts current releases separately from historical examples. Most channel builds and older JLL versions remain unscanned. [Manual rules](docs/rules.md) preserve the automatic finding and the reason for each change. Once on main, the [maintenance workflow](.github/workflows/refresh.yml) checks daily and rereads all selected sources weekly. Only verified changes produce a commit. Compatibility reviews are planned.
+The [online refresh](docs/refresh.md) checks the latest stable release of each JLL in General and looks for new builds of [sampled packages](docs/channel.md). Coverage counts current releases separately from historical examples. Most channel builds and older JLL versions remain unscanned. [Manual rules](docs/rules.md) preserve the automatic finding and the reason for each change. The [maintenance workflow](.github/workflows/refresh.yml) checks daily and rereads all selected sources weekly. Only verified changes produce a commit.
+
+[Compatibility evidence](docs/evidence.md) covers exact releases, builds and product combinations. Runtime evidence also identifies the Julia build, environment, caller and workload. Passing a check confers no approval.
 
 ## Replay the mappings
 
