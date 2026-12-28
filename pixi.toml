@@ -9,6 +9,7 @@ jsonschema = ">=4.23,<5"
 referencing = ">=0.35,<1"
 cryptography = ">=45,<50"
 pyyaml = ">=6,<7"
+ijson = ">=3.3,<4"
 
 [tasks]
 test = "python -m unittest discover -s tests -v"
@@ -29,3 +30,4 @@ metadata = "python -m mapping.metadata_cli"
 julia-metadata = "python -m mapping.selective_julia"
 discovery = "python -m mapping.discovery"
 compare-projects = "python -m mapping.comparison"
+conda-census = "python -m mapping.conda_census"

@@ -61,6 +61,8 @@ A 至 F 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 
 优先选择近期版本的变体和历史锁定构建。先小批试读并测算成本，再扩大规模。复用 F 阶段的分段读取和缓存。分别报告声明的提供者、已验证文件和未检查项。候选不能授予复用批准。预算和增量重放通过审查前，定时任务沿用现有范围。
 
+可[离线重放 G1 普查](docs/conda-census.md)。G2 至 G7 尚待实施。
+
 - [G1 · #44](https://github.com/VANvonZHANG/jll-conda-mapping/issues/44) 普查 conda-forge 完整的 linux-64 索引
 - [G2 · #45](https://github.com/VANvonZHANG/jll-conda-mapping/issues/45) 选择近期版本的构建变体和历史锁定的确切归档
 - [G3 · #46](https://github.com/VANvonZHANG/jll-conda-mapping/issues/46) 限量试读文件清单，测算采集预算
