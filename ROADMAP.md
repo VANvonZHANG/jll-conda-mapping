@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through C are on the default branch. This revision includes [scoped evidence and counterexamples](docs/evidence.md), [interface and dependency checks](docs/qualification.md) and [signed reviews with offline revocation checks](docs/reviews.md) from phase D. Phase E remains planned.
+Phases A through D are on the default branch. This revision includes the [phase E project checks](docs/projects.md). They replay five projects by environment with the original locks. Approvals and runtime checks remain open.
 
 ## A. First replay
 
@@ -30,7 +30,7 @@ Discover new builds daily. Retry interrupted runs without duplicates. Keep the l
 
 ## D. Compatibility evidence
 
-Trace each approval to scoped evidence. Preserve failures and apply known revocations even when reading older data.
+Trace each approval to [scoped evidence](docs/evidence.md) and [interface and dependency checks](docs/qualification.md). Preserve failures and apply [known revocations](docs/reviews.md) even when reading older data.
 
 - [D1+D4 · #10](https://github.com/VANvonZHANG/jll-conda-mapping/issues/10) Record scoped evidence and counterexamples
 - [D2+D3 · #11](https://github.com/VANvonZHANG/jll-conda-mapping/issues/11) Check interfaces and dependencies against prior evidence

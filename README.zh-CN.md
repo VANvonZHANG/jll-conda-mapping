@@ -16,6 +16,8 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 [签名审核记录](docs/reviews.md)单独保存批准和撤销决定。本版本没有官方审核密钥或正式批准。重读旧映射时，已知撤销仍然生效。
 
+按[五个项目的固定版本](projects/pins.json)复查六个 Linux 环境。[项目报告](projects/report.json)列出调用方、产品路径、实际文件归属和未能选择的变体。共享制品树只计一次。没有运行项目或测量节省量。详见[重放方法](docs/projects.md)。
+
 ## 重放映射
 
 在安装了 Pixi、GNU readelf 和 C 编译器的 Linux x86-64 上，从仓库根目录运行以下命令。
@@ -25,6 +27,7 @@ pixi run --locked test
 pixi run --locked generate
 pixi run --locked views
 pixi run --locked qualify
+pixi run --locked projects
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 

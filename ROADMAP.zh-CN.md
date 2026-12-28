@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 C 阶段已合入主分支。当前版本包含 D 阶段的[证据和反例查询](docs/evidence.md)、[接口和依赖检查](docs/qualification.md)、[签名审核与离线撤销检查](docs/reviews.md)。E 阶段仍在计划中。
+A 至 D 阶段已合入主分支。当前版本包含 E 阶段的[真实项目复查](docs/projects.md)。五个项目按原始锁文件逐环境重放。批准和运行验证仍待完成。
 
 ## A. 首次重放
 
@@ -30,7 +30,7 @@ A 至 C 阶段已合入主分支。当前版本包含 D 阶段的[证据和反�
 
 ## D. 兼容性证据
 
-每项批准都能追溯到具体范围内的证据。保留失败记录，读取旧数据时仍执行已知撤销。
+每项批准都要能追溯到[适用证据](docs/evidence.md)和[接口及依赖检查](docs/qualification.md)。保留反例。读取旧数据时也要落实[已知撤销](docs/reviews.md)。
 
 - [D1+D4 · #10](https://github.com/VANvonZHANG/jll-conda-mapping/issues/10) 记录有适用范围的证据和反例
 - [D2+D3 · #11](https://github.com/VANvonZHANG/jll-conda-mapping/issues/11) 对照已有证据检查接口和依赖

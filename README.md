@@ -16,6 +16,8 @@ The [online refresh](docs/refresh.md) checks the latest stable release of each J
 
 [Signed review inventories](docs/reviews.md) track approvals and revocations separately. This revision has no official reviewer keys or approvals. Known revocations still apply when reading older mapping commits.
 
+The [project report](projects/report.json) covers six Linux environments at [five pinned revisions](projects/pins.json). It lists callers, product paths, file owners and unresolved variants. Shared artifact trees count once. No project workloads ran and savings remain unmeasured. See the [replay guide](docs/projects.md).
+
 ## Replay the mappings
 
 On Linux x86-64, run these commands from the repository root with Pixi, GNU readelf and a C compiler installed.
@@ -25,6 +27,7 @@ pixi run --locked test
 pixi run --locked generate
 pixi run --locked views
 pixi run --locked qualify
+pixi run --locked projects
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
