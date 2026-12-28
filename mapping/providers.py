@@ -40,8 +40,9 @@ class ProviderIndex:
         return declared_matches(jll, scope)
 
 
-def general_report(builds, declarations):
-    scans = read_json("data/scans.json")
+def general_report(builds, declarations, *, scans=None):
+    if scans is None:
+        scans = read_json("data/scans.json")
     index = ProviderIndex(builds, declarations)
     rows, owners = {}, set()
     jlls = products = matched = 0

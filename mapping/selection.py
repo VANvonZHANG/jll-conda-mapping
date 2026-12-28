@@ -68,7 +68,6 @@ def _lock_status(lock, record):
 
 
 def _reconcile(releases, grouped, latest):
-    """Reconcile every recent release. Older releases include only the requested locks."""
     for name, version in latest | grouped.keys():
         counts = releases.get(name, {}).get(version)
         observed = [0, 0, 0]

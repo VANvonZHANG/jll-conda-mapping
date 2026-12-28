@@ -52,7 +52,6 @@ class Meter:
             try:
                 self._reserve(projected)
             except (OSError, ValueError) as error:
-                # The archive reader would classify a checkpoint error as a failed download.
                 raise RuntimeError("Cannot persist the budget reservation") from error
         return self.remaining()
 

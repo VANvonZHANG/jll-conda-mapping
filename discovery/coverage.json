@@ -1,0 +1,76 @@
+{
+  "batch": {
+    "empty": 0,
+    "failed": 0,
+    "listings": 16,
+    "queued": 0,
+    "unsupported": 16
+  },
+  "census": {
+    "listed_archives": 844318,
+    "name_versions": 168364,
+    "names": 14491,
+    "variants": 844318
+  },
+  "general": {
+    "approval": "unchecked",
+    "candidate_owners": [
+      "008d610d6ec1d021ad678024afd5dcf534ff84d9c1e9d2877ff36d112c89896f",
+      "00e79e27e4bef7f856cb764934cb9f1aa51834a951d4542127ecd6349bb7bfa8"
+    ],
+    "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+    "jlls": 1959,
+    "matched_products": 2,
+    "products": 4947
+  },
+  "outside_batch": 108831,
+  "products_sha256": "77e2bc78eb1aa842fdf259f61a53e03c5555c4a6de1a0446d1a8d9f41ad05840",
+  "projects": {
+    "declarations": {
+      "alternate_path_other_chain_owner": 13,
+      "alternate_path_same_owner": 108,
+      "declared_only": 121,
+      "rows": 482,
+      "rows_with_declarations": 65,
+      "shared": 162,
+      "unresolved": 118,
+      "verified_only": 0
+    },
+    "environments": 6,
+    "locks": 5,
+    "verified_inventory": {
+      "approval_unchecked": 482,
+      "candidate_archive_bytes": 41461942,
+      "candidate_trees": 29,
+      "candidates": 65,
+      "complete": 47,
+      "confirmed_approvals": 0,
+      "confirmed_usable": 0,
+      "external_jlls": 482,
+      "measured_savings_bytes": null,
+      "no_match": 299,
+      "partial": 18,
+      "runtime_unchecked": 482,
+      "unchecked": 118,
+      "unknown_size_trees": []
+    }
+  },
+  "selection": {
+    "locks": {
+      "exact": 403,
+      "noarch": 132,
+      "other_channel": 3
+    },
+    "ready_archives": 108863,
+    "ready_bytes": 929053413088,
+    "recent_releases": 14493,
+    "recent_variants": 108621,
+    "selected_archives": 108867,
+    "selected_variants": 108867,
+    "skipped": {
+      "unsupported_transport": 4
+    }
+  },
+  "selection_sha256": "114294b0529cc2e3ec513c204ac0c9a08be25710608c92c5de427b06093fc92a",
+  "shards_sha256": "712a3b5384b16e93fcf2bc26538ab7824652349c04129ca4e39ac23b3c575a03"
+}
