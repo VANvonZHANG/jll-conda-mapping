@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A and B are on the default branch. This revision includes [incremental refresh and recovery](docs/refresh.md) from phase C. Phases D and E remain planned.
+Phases A and B are on the default branch. This revision includes [incremental refresh and recovery](docs/refresh.md) and [candidate corrections](docs/rules.md) from phase C. Phases D and E remain planned.
 
 ## A. First replay
 

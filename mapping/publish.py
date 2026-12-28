@@ -11,6 +11,7 @@ from referencing import Registry, Resource
 from .generate import ProductIndex
 from .julia import PLATFORM
 from .query import references
+from .rules import apply_rules, load_rules
 
 ROOT = Path("mappings/v1")
 GENERATOR = "0.3.0"
@@ -20,7 +21,7 @@ def encode(value):
     return (json.dumps(value, sort_keys=True, indent=2) + "\n").encode()
 
 
-def current_row(uuid, entry, result, index):
+def current_row(uuid, entry, result, compare):
     row = {"uuid": uuid, "name": entry["name"]}
     if "version" not in entry:
         return {**row, "state": "pending", "reason": entry["reason"]}
@@ -38,16 +39,16 @@ def current_row(uuid, entry, result, index):
         state = "inapplicable"
     else:
         state = "pending"
-    return {**row, "state": state, "record": index.compare(jll)}
+    return {**row, "state": state, "record": compare(jll)}
 
 
-def relations(general, snapshot, sample, index):
+def relations(general, snapshot, sample, compare):
     if general["general_commit"] != snapshot["general_commit"]:
         raise ValueError("Mixed General revisions")
     packages = general["packages"]
     if snapshot["scans"].keys() - packages.keys():
         raise ValueError("Unregistered scan")
-    rows = {uuid: current_row(uuid, entry, snapshot["scans"].get(uuid), index)
+    rows = {uuid: current_row(uuid, entry, snapshot["scans"].get(uuid), compare)
             for uuid, entry in packages.items()}
     for pin in sample["jlls"]:
         if pin["uuid"] not in rows:
@@ -62,7 +63,7 @@ def relations(general, snapshot, sample, index):
             if pin["source_tree"] != row["source_tree"]:
                 raise ValueError("Historical pin has a different source tree")
             continue
-        row.setdefault("history", []).append(index.compare(pin))
+        row.setdefault("history", []).append(compare(pin))
     return rows
 
 
@@ -81,9 +82,14 @@ def coverage(rows, builds):
     }
 
 
-def views(general, snapshot, sample, channel):
+def views(general, snapshot, sample, channel, *, rules_path="rules/candidates.toml"):
     index = ProductIndex(channel["builds"])
-    rows = relations(general, snapshot, sample, index)
+    rules = load_rules(rules_path)
+
+    def compare(jll):
+        return apply_rules(index.compare(jll), index, rules)
+
+    rows = relations(general, snapshot, sample, compare)
     aliases = defaultdict(set)
     lookups = {key: defaultdict(set) for key in ("jll", "build", "product")}
     shards = defaultdict(dict)

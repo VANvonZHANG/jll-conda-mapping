@@ -37,10 +37,12 @@ class PublishedViews(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         self.base = self.root / REVISION / ROOT
+        self.rules = self.root / "rules.toml"
+        self.rules.write_text("rule = []")
         self.write()
 
     def write(self):
-        for name, blob in views(self.general, self.snapshot, self.sample, self.extra).items():
+        for name, blob in views(self.general, self.snapshot, self.sample, self.extra, rules_path=self.rules).items():
             path = self.base / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(blob)
@@ -57,6 +59,46 @@ class PublishedViews(unittest.TestCase):
         self.assertEqual(build, product)
         self.assertEqual(product["uuid"], self.jll["uuid"])
         self.assertEqual(list(lookup(self.root, REVISION, "build", "0" * 64)), [])
+
+    def test_rule_replay_updates_both_lookups_without_editing_inputs(self):
+        item = next(b for b in self.extra["builds"] if b["build"]["name"] == "libharfbuzz")
+        digest = item["build"]["sha256"]
+        uuid = self.jll["uuid"]
+        self.jll["products"] = [{"kind": "library", "name": "lib", "path": "lib/missing.so"}]
+        path = "lib/libharfbuzz.so.0"
+        rule = f'''[[rule]]
+id = "renamed"
+action = "alias"
+uuid = "{uuid}"
+version = "{self.jll['version']}"
+source_tree = "{self.jll['source_tree']}"
+sha256 = "{digest}"
+product = "lib"
+path = "{path}"
+reason = "Test alternate filename"
+source = "https://example.org/issue"
+'''
+        self.rules.write_text(rule)
+        self.write()
+        expected = (self.base / "index.json").read_bytes()
+        self.write()
+        self.assertEqual(expected, (self.base / "index.json").read_bytes())
+        self.assertEqual(self.rules.read_text(), rule)
+        row, = lookup(self.root, REVISION, "product", path)
+        self.assertEqual(row["record"]["automatic"]["status"], "Unknown")
+        self.assertEqual(row["record"]["rules"][0]["id"], "renamed")
+        self.assertEqual([row], list(lookup(self.root, REVISION, "build", digest)))
+        self.assertEqual(json.loads((self.base / "coverage.json").read_text())["complete"], 1)
+
+        self.jll["products"][0]["path"] = path
+        self.rules.write_text(rule.replace('"alias"', '"exclude"').replace(f'path = "{path}"', ''))
+        self.write()
+        self.assertEqual(list(lookup(self.root, REVISION, "build", digest)), [])
+        self.assertEqual(json.loads((self.base / "conda-forge.json").read_text()), {})
+        self.assertEqual(json.loads((self.base / "coverage.json").read_text())["candidate"], 0)
+        row, = lookup(self.root, REVISION, "product", path)
+        self.assertEqual(row["record"]["automatic"]["status"], "Candidate")
+        self.assertEqual(row["record"]["status"], "Unknown")
 
     def test_http_mirror_pins_every_read(self):
         handler = partial(SimpleHTTPRequestHandler, directory=self.root)

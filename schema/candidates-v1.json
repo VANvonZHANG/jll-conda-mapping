@@ -74,7 +74,7 @@
       "properties": {
         "product": {"$ref": "#/$defs/text"},
         "path": {"$ref": "#/$defs/path"},
-        "via": {"enum": ["path", "soname"]},
+        "via": {"enum": ["path", "soname", "rule"]},
         "link_target": {"$ref": "#/$defs/text"}
       }
     },
@@ -92,12 +92,35 @@
       "then": {"properties": {"missing": {"maxItems": 0}}},
       "else": {"properties": {"missing": {"minItems": 1}}}
     },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "action", "uuid", "version", "source_tree", "sha256", "product", "reason", "source"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"},
+        "action": {"enum": ["alias", "add", "correct", "exclude"]},
+        "uuid": {"$ref": "#/$defs/jll/properties/uuid"},
+        "version": {"$ref": "#/$defs/text"},
+        "source_tree": {"$ref": "#/$defs/tree"},
+        "sha256": {"$ref": "#/$defs/build/properties/sha256"},
+        "product": {"$ref": "#/$defs/text"},
+        "path": {"$ref": "#/$defs/path"},
+        "reason": {"$ref": "#/$defs/text"},
+        "source": {"type": "string", "pattern": "^https://.+"}
+      },
+      "if": {"properties": {"action": {"const": "exclude"}}},
+      "then": {"properties": {"path": false}},
+      "else": {"required": ["path"]}
+    },
     "record": {
       "type": "object",
       "additionalProperties": false,
       "required": ["jll", "status", "providers"],
+      "dependentRequired": {"automatic": ["rules"], "rules": ["automatic"]},
       "properties": {
         "jll": {"$ref": "#/$defs/jll"},
+        "automatic": {"$ref": "#/$defs/record", "properties": {"automatic": false, "rules": false}},
+        "rules": {"type": "array", "items": {"$ref": "#/$defs/rule"}, "minItems": 1, "uniqueItems": true},
         "status": {"enum": ["Candidate", "Unknown"]},
         "providers": {"type": "array", "items": {"$ref": "#/$defs/provider"}, "uniqueItems": true},
         "reason": {"$ref": "#/$defs/text"}
