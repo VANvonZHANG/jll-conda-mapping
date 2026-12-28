@@ -1,13 +1,21 @@
+import io
 import json
 import re
+import tarfile
 import tomllib
 from urllib.error import HTTPError
 
 PLATFORM = "x86_64-linux-gnu"
 TARGET = {"arch": "x86_64", "os": "linux", "libc": "glibc"}
+ANY_WRAPPER = "src/wrappers/any.jl"
+WRAPPER = f"src/wrappers/{PLATFORM}.jl"
 
 
 def select_artifact(variants):
+    if isinstance(variants, dict):
+        if variants.keys() - {"git-tree-sha1", "download", "lazy"}:
+            return {"unresolved": "Unsupported artifact selectors"}
+        return {"artifact_tree": variants["git-tree-sha1"]}
     matches = [v for v in variants if TARGET.items() <= v.items()]
     if not matches:
         return {"unresolved": "No artifact for the target platform"}
@@ -17,7 +25,34 @@ def select_artifact(variants):
     return {"artifact_tree": matches[0]["git-tree-sha1"]}
 
 
+def legacy_products(text):
+    exports = re.findall(r"^export (.+)$", text, re.MULTILINE)
+    names = [name.strip() for line in exports for name in line.split(",")]
+    paths = re.findall(r"^const (\w+)_splitpath = (.+)$", text, re.MULTILINE)
+    if not names or len(names) != len(paths) or set(names) != {name for name, _ in paths}:
+        return []
+    products = []
+    for name, value in paths:
+        if not re.fullmatch(r'\["[\w.+-]+"(?:,\s*"[\w.+-]+")*\]', value):
+            return []
+        parts = json.loads(value)
+        if "." in parts or ".." in parts:
+            return []
+        item = {"name": name, "path": "/".join(parts)}
+        soname = re.search(rf'^const {name} = "([\w.+-]+)"$', text, re.MULTILINE)
+        if soname and f"{name}_handle = C_NULL" in text:
+            item.update(kind="library", soname=soname[1])
+        elif f"function {name}(f::Function" in text:
+            item.update(kind="executable")
+        else:
+            return []
+        products.append(item)
+    return products
+
+
 def wrapper_products(text):
+    if "@declare_" not in text:
+        return legacy_products(text)
     declarations = re.findall(
         r'^JLLWrappers\.@declare_(library|executable|file)_product\((\w+)(?:, "([^"$\\]+)")?\)$',
         text, re.MULTILINE,
@@ -46,10 +81,10 @@ def wrapper_products(text):
     return products
 
 
-def manifest_build(data, tree):
+def manifest_build(data, tree, platform=PLATFORM):
     if data["format_version"] != "1.0" or data.get("platform_augmentation_code"):
         return {}
-    builds = [b for b in data["builds"] if b["platform"] == PLATFORM]
+    builds = [b for b in data["builds"] if b["platform"] == platform]
     if len(builds) != 1:
         return {}
     build = builds[0]
@@ -89,26 +124,67 @@ def read_jll(pin, general, fetch):
     if revision["sha"] != commit or revision["commit"]["tree"]["sha"] != tree:
         raise ValueError(f"General source tree mismatch for {name} {version}")
 
-    base = f"{raw}/{repo}/{commit}"
-    artifact = name.removesuffix("_jll")
-    variants = tomllib.loads(fetch(f"{base}/Artifacts.toml").decode())[artifact]
+    def read(path):
+        try:
+            return fetch(f"{raw}/{repo}/{commit}/{path}")
+        except HTTPError as error:
+            if error.code != 404 or path != "JLL.toml":
+                raise
+            return None
+
+    return declarations({**pin, "uuid": package["uuid"], "source_tree": tree}, read)
+
+
+def declarations(identity, read):
+    artifact = identity["name"].removesuffix("_jll")
+    variants = tomllib.loads(read("Artifacts.toml").decode())[artifact]
     result = {
-        **pin, "uuid": package["uuid"], "source_tree": tree, "platform": PLATFORM,
+        **identity, "platform": PLATFORM,
         "artifact": artifact, "products": [], **select_artifact(variants),
     }
     if "unresolved" in result:
         return result
-    try:
-        data = tomllib.loads(fetch(f"{base}/JLL.toml").decode())
-    except HTTPError as error:
-        if error.code != 404:
-            raise
-        wrapper = fetch(f"{base}/src/wrappers/{PLATFORM}.jl").decode()
+    universal = isinstance(variants, dict)
+    manifest = read("JLL.toml")
+    if manifest is None:
+        wrapper = read(ANY_WRAPPER if universal else WRAPPER).decode()
         result.update(declaration="wrapper", products=wrapper_products(wrapper))
     else:
-        if data["name"] != artifact or data["version"] != version:
-            raise ValueError(f"Unexpected JLL.toml identity for {name}")
-        result.update(manifest_build(data, result["artifact_tree"]))
+        data = tomllib.loads(manifest.decode())
+        if data["name"] != artifact or data["version"] != identity["version"]:
+            raise ValueError(f"Unexpected JLL.toml identity for {artifact}")
+        result.update(manifest_build(data, result["artifact_tree"], "any" if universal else PLATFORM))
     if not result["products"]:
         result["unresolved"] = "Incomplete or unsupported static declarations"
     return result
+
+
+def read_tree(uuid, entry, fetch):
+    url = f"https://storage.julialang.net/package/{uuid}/{entry['source_tree']}"
+    identity = {
+        "uuid": uuid, "name": entry["name"], "version": entry["version"],
+        "source_tree": entry["source_tree"], "source_url": url,
+    }
+    unknown = {
+        **identity, "platform": PLATFORM, "artifact": entry["name"].removesuffix("_jll"),
+        "products": [],
+    }
+    archive = fetch(url)
+    files = {}
+    try:
+        with tarfile.open(fileobj=io.BytesIO(archive), mode="r|gz") as package:
+            for member in package:
+                path = member.name.removeprefix("./")
+                if path not in {"Project.toml", "Artifacts.toml", "JLL.toml", WRAPPER, ANY_WRAPPER}:
+                    continue
+                if path in files or not member.isfile() or member.size > 16 * 1024 * 1024:
+                    return {**unknown, "unresolved": "Unsupported package metadata entry"}
+                files[path] = package.extractfile(member).read()
+        project = tomllib.loads(files["Project.toml"].decode())
+        if any(project.get(key) != identity[key] for key in ("uuid", "name", "version")):
+            return {**unknown, "unresolved": "Project identity differs from General"}
+        return declarations(identity, files.get)
+    except (tarfile.TarError, EOFError, OSError):
+        return {**unknown, "unresolved": "Invalid package archive"}
+    except (ValueError, TypeError, KeyError, AttributeError):
+        return {**unknown, "unresolved": "Missing or invalid static declarations"}

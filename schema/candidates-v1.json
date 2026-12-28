@@ -28,13 +28,14 @@
     "jll": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name", "uuid", "version", "source_tree", "commit", "platform", "artifact", "products"],
+      "required": ["name", "uuid", "version", "source_tree", "platform", "artifact", "products"],
       "properties": {
         "name": {"type": "string", "pattern": "^[A-Za-z0-9_]+_jll$"},
         "uuid": {"type": "string", "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"},
         "version": {"$ref": "#/$defs/text"},
         "source_tree": {"$ref": "#/$defs/tree"},
         "commit": {"$ref": "#/$defs/tree"},
+        "source_url": {"type": "string", "pattern": "^https://storage[.]julialang[.]net/package/[a-f0-9-]{36}/[a-f0-9]{40}$"},
         "platform": {"const": "x86_64-linux-gnu"},
         "artifact": {"$ref": "#/$defs/text"},
         "artifact_tree": {"$ref": "#/$defs/tree"},
@@ -45,6 +46,7 @@
         "products": {"type": "array", "items": {"$ref": "#/$defs/product"}, "uniqueItems": true},
         "unresolved": {"$ref": "#/$defs/text"}
       },
+      "anyOf": [{"required": ["commit"]}, {"required": ["source_url"]}],
       "oneOf": [
         {"required": ["unresolved"], "properties": {"products": {"maxItems": 0}}},
         {"required": ["artifact_tree", "declaration"], "properties": {"products": {"minItems": 1}, "unresolved": false}}
