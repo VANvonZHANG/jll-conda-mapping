@@ -102,9 +102,19 @@ git-tree-sha1="{"b" * 40}"
         def timeout(url):
             raise TimeoutError()
 
-        for fetch in [timeout, lambda url: b"broken"]:
+        for fetch in [timeout, lambda url: b"broken", lambda url: archive({}),
+                      lambda url: archive({"Project.toml": "invalid"})]:
             with self.assertRaises(ValueError):
                 update_scans(self.general, self.previous, fetch, full=True)
+
+    def test_full_check_rejects_changed_declarations_for_the_same_tree(self):
+        def incomplete(url):
+            uuid = url.split("/")[-2]
+            name = self.packages[uuid]["name"]
+            return archive({"Project.toml": f'name="{name}"\nuuid="{uuid}"\nversion="1.0.0"'})
+
+        with self.assertRaisesRegex(ValueError, "immutable tree"):
+            update_scans(self.general, self.previous, incomplete, full=True)
 
     def test_interrupted_stage_and_retries(self):
         with tempfile.TemporaryDirectory() as tmp:

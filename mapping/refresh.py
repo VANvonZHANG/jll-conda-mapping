@@ -44,8 +44,14 @@ def update_scans(general, previous, fetch, *, full=False):
         if "reason" in result:
             raise ValueError(f"Failed scan for {uuid}: {result['reason']}")
         failure = result["jll"].get("unresolved")
-        if failure in {"Invalid package archive", "Project identity differs from General"}:
+        if failure in {"Invalid package archive", "Project identity differs from General",
+                       "Missing or invalid project identity", "Unsupported package metadata entry"}:
             raise ValueError(f"{uuid}: {failure}")
+        prior = previous["scans"].get(uuid, {}).get("jll")
+        current = result["jll"]
+        if (prior and previous.get("reader_version") == READER_VERSION
+                and prior["source_tree"] == current["source_tree"] and prior != current):
+            raise ValueError(f"Contradictory metadata for immutable tree of {uuid}")
     return {**delta, "scans": {**kept, **delta["scans"]}}
 
 
