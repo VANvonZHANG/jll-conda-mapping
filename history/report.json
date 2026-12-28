@@ -1,0 +1,250 @@
+{
+  "approval": "unchecked",
+  "batch": {
+    "empty": 0,
+    "failed": 0,
+    "listings": 4,
+    "queued": 0,
+    "unsupported": 4
+  },
+  "current_sha256": "eb8a660da51602c75c2d9143b13b4206d9c0a3e7ea19afcef6c01317809fc7b9",
+  "format": 1,
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "historical": {
+    "eligible": 735444,
+    "excluded": 7,
+    "historical": 735451,
+    "remaining": 735443,
+    "selected": 8
+  },
+  "index_sha256": "ddc50b5a8dcc8ffb082535f27e05774fe9be9e8d2937001516ca57b9af1e275d",
+  "marginal_products": [
+    [
+      "3b182d85-2403-5c21-9c21-1e1f0cc25472",
+      "libgraphite2"
+    ],
+    [
+      "458c3c95-2e84-50aa-8efc-19380b2a3a95",
+      "libcrypto"
+    ],
+    [
+      "458c3c95-2e84-50aa-8efc-19380b2a3a95",
+      "libssl"
+    ],
+    [
+      "458c3c95-2e84-50aa-8efc-19380b2a3a95",
+      "openssl"
+    ],
+    [
+      "5c75c0c5-d41e-523d-9fce-fb93fc296351",
+      "openssl"
+    ],
+    [
+      "76ed43ae-9a5d-5a62-8c75-30186b810ce8",
+      "libsqlite"
+    ],
+    [
+      "89763e89-9b03-5906-acba-b20f662cd828",
+      "libtiff"
+    ],
+    [
+      "dc592094-f866-5418-b15b-f7542ad3543c",
+      "libsqlcipher"
+    ]
+  ],
+  "observations": {
+    "approval": "unchecked",
+    "candidate_owners": [
+      "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+      "16be0b4b783501dbadb8abc1fce16202586840a295f992b07667796d55c313f3",
+      "d1688f91c013f9be0ad46492d4ec976ccc1dff5705a0b42be957abb73bf853bf",
+      "ddda0d7ee67e71e904a452010c73e32da416806f5cb9145fb62c322f97e717fb"
+    ],
+    "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+    "jlls": 1959,
+    "matched_products": 8,
+    "products": 4947,
+    "rows": {
+      "3b182d85-2403-5c21-9c21-1e1f0cc25472": {
+        "declared": [
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "16be0b4b783501dbadb8abc1fce16202586840a295f992b07667796d55c313f3",
+            "path": "lib/libgraphite2.so",
+            "path_type": "softlink",
+            "product": "libgraphite2",
+            "via": "path"
+          },
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "16be0b4b783501dbadb8abc1fce16202586840a295f992b07667796d55c313f3",
+            "path": "lib/libgraphite2.so.3",
+            "path_type": "softlink",
+            "product": "libgraphite2",
+            "via": "soname"
+          }
+        ],
+        "name": "Graphite2_jll",
+        "source_tree": "69ffb934a5c5b7e086a0b4fee3427db2556fba6e"
+      },
+      "458c3c95-2e84-50aa-8efc-19380b2a3a95": {
+        "declared": [
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+            "path": "lib/libcrypto.so",
+            "path_type": "softlink",
+            "product": "libcrypto",
+            "via": "path"
+          },
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+            "path": "lib/libcrypto.so.3",
+            "path_type": "hardlink",
+            "product": "libcrypto",
+            "via": "soname"
+          },
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+            "path": "lib/libssl.so",
+            "path_type": "softlink",
+            "product": "libssl",
+            "via": "path"
+          },
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+            "path": "lib/libssl.so.3",
+            "path_type": "hardlink",
+            "product": "libssl",
+            "via": "soname"
+          },
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+            "path": "bin/openssl",
+            "path_type": "hardlink",
+            "product": "openssl",
+            "via": "path"
+          }
+        ],
+        "name": "OpenSSL_jll",
+        "source_tree": "f5bf4d2814e9eafbc84496b9293bffa4ae047c0e"
+      },
+      "5c75c0c5-d41e-523d-9fce-fb93fc296351": {
+        "declared": [
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+            "path": "bin/openssl",
+            "path_type": "hardlink",
+            "product": "openssl",
+            "via": "path"
+          }
+        ],
+        "name": "OpenSSL_CLI_jll",
+        "source_tree": "54b167120c683529b290c7906e0c9172451d5273"
+      },
+      "76ed43ae-9a5d-5a62-8c75-30186b810ce8": {
+        "declared": [
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "d1688f91c013f9be0ad46492d4ec976ccc1dff5705a0b42be957abb73bf853bf",
+            "path": "lib/libsqlite3.so",
+            "path_type": "softlink",
+            "product": "libsqlite",
+            "via": "path"
+          },
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "d1688f91c013f9be0ad46492d4ec976ccc1dff5705a0b42be957abb73bf853bf",
+            "path": "lib/libsqlite3.so.0",
+            "path_type": "softlink",
+            "product": "libsqlite",
+            "via": "soname"
+          }
+        ],
+        "name": "SQLite_jll",
+        "source_tree": "42cebc2a9cbdeeae88faa4effdbe8c99b55f0163"
+      },
+      "89763e89-9b03-5906-acba-b20f662cd828": {
+        "declared": [
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "ddda0d7ee67e71e904a452010c73e32da416806f5cb9145fb62c322f97e717fb",
+            "path": "lib/libtiff.so",
+            "path_type": "softlink",
+            "product": "libtiff",
+            "via": "path"
+          },
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "ddda0d7ee67e71e904a452010c73e32da416806f5cb9145fb62c322f97e717fb",
+            "path": "lib/libtiff.so.6",
+            "path_type": "softlink",
+            "product": "libtiff",
+            "via": "soname"
+          }
+        ],
+        "name": "Libtiff_jll",
+        "source_tree": "aebd334d06cee9f24cea70bd19a39749daf73881"
+      },
+      "dc592094-f866-5418-b15b-f7542ad3543c": {
+        "declared": [
+          {
+            "ambiguous": false,
+            "executable": null,
+            "link_target": null,
+            "owner": "d1688f91c013f9be0ad46492d4ec976ccc1dff5705a0b42be957abb73bf853bf",
+            "path": "lib/libsqlite3.so",
+            "path_type": "softlink",
+            "product": "libsqlcipher",
+            "via": "path"
+          }
+        ],
+        "name": "SQLCipher_jll",
+        "source_tree": "468e9ef1d63ace264b3c16c76beacca85b721eee"
+      }
+    },
+    "unchecked": {
+      "134dfe2c2086404fe983231c66d611f7aefd634adff3e31f5208fff12cd7c158": "Unsupported archive format",
+      "2ec01b1fbd21f9ec4a0a723a7dbe0c43db2f7dde88eb95586d63ea7f4e40193f": "Unsupported archive format",
+      "a903d01b286b791b990e4580da1bd8f06250b7d8570bcf770abac9aa34949d64": "Unsupported archive format",
+      "b0b57a2e7df453f9c35cf0c241e233a78e8fd1de46ad10e084a0a22fe2bd69a3": "Unsupported archive format"
+    }
+  },
+  "prior_matches": 2,
+  "products": 4947,
+  "selection_sha256": "114294b0529cc2e3ec513c204ac0c9a08be25710608c92c5de427b06093fc92a",
+  "sha256": {
+    "declarations.json": "6e6fa8463d846e73178af1c6a0197b5be0cac152ab4b75e4fc1a2db458a0405c",
+    "evidence.json": "c39957802116e61532544dcdb17b90d79cf21513fe37b33104f1777e42005755",
+    "grant.json": "7d32f314a8f53ae7c14e21b8503dedabcf1f7fac39bbebf3ffebe2f97e3431d5"
+  }
+}

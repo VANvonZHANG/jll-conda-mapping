@@ -1,0 +1,149 @@
+{
+  "blocked": {
+    "code-aster-17.3.16-py310* *_cpython_nompi_h76c0163_100.conda": [
+      "c721b66a884870131806589b03bbf5855307ab7cc7fedd4e167c8a1b2d514ec0",
+      100994009,
+      1763842529056
+    ],
+    "code-aster-17.3.16-py311* *_cpython_nompi_h6d37318_100.conda": [
+      "a2a215d391a6515c3deae0dfbf71e1799b206611f96ca7771d08b16927d9c2fc",
+      102239564,
+      1763842528920
+    ],
+    "code-aster-17.3.16-py312* *_cpython_nompi_h93f7613_100.conda": [
+      "76af00480777d7be054531906b72c0d01df1951465d3a0650d6ae817ea81525f",
+      101953791,
+      1763842531146
+    ],
+    "groundingdino-py-cuda-0.4.1-cuda129_py310* *_cpython_h93df00f_0.conda": [
+      "59ccf481fdd14b878674454ff4cb8008c455dee00d154293328cf9156ce16d2a",
+      246512,
+      1787261043581
+    ],
+    "groundingdino-py-cuda-0.4.1-cuda129_py311* *_cpython_h2e06558_0.conda": [
+      "272ed39c86189c82be4c5339561047b80de84030bf65ba03baf4088fa3074a17",
+      248028,
+      1787261043581
+    ],
+    "groundingdino-py-cuda-0.4.1-cuda129_py312* *_cpython_h69cc2ad_0.conda": [
+      "93a87549c687c07db60c7cba29e0fb1223efd0703daeab0ec99a7f308dd95452",
+      249105,
+      1787261043581
+    ],
+    "groundingdino-py-cuda-0.4.1-cuda129_py313* *_cp313_hb03d067_0.conda": [
+      "991777634c82a553d7b816a5ecff1d208253b113e07b297030737c3a2d339637",
+      248766,
+      1787261043581
+    ]
+  },
+  "counts": {
+    "eligible": 735444,
+    "excluded": 7,
+    "historical": 735451,
+    "remaining": 735443,
+    "selected": 8
+  },
+  "dual_locks": {},
+  "limit": 8,
+  "providers": [
+    "bzip2",
+    "cairo",
+    "fontconfig",
+    "freetype",
+    "fribidi",
+    "glib-tools",
+    "graphite2",
+    "libaec",
+    "libdeflate",
+    "libdrm",
+    "libegl",
+    "libegl-devel",
+    "libexpat",
+    "libffi",
+    "libfreetype6",
+    "libgl",
+    "libgl-devel",
+    "libglib",
+    "libglvnd",
+    "libglx",
+    "libglx-devel",
+    "libharfbuzz",
+    "libhwloc",
+    "libiconv",
+    "libjpeg-turbo",
+    "liblzma",
+    "libpango",
+    "libpciaccess",
+    "libpng",
+    "libsqlite",
+    "libtiff",
+    "libuuid",
+    "libwebp-base",
+    "libxcb",
+    "libxml2",
+    "openssl",
+    "pixman",
+    "xorg-libx11",
+    "xorg-libxau",
+    "xorg-libxdmcp",
+    "xorg-libxext",
+    "xorg-libxfixes",
+    "zstd"
+  ],
+  "reasons": {
+    "graphite2-1.3.13-h59595ed_1002.conda": "uncovered",
+    "graphite2-1.3.9-0.tar.bz2": "uncovered",
+    "libdeflate-1.7-h36c2ea0_0.tar.bz2": "uncovered",
+    "libglib-2.72.1-h2d90d5f_0.tar.bz2": "uncovered",
+    "libsqlite-3.53.0-h0c1763c_0.conda": "uncovered",
+    "libtiff-4.7.1-h8261f1e_0.conda": "uncovered",
+    "libxcb-1.13-0.tar.bz2": "uncovered",
+    "openssl-3.4.8-h781a0a9_0.conda": "uncovered"
+  },
+  "records": {
+    "graphite2-1.3.13-h59595ed_1002.conda": [
+      "16be0b4b783501dbadb8abc1fce16202586840a295f992b07667796d55c313f3",
+      96561,
+      1711480965165
+    ],
+    "graphite2-1.3.9-0.tar.bz2": [
+      "134dfe2c2086404fe983231c66d611f7aefd634adff3e31f5208fff12cd7c158",
+      120285,
+      null
+    ],
+    "libdeflate-1.7-h36c2ea0_0.tar.bz2": [
+      "b0b57a2e7df453f9c35cf0c241e233a78e8fd1de46ad10e084a0a22fe2bd69a3",
+      62320,
+      1605175474890
+    ],
+    "libglib-2.72.1-h2d90d5f_0.tar.bz2": [
+      "2ec01b1fbd21f9ec4a0a723a7dbe0c43db2f7dde88eb95586d63ea7f4e40193f",
+      3243396,
+      1657548239702
+    ],
+    "libsqlite-3.53.0-h0c1763c_0.conda": [
+      "d1688f91c013f9be0ad46492d4ec976ccc1dff5705a0b42be957abb73bf853bf",
+      954044,
+      1775753743691
+    ],
+    "libtiff-4.7.1-h8261f1e_0.conda": [
+      "ddda0d7ee67e71e904a452010c73e32da416806f5cb9145fb62c322f97e717fb",
+      437211,
+      1758278398952
+    ],
+    "libxcb-1.13-0.tar.bz2": [
+      "a903d01b286b791b990e4580da1bd8f06250b7d8570bcf770abac9aa34949d64",
+      553838,
+      null
+    ],
+    "openssl-3.4.8-h781a0a9_0.conda": [
+      "0345beb0207a5adca624c669ff0285dfb45890f830946eabd199eb61bad4bd4d",
+      2970292,
+      1791098205120
+    ]
+  },
+  "requested": [],
+  "withdrawn": {
+    "abinit-8.10.2-h279e56a_1.tar.bz2": "removed"
+  }
+}

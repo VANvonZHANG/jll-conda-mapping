@@ -1,0 +1,14 @@
+{
+  "cost": {
+    "body_bytes": 51210,
+    "requests": 12,
+    "storage_bytes": 12337
+  },
+  "hits": 0,
+  "queued": 0,
+  "reader_version": 1,
+  "resumed": 0,
+  "retries": 0,
+  "selection_sha256": "d89873890c5fc6ac074ac264794cf20d4a17b61e2d1d7399a755a91fd26b7127",
+  "stopped": null
+}
