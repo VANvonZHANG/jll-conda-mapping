@@ -44,3 +44,10 @@ class ManifestBatch(unittest.TestCase):
         for bad in ({"paths": {"../escape": "hardlink"}}, {"reason": "Unsupported archive format"}):
             with self.assertRaises(ValueError):
                 counts(one, {sha: bad})
+
+    def test_work_cannot_overlap_publication(self):
+        from mapping.manifest_batch import separate_work
+        for work in (self.root, self.root / "private", self.root.parent):
+            with self.assertRaises(ValueError):
+                separate_work(work, self.root)
+        separate_work(self.root.parent / "work", self.root)

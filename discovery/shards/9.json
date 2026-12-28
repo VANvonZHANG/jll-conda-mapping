@@ -1,0 +1,3 @@
+{
+"9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b":{"listing":{"reason":"Unsupported archive format"},"pin":{"build":"0","channel":"conda-forge","name":"micromamba","sha256":"9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b","size":7317886,"subdir":"linux-64","url":"https://conda.anaconda.org/conda-forge/linux-64/micromamba-2.10.0-0.tar.bz2","version":"2.10.0"}}
+}

@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "empty": 0,
+    "failed": 0,
+    "listings": 16,
+    "queued": 0,
+    "unsupported": 16
+  },
+  "format": 1,
+  "reader_version": 1,
+  "selection_sha256": "a0c96996b2deb11a50e14d67927bc13c31d86da4b82cd58e998515255ece5871",
+  "shards": {
+    "shards/0.json": "aaea62c55228936f4d2c90aa5d4df22e0228b811fab5be14396fd2fb204d5670",
+    "shards/2.json": "de6d42553441b99991508d44b966251e7322454d6a92355acfa4227cb52e2cf8",
+    "shards/9.json": "9572ab3244c11f61bc268075099fc5b42f43ff6c63e6c3402abb05ef73a2fef6",
+    "shards/a.json": "d2b8cfe16272937c64b8960a7a65a801561202a8ef577783f8b76a3c62281117"
+  }
+}

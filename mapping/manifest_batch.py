@@ -64,6 +64,14 @@ def replay(root, selection, builds):
     return chosen, rows
 
 
+def separate_work(work, *snapshots):
+    location = work.resolve()
+    for root in snapshots:
+        other = root.resolve()
+        if location.is_relative_to(other) or other.is_relative_to(location):
+            raise ValueError("Choose a separate work directory outside snapshots")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -77,6 +85,8 @@ def main():
         parser.error("Collection needs --work and --collect together. Only collection accepts --page.")
     if not 0 <= args.requests <= LIMITS["requests"]:
         parser.error("Request allowance outside the pilot budget")
+    if args.collect:
+        separate_work(args.work, args.collect, ROOT, Path("census"), Path("discovery"), Path("history"))
     selection, builds = load_selection()
     if args.collect:
         chosen = choose(builds, args.page)
