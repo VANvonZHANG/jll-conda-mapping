@@ -1,0 +1,182 @@
+{
+  "age_cutoff_ms": 1758599889732,
+  "cold": {
+    "observed": {
+      "body_bytes": 410429,
+      "checked": 16,
+      "elapsed_ms": 18324,
+      "failed": 0,
+      "hits": 0,
+      "peak_rss_kib": 323720,
+      "queued": 0,
+      "requests": 52,
+      "storage_bytes": 131542,
+      "unsupported": 16
+    },
+    "projection": {
+      "body_bytes": {
+        "estimate": 2131404080,
+        "high": 3091297195,
+        "low": 1171510965
+      },
+      "represented": 77919,
+      "requests": {
+        "estimate": 246326,
+        "high": 257627,
+        "low": 235024
+      },
+      "storage_bytes": {
+        "estimate": 903594834,
+        "high": 1218533635,
+        "low": 588656033
+      },
+      "unrepresented": 0
+    }
+  },
+  "concurrency": 1,
+  "legacy": 30944,
+  "limits": {
+    "body_bytes": 16777216,
+    "requests": 180,
+    "seconds": 180,
+    "storage_bytes": 33554432
+  },
+  "population": 108863,
+  "sample": {
+    "00001f1792849a4e2bad916f880e04735eacd923bc3eb96415646bc785985169": "conda/newer/small/multiple",
+    "00003b870ebdc940877fb9c763b01499777ad52ac305295b0e4fddedbd6fa8d1": "conda/newer/small/multiple",
+    "00017a0ad2f432fd6ada07c0227a5c1254ecd75f65581ace5a0fcb458dbfd76a": "conda/older/small/multiple",
+    "00021d9a4426da3f26446c0ef563f0446ddfe52826c8a01f8bc581f93548de5d": "tar.bz2/older/small/multiple",
+    "0002b2f74422fdf8a306b374e19bdec5611b1af5a418ec029cfcc562fa296a83": "conda/newer/large/multiple",
+    "00045119bade585ae7d716cb031d45ba9644108a9f7df0ca1ddee05b5aa50cd4": "tar.bz2/older/small/multiple",
+    "0004edccefabb7eed7e991ca72fc6c1102ba14802769e10873e37ac8f5dbded2": "conda/newer/large/multiple",
+    "0005e54cd7227a244b6cf08ae553b97ade72aafa32fb9ae6d1dfe43253bb0149": "conda/older/small/multiple",
+    "000e55fbb9a342de002dc4c1405a96be529bf3ad6831a0339226860bbcbe86e0": "conda/newer/large/single",
+    "0010114f911fbca146107463733770c5ecb4f67e11853408e4bb662ff0c22470": "conda/older/large/multiple",
+    "00135e7c42d501a54dfbdedee2b632de2ca445a7967a9b909f1ca204ee028224": "tar.bz2/unknown/small/multiple",
+    "0017165f8a0a0c4b5053414222fccac3c6f0a16c3a3ecd29baf9c2865327c754": "tar.bz2/older/large/multiple",
+    "001a00275b49601ad705b9570960d7fd5417cb2163dd8c3e21072ea80580920d": "conda/older/large/multiple",
+    "001e83f773bf4fd18711749251ca3eafe346ecd38924cf5451cb91436688115e": "conda/newer/large/single",
+    "001f2ce53dd98b0e20fb508499b54ec3fdf4c5afbfb640667cc9d63ead48630d": "tar.bz2/older/large/multiple",
+    "00678b34a57df53fa31585ff1579f42a6dfc8b1b059fd1b386c6e89573959a9f": "conda/older/small/single",
+    "008230a53ff15cf61966476b44f7ba2c779826825b9ca639a0a2b44d8f7aa6cb": "conda/older/small/single",
+    "008d610d6ec1d021ad678024afd5dcf534ff84d9c1e9d2877ff36d112c89896f": "conda/newer/small/single",
+    "00a362a84a7f093d2a92ec0e469e75701f8b0b137d4d1ca105a027fe7f02f897": "tar.bz2/older/large/single",
+    "00a87bc7ace8a48a945a825e21ed7173fbdbe3e678e5af2a161c663fdb95f87e": "tar.bz2/unknown/large/multiple",
+    "00c07d7b50c72e72c99d1b27a0c409766def4a3b10723c7e2b5f14d4880f6276": "tar.bz2/older/small/single",
+    "00e79e27e4bef7f856cb764934cb9f1aa51834a951d4542127ecd6349bb7bfa8": "conda/newer/small/single",
+    "01233c9dc409bd6285c03598409d6f9b86aaad88005088b2d72de54ed06d44f1": "conda/older/large/single",
+    "01769a47b7456c3a1bf9991d612bdf636e90e4615bbf613d0a78ea3e8d66ae0c": "tar.bz2/unknown/large/multiple",
+    "01d773a14124929abd6c26169d900ce439f9df8a9e37d3ea197c7f71f61e7906": "conda/older/large/single",
+    "02e22d85554c678560872f658cac03027252d028e49c8a0672c209d5d6ccafed": "tar.bz2/older/small/single",
+    "0570d87ec008d458133f3bc4e3099f4a72fb27cef3587d5af8a2bb232805a448": "tar.bz2/unknown/small/single",
+    "0a23c77a2d677fce77af0e5307c21e133f0989f6cbc5a8dcb1e2b881b29db071": "tar.bz2/older/large/single",
+    "0aaba43c15042599af89c8658af8d0fd54688b9d51d93fd909df3d60b7fc1278": "tar.bz2/unknown/large/single",
+    "2435143c4c667b450bf14223e9d64add2cb0d1da4380a0415ef7cf34e09f2d27": "tar.bz2/unknown/large/single",
+    "9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b": "tar.bz2/newer/large/multiple",
+    "ac4e93e4e20c41525042e7c789efc6a3a615a954dfed52afebe83ddafe4199ad": "tar.bz2/newer/large/multiple"
+  },
+  "strata": {
+    "conda/newer/large/multiple": {
+      "population": 21464,
+      "sampled": 2
+    },
+    "conda/newer/large/single": {
+      "population": 1265,
+      "sampled": 2
+    },
+    "conda/newer/small/multiple": {
+      "population": 27905,
+      "sampled": 2
+    },
+    "conda/newer/small/single": {
+      "population": 1143,
+      "sampled": 2
+    },
+    "conda/older/large/multiple": {
+      "population": 6990,
+      "sampled": 2
+    },
+    "conda/older/large/single": {
+      "population": 176,
+      "sampled": 2
+    },
+    "conda/older/small/multiple": {
+      "population": 18594,
+      "sampled": 2
+    },
+    "conda/older/small/single": {
+      "population": 382,
+      "sampled": 2
+    },
+    "tar.bz2/newer/large/multiple": {
+      "population": 2,
+      "sampled": 2
+    },
+    "tar.bz2/older/large/multiple": {
+      "population": 5485,
+      "sampled": 2
+    },
+    "tar.bz2/older/large/single": {
+      "population": 140,
+      "sampled": 2
+    },
+    "tar.bz2/older/small/multiple": {
+      "population": 19618,
+      "sampled": 2
+    },
+    "tar.bz2/older/small/single": {
+      "population": 393,
+      "sampled": 2
+    },
+    "tar.bz2/unknown/large/multiple": {
+      "population": 550,
+      "sampled": 2
+    },
+    "tar.bz2/unknown/large/single": {
+      "population": 13,
+      "sampled": 2
+    },
+    "tar.bz2/unknown/small/multiple": {
+      "population": 4672,
+      "sampled": 1
+    },
+    "tar.bz2/unknown/small/single": {
+      "population": 71,
+      "sampled": 1
+    }
+  },
+  "warm": {
+    "observed": {
+      "body_bytes": 0,
+      "checked": 16,
+      "elapsed_ms": 361,
+      "failed": 0,
+      "hits": 16,
+      "peak_rss_kib": 323720,
+      "queued": 0,
+      "requests": 0,
+      "storage_bytes": 0,
+      "unsupported": 16
+    },
+    "projection": {
+      "body_bytes": {
+        "estimate": 0,
+        "high": 0,
+        "low": 0
+      },
+      "represented": 77919,
+      "requests": {
+        "estimate": 0,
+        "high": 0,
+        "low": 0
+      },
+      "storage_bytes": {
+        "estimate": 0,
+        "high": 0,
+        "low": 0
+      },
+      "unrepresented": 0
+    }
+  }
+}

@@ -6,7 +6,7 @@ import struct
 import tarfile
 import zipfile
 from compression import zstd
-from http.client import HTTPException
+from http.client import HTTPException, HTTPResponse, IncompleteRead
 from typing import NamedTuple
 from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -30,12 +30,37 @@ class _NoRedirect(HTTPRedirectHandler):
 
 
 class _Ranges:
-    def __init__(self, build, opener):
+    def __init__(self, build, opener, meter):
         self.url = build["url"]
         self.size = build["size"]
         self.open = opener or build_opener(_NoRedirect()).open
+        self.meter = meter
         self.requests = self.body_bytes = 0
         self.validators = None
+
+    def _body(self, response, limit):
+        incremental = self.meter and isinstance(response, HTTPResponse)
+        data = bytearray()
+        while len(data) < limit:
+            if self.meter:
+                self.meter.remaining()
+            try:
+                chunk = response.read1(limit - len(data)) if incremental else response.read(limit)
+            except IncompleteRead as error:
+                self._received(len(error.partial))
+                raise
+            self._received(len(chunk))
+            if not incremental:
+                return chunk
+            if not chunk:
+                break
+            data.extend(chunk)
+        return bytes(data)
+
+    def _received(self, size):
+        self.body_bytes += size
+        if self.meter:
+            self.meter.received(size)
 
     def read(self, start, stop):
         if not 0 <= start < stop <= self.size or stop - start == self.size:
@@ -48,10 +73,11 @@ class _Ranges:
                 headers["If-Match"] = etag
             elif modified:
                 headers["If-Unmodified-Since"] = modified
+        length = stop - start
+        timeout = self.meter.before_request(length + 1) if self.meter else 30
         self.requests += 1
-        with self.open(Request(self.url, headers=headers), timeout=30) as response:
+        with self.open(Request(self.url, headers=headers), timeout=timeout) as response:
             fields = response.headers
-            length = stop - start
             if (response.status != 206 or fields.get("Content-Range") != f"bytes {interval}/{self.size}"
                     or fields.get("Content-Encoding", "identity").lower() != "identity"
                     or fields.get("Content-Length", str(length)) != str(length)):
@@ -60,8 +86,7 @@ class _Ranges:
             if self.validators and self.validators != validators:
                 raise ValueError("Archive validator changed")
             self.validators = validators
-            data = response.read(length + 1)
-            self.body_bytes += len(data)
+            data = self._body(response, length + 1)
             if len(data) != length:
                 raise ValueError("Unexpected HTTP range length")
             return data
@@ -191,8 +216,8 @@ def _paths(data):
     return paths
 
 
-def inspect_build(build, *, opener=None):
-    source = _Ranges(build, opener)
+def inspect_build(build, *, opener=None, meter=None):
+    source = _Ranges(build, opener, meter)
     try:
         paths = _paths(_info(source))
     except HTTPError as error:
