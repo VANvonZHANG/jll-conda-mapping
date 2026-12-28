@@ -41,3 +41,15 @@ pixi run --locked julia-metadata 9e887184f306b28dbfcff88cefbb0ec80f1aa9e0
 The reader checks the exact Git tree in JuliaBinaryWrappers. It retrieves individual files from the release tag and checks their sizes and Git blob IDs against that tree. If a tagged file returns HTTP 404, it requests that individual blob by its pinned ID. It checks the package identity in Project.toml, selects the artifact in Artifacts.toml and reads JLL.toml or the applicable wrapper. It never runs a wrapper. For a release size it requests headers only.
 
 The result includes the pinned JLL and the file IDs read. Unresolved selectors such as MPI remain in `jll.unresolved`. If the tree, tag or file identity cannot be established, the command returns a reason and exits with status 1. There is no source archive fallback. An optional `GITHUB_TOKEN` applies only to GitHub API requests.
+
+## Compare declared and verified paths offline
+
+Supply a JSON object keyed by the archive SHA-256. Each value has either a `paths` object with manifest path types or a `reason` string for an unchecked build. This example queries HarfBuzz in Wflow.jl.
+
+```sh
+pixi run --locked discovery 3373195b17beba7ccc1c82f00db9859e82f74c6b declarations.json --environment Deltares/Wflow.jl default
+```
+
+The [discovery report](../schema/discovery-v1.json) keeps each possible owner and flags overlaps. A library can match both its path and SONAME. Link targets and execute permissions stay null. The environment option restricts the search to locked builds, flags missing declarations and compares against the separate verified project inventory. Omit it to query all supplied declarations with unknown verified coverage.
+
+An empty result cannot rule out a provider in an unchecked build. The comparison leaves binary checks, runtime evidence, approval and the published v1 views untouched.
