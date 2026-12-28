@@ -1,0 +1,42 @@
+{
+  "ComPWA/report": {
+    "commit": "dbc13139acd27f3ef3f45cf275314bb8d27014ad",
+    "files": {
+      "docs/019/Manifest.toml": "38ffa9619ed651a3814fa50a685611a90547a67b",
+      "docs/019/Project.toml": "e369a86371cbd728f10bceb7a912fc6e3b09f99c",
+      "pixi.lock": "dac59ba3a59c7e095461f58e0b3646128ef55293"
+    }
+  },
+  "Deltares/Ribasim": {
+    "commit": "10908cd3d53f2373ee00ab58b6b7ea548ba5820a",
+    "files": {
+      "Manifest.toml": "e3dc3222d8993f87e98443a7d471d13377d67128",
+      "Project.toml": "af62c72482eda070c67a40fb9070dde94ab271af",
+      "pixi.lock": "88dba1b6db6a0ac1ad4fb9c0e4b1e2b3291e7bfb"
+    }
+  },
+  "Deltares/Wflow.jl": {
+    "commit": "556d70a190715cfc7acd91ea2fba04fdc57617a1",
+    "files": {
+      "Manifest.toml": "21ca058f5d57799490e5e30ed40b2bb1129cff22",
+      "Project.toml": "0c8c6d13484269731189a5f6dd50a3fc06285743",
+      "pixi.lock": "b1ac7edfe2a344b5c7c7e6cd85c43fe76a400f50"
+    }
+  },
+  "RUB-EP1/amplitude-serialization": {
+    "commit": "59676369a5e7d8913261172d713734f09ac8a20a",
+    "files": {
+      "docs/julia/Manifest.toml": "e979c0488885f44b08e7f4b54f81edbb5708f422",
+      "docs/julia/Project.toml": "d9ffe738b6afe63c232930e75d6787f65d4e09bd",
+      "pixi.lock": "bbeb80cd6b3e5ec6bfc87beb1068485ee64be024"
+    }
+  },
+  "gabrielantao/WaveFE": {
+    "commit": "8c51bd3a472dfa834cc9d5bb584b825105ac2b6a",
+    "files": {
+      "pixi.lock": "0cbab531c94908fb3dac1632f9fbf1633321b7a9",
+      "simulator/Manifest.toml": "4949d98e066ac0d542b3612189083b157f78ef13",
+      "simulator/Project.toml": "e34202f5bb1258ea5880b12dcecfa62245d775a7"
+    }
+  }
+}
