@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import tempfile
+import time
 from pathlib import Path
 from typing import NamedTuple
 
@@ -40,7 +41,7 @@ def _read(path, identity):
         return None
 
 
-def lookup(build, cache: Path | None, *, inspect=inspect_build) -> Reading:
+def lookup(build, cache: Path | None, *, inspect=inspect_build, meter=None) -> Reading:
     if cache is None or not build["url"].endswith(".conda"):
         return Reading(inspect(build), False)
 
@@ -50,13 +51,24 @@ def lookup(build, cache: Path | None, *, inspect=inspect_build) -> Reading:
     target = directory / "listing.json"
     fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
     try:
-        fcntl.flock(fd, fcntl.LOCK_EX)
+        if meter is None:
+            fcntl.flock(fd, fcntl.LOCK_EX)
+        else:
+            while True:
+                meter.remaining()
+                try:
+                    fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    break
+                except BlockingIOError:
+                    time.sleep(min(0.05, meter.remaining()))
         prior = _read(target, identity)
         if prior is not None:
             return Reading(prior, True)
         result = inspect(build)
         if isinstance(result, Listing):
             data = _record(identity, result.paths)
+            if meter:
+                meter.before_write(len(data))
             with tempfile.TemporaryDirectory(dir=directory) as scratch:
                 temporary = Path(scratch) / target.name
                 with temporary.open("wb") as stream:
@@ -64,6 +76,8 @@ def lookup(build, cache: Path | None, *, inspect=inspect_build) -> Reading:
                     stream.flush()
                     os.fsync(stream.fileno())
                 os.replace(temporary, target)
+                if meter:
+                    meter.stored(len(data))
                 os.fsync(fd)
         return Reading(result, False)
     finally:
