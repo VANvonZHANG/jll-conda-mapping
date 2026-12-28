@@ -47,17 +47,21 @@ def _archive(name, source):
         return {"url": url, "sha256": digest, "bytes": _archive_size(url)}
 
 
+def checked_declaration(jll, validator):
+    source = jll.pop("download", None)
+    check_source(jll["uuid"], jll)
+    validator.validate(jll)
+    if "unresolved" not in jll and (archive := _archive(jll["name"], source)):
+        jll["archive"] = archive
+    return jll
+
+
 def declarations(packages, fetch):
     validator = jll_validator()
 
     def inspect(entry):
         jll = read_tree(entry["uuid"], entry, fetch, include_download=True)
-        source = jll.pop("download", None)
-        check_source(entry["uuid"], jll)
-        validator.validate(jll)
-        if "unresolved" not in jll and (archive := _archive(entry["name"], source)):
-            jll["archive"] = archive
-        return entry["source_tree"], jll
+        return entry["source_tree"], checked_declaration(jll, validator)
 
     with ThreadPoolExecutor(max_workers=8) as pool:
         return dict(pool.map(inspect, packages.values()))
