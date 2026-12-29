@@ -10,6 +10,8 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 从[名称表](mappings/v1/conda-forge.json)、[精确索引](mappings/v1/index.json)和[覆盖报告](mappings/v1/coverage.json)开始。[查询指南](docs/queries.md)介绍如何在同一个提交上按 JLL、构建或产品查询。
 
+[离线调查](docs/survey.md)在 642 个有同名 Conda 包的 JLL 中找到了 [516 个有路径线索的 JLL](survey/conda-forge.json)。其中 427 个由单个构建声明全部路径，13 个需合看多个包，76 个只命中部分路径。运行 `pixi run --locked survey --jll HarfBuzz_jll` 可查[逐项结果](survey/results.json)。路径命中不能证明兼容，也不授予复用批准。
+
 [在线刷新](docs/refresh.md)会检查 General 中每个 JLL 最新的稳定版，并在[抽样包](docs/channel.md)范围内查找新构建。覆盖报告按当前版本统计，历史样例另计。大多数渠道构建和历史 JLL 版本尚未扫描。[人工规则](docs/rules.md)保留自动匹配结果和修改依据。[维护工作流](.github/workflows/refresh.yml)每日检查一次，每周复查新构建的 Conda 文件清单。有变化且校验通过时才提交。
 
 [兼容性证据](docs/evidence.md)按确切版本、构建和产品组合查询。运行证据还要匹配 Julia 构建、环境、调用方和工作负载。检查通过不代表获得复用批准。可离线重放 [Zstd 与 Libiconv 的接口和依赖对照](docs/qualification.md)。
@@ -47,6 +49,7 @@ pixi run --locked conda-census
 pixi run --locked manifest-batch --replay priority
 pixi run --locked campaign
 pixi run --locked coverage
+pixi run --locked survey
 pixi run --locked exact
 pixi run --locked trial
 pixi run --locked trial --recorded

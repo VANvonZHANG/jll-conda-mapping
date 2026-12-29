@@ -1,0 +1,42 @@
+{
+  "approval": "unchecked",
+  "binary": "unchecked",
+  "body_bytes": 171421596,
+  "candidates": 516,
+  "channel": "conda-forge",
+  "evidence": "declared_paths",
+  "format": 1,
+  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "index_sha256": "ddc50b5a8dcc8ffb082535f27e05774fe9be9e8d2937001516ca57b9af1e275d",
+  "inputs": {
+    "listings.json": "1dc220689a9535954295e0426f63e6e421e069a7e2413d6c96fa00c75b547b35",
+    "targets.json": "e6aa486669bc04ffed7ce16a43de6fae3e5b1bba97015a4b2888510c4bc66e33"
+  },
+  "jlls": 642,
+  "listings": {
+    "alternate": 1155,
+    "same": 2013
+  },
+  "outcomes": {
+    "alternate": {
+      "partial": 19,
+      "single": 45,
+      "split": 13
+    },
+    "same": {
+      "partial": 57,
+      "single": 382
+    },
+    "unmatched": {
+      "legacy_only": 46,
+      "no_artifact": 3,
+      "no_hit": 65,
+      "no_products": 12
+    }
+  },
+  "packages": 1129,
+  "range_reads": 3065,
+  "requests": 10681,
+  "runtime": "unchecked",
+  "subdir": "linux-64"
+}

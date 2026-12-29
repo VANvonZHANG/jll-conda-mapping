@@ -1,0 +1,1607 @@
+{
+  "ADIOS2_jll": [
+    "libadios2"
+  ],
+  "AMReX_jll": [
+    "amrex"
+  ],
+  "ATK_jll": [
+    "atk-1.0"
+  ],
+  "Antic_jll": [
+    "antic"
+  ],
+  "Aria2_jll": [
+    "aria2"
+  ],
+  "Arpack_jll": [
+    "arpack"
+  ],
+  "AsmJit_jll": [
+    "asmjit"
+  ],
+  "Atomsk_jll": [
+    "atomsk"
+  ],
+  "Attr_jll": [
+    "libattr"
+  ],
+  "Binaryen_jll": [
+    "binaryen"
+  ],
+  "Bison_jll": [
+    "bison"
+  ],
+  "Bloaty_jll": [
+    "bloaty"
+  ],
+  "Blosc_jll": [
+    "blosc"
+  ],
+  "Btop_jll": [
+    "btop"
+  ],
+  "Bun_jll": [
+    "bun"
+  ],
+  "Bzip2_jll": [
+    "bzip2"
+  ],
+  "CALCEPH_jll": [
+    "calceph"
+  ],
+  "CFITSIO_jll": [
+    "cfitsio"
+  ],
+  "CGNS_jll": [
+    "cgns"
+  ],
+  "CMake_jll": [
+    "cmake"
+  ],
+  "COSTA_jll": [
+    "costa"
+  ],
+  "CSPICE_jll": [
+    "cspice"
+  ],
+  "CUDA_jll": [
+    "cuda-cudart-dev",
+    "cuda-cudart-static",
+    "cuda-cupti-dev",
+    "cuda-nvdisasm",
+    "cuda-sanitizer-api",
+    "cudatoolkit",
+    "libcublas-dev",
+    "libcufft-dev",
+    "libcurand",
+    "libcurand-dev",
+    "libcusolver-dev",
+    "libcusparse-dev",
+    "libnpp-dev"
+  ],
+  "CUDNN_jll": [
+    "libcudnn",
+    "libcudnn-dev",
+    "libcudnn-jit"
+  ],
+  "CURL_jll": [
+    "curl"
+  ],
+  "CUTENSOR_jll": [
+    "cutensor"
+  ],
+  "Cairo_jll": [
+    "cairo"
+  ],
+  "Cairomm_jll": [
+    "cairomm-1.16"
+  ],
+  "Capstone_jll": [
+    "cstool",
+    "libcapstone"
+  ],
+  "CasADi_jll": [
+    "casadi"
+  ],
+  "Ccache_jll": [
+    "ccache"
+  ],
+  "Chafa_jll": [
+    "chafa"
+  ],
+  "Check_jll": [
+    "check"
+  ],
+  "Chemfiles_jll": [
+    "chemfiles-lib"
+  ],
+  "Clang_jll": [
+    "libclang",
+    "libclang-cpp"
+  ],
+  "Cling_jll": [
+    "cling"
+  ],
+  "Clingcon_jll": [
+    "clingcon"
+  ],
+  "Clingo_jll": [
+    "clingo"
+  ],
+  "Conduit_jll": [
+    "conduit"
+  ],
+  "CryptoMiniSat_jll": [
+    "cryptominisat"
+  ],
+  "DSSP_jll": [
+    "dssp"
+  ],
+  "Dbus_jll": [
+    "dbus"
+  ],
+  "Deno_jll": [
+    "deno"
+  ],
+  "Dex_jll": [
+    "dex"
+  ],
+  "Doxygen_jll": [
+    "doxygen"
+  ],
+  "DuckDB_jll": [
+    "duckdb-cli",
+    "libduckdb"
+  ],
+  "Dust_jll": [
+    "dust"
+  ],
+  "ELFIO_jll": [
+    "elfio"
+  ],
+  "Electron_jll": [
+    "electron"
+  ],
+  "Elfutils_jll": [
+    "elfutils"
+  ],
+  "Entwine_jll": [
+    "entwine"
+  ],
+  "Exiv2_jll": [
+    "exiv2"
+  ],
+  "Expat_jll": [
+    "expat"
+  ],
+  "FFMPEG_jll": [
+    "ffmpeg"
+  ],
+  "FFTW_jll": [
+    "fftw"
+  ],
+  "FLANN_jll": [
+    "flann"
+  ],
+  "FLTK_jll": [
+    "fltk"
+  ],
+  "Faiss_jll": [
+    "libfaiss"
+  ],
+  "FastJet_jll": [
+    "fastjet-contrib-split",
+    "fastjet-cxx",
+    "siscone"
+  ],
+  "Fmt_jll": [
+    "fmt"
+  ],
+  "Fontconfig_jll": [
+    "fontconfig"
+  ],
+  "FriBidi_jll": [
+    "fribidi"
+  ],
+  "GAP_jll": [
+    "gap-core"
+  ],
+  "GDAL_jll": [
+    "libgdal-core"
+  ],
+  "GDB_jll": [
+    "gdb"
+  ],
+  "GEOS_jll": [
+    "geos"
+  ],
+  "GIAC_jll": [
+    "giac"
+  ],
+  "GLFW_jll": [
+    "glfw"
+  ],
+  "GMP_jll": [
+    "gmp"
+  ],
+  "GMT_jll": [
+    "gmt"
+  ],
+  "GSL_jll": [
+    "gsl"
+  ],
+  "GStreamer_jll": [
+    "gstreamer"
+  ],
+  "GTK3_jll": [
+    "gtk3"
+  ],
+  "GTK4_jll": [
+    "gtk4"
+  ],
+  "Geant4_jll": [
+    "geant4"
+  ],
+  "Gettext_jll": [
+    "gettext-tools"
+  ],
+  "Ghostscript_jll": [
+    "ghostscript"
+  ],
+  "Giflib_jll": [
+    "giflib"
+  ],
+  "Git_jll": [
+    "git"
+  ],
+  "Givaro_jll": [
+    "givaro"
+  ],
+  "Glib_jll": [
+    "glib-tools",
+    "libglib"
+  ],
+  "Glibmm_jll": [
+    "glibmm-2.68"
+  ],
+  "GnuPG_jll": [
+    "gnupg"
+  ],
+  "GnuTLS_jll": [
+    "gnutls"
+  ],
+  "Gnuastro_jll": [
+    "gnuastro"
+  ],
+  "Gnuplot_jll": [
+    "gnuplot"
+  ],
+  "GraphicsMagick_jll": [
+    "graphicsmagick"
+  ],
+  "Graphite2_jll": [
+    "graphite2"
+  ],
+  "Graphviz_jll": [
+    "graphviz"
+  ],
+  "GtkSourceView_jll": [
+    "gtksourceview"
+  ],
+  "Gzip_jll": [
+    "gzip"
+  ],
+  "H3_jll": [
+    "h3"
+  ],
+  "HDF4_jll": [
+    "hdf4"
+  ],
+  "HDF5_jll": [
+    "hdf5"
+  ],
+  "HPTT_jll": [
+    "hptt"
+  ],
+  "HYPRE_jll": [
+    "hypre"
+  ],
+  "HarfBuzz_jll": [
+    "libharfbuzz"
+  ],
+  "Hayagriva_jll": [
+    "hayagriva"
+  ],
+  "HeFFTe_jll": [
+    "heffte"
+  ],
+  "Help2man_jll": [
+    "help2man"
+  ],
+  "HepMC3_jll": [
+    "hepmc3"
+  ],
+  "HiGHS_jll": [
+    "highs"
+  ],
+  "HighFive_jll": [
+    "highfive"
+  ],
+  "Htop_jll": [
+    "htop"
+  ],
+  "Hugo_jll": [
+    "hugo"
+  ],
+  "ICU_jll": [
+    "icu"
+  ],
+  "ISL_jll": [
+    "isl"
+  ],
+  "IVerilog_jll": [
+    "iverilog"
+  ],
+  "ImageMagick_jll": [
+    "imagemagick"
+  ],
+  "Ipopt_jll": [
+    "ipopt"
+  ],
+  "Jansson_jll": [
+    "jansson"
+  ],
+  "JasPer_jll": [
+    "jasper"
+  ],
+  "Julia_jll": [
+    "julia"
+  ],
+  "Keyutils_jll": [
+    "keyutils"
+  ],
+  "Kokkos_jll": [
+    "kokkos"
+  ],
+  "LAL_jll": [
+    "liblal"
+  ],
+  "LAME_jll": [
+    "lame"
+  ],
+  "LAMMPS_jll": [
+    "lammps"
+  ],
+  "LAPACK_jll": [
+    "liblapack"
+  ],
+  "LEMON_jll": [
+    "lemon"
+  ],
+  "LERC_jll": [
+    "lerc"
+  ],
+  "LFortran_jll": [
+    "lfortran"
+  ],
+  "LHAPDF_jll": [
+    "lhapdf"
+  ],
+  "LLVM_jll": [
+    "llvmdev"
+  ],
+  "LMDB_jll": [
+    "lmdb"
+  ],
+  "LZFSE_jll": [
+    "lzfse"
+  ],
+  "LZO_jll": [
+    "lzo"
+  ],
+  "Leptonica_jll": [
+    "leptonica"
+  ],
+  "LevelDB_jll": [
+    "leveldb"
+  ],
+  "LibArchive_jll": [
+    "libarchive"
+  ],
+  "LibCURL_jll": [
+    "libcurl"
+  ],
+  "LibGD_jll": [
+    "libgd"
+  ],
+  "LibGit2_jll": [
+    "libgit2"
+  ],
+  "LibMPDec_jll": [
+    "libmpdec-devel"
+  ],
+  "LibModbus_jll": [
+    "libmodbus"
+  ],
+  "LibPQ_jll": [
+    "libpq"
+  ],
+  "LibRaw_jll": [
+    "libraw"
+  ],
+  "LibSSH2_jll": [
+    "libssh2"
+  ],
+  "LibSpatialIndex_jll": [
+    "libspatialindex"
+  ],
+  "LibUV_jll": [
+    "libuv"
+  ],
+  "LibUnwind_jll": [
+    "libunwind"
+  ],
+  "Libassuan_jll": [
+    "libassuan"
+  ],
+  "Libcroco_jll": [
+    "libcroco"
+  ],
+  "Libffi_jll": [
+    "libffi"
+  ],
+  "Libgcrypt_jll": [
+    "libgcrypt-devel",
+    "libgcrypt-lib"
+  ],
+  "Libglvnd_jll": [
+    "libglvnd"
+  ],
+  "Libiconv_jll": [
+    "libiconv"
+  ],
+  "Libksba_jll": [
+    "libksba"
+  ],
+  "Librsvg_jll": [
+    "librsvg"
+  ],
+  "Libtiff_jll": [
+    "libtiff"
+  ],
+  "Libtool_jll": [
+    "libtool"
+  ],
+  "Liburing_jll": [
+    "liburing"
+  ],
+  "Libuuid_jll": [
+    "libuuid"
+  ],
+  "Libxc_jll": [
+    "libxc"
+  ],
+  "LightGBM_jll": [
+    "liblightgbm"
+  ],
+  "LoopTools_jll": [
+    "looptools"
+  ],
+  "LuaJIT_jll": [
+    "luajit"
+  ],
+  "Lua_jll": [
+    "lua"
+  ],
+  "Lz4_jll": [
+    "lz4-c"
+  ],
+  "M4_jll": [
+    "m4"
+  ],
+  "MAFFT_jll": [
+    "mafft"
+  ],
+  "MAGMA_jll": [
+    "libmagma",
+    "libmagma_sparse"
+  ],
+  "MDAL_jll": [
+    "mdal"
+  ],
+  "METIS_jll": [
+    "metis"
+  ],
+  "MKL_jll": [
+    "mkl"
+  ],
+  "MLIR_jll": [
+    "libmlir"
+  ],
+  "MLX_jll": [
+    "mlx"
+  ],
+  "MPC_jll": [
+    "mpc"
+  ],
+  "MPFR_jll": [
+    "mpfr"
+  ],
+  "MPICH_jll": [
+    "mpich"
+  ],
+  "MParT_jll": [
+    "mpart"
+  ],
+  "MbedTLS_jll": [
+    "mbedtls"
+  ],
+  "Metatensor_jll": [
+    "metatensor"
+  ],
+  "Minuit2_jll": [
+    "minuit2"
+  ],
+  "Modflow6_jll": [
+    "modflow6"
+  ],
+  "MuJoCo_jll": [
+    "libmujoco",
+    "mujoco-cxx"
+  ],
+  "MuPDF_jll": [
+    "mupdf"
+  ],
+  "NASM_jll": [
+    "nasm"
+  ],
+  "NCCL_jll": [
+    "nccl"
+  ],
+  "NLopt_jll": [
+    "nlopt"
+  ],
+  "NOMAD_jll": [
+    "nomad"
+  ],
+  "NUMA_jll": [
+    "libnuma",
+    "numactl"
+  ],
+  "NVTX_jll": [
+    "cudatoolkit"
+  ],
+  "Ncurses_jll": [
+    "ncurses"
+  ],
+  "Netgen_jll": [
+    "netgen-lvs"
+  ],
+  "Netpbm_jll": [
+    "netpbm"
+  ],
+  "Nettle_jll": [
+    "nettle"
+  ],
+  "Ninja_jll": [
+    "ninja"
+  ],
+  "OCCT_jll": [
+    "occt"
+  ],
+  "OCaml_jll": [
+    "ocaml"
+  ],
+  "OCamlbuild_jll": [
+    "ocamlbuild"
+  ],
+  "ONNXRuntime_jll": [
+    "onnxruntime-cpp",
+    "onnxruntime-novec-cpp"
+  ],
+  "ONNX_jll": [
+    "libonnx"
+  ],
+  "ORC_jll": [
+    "gst-orc",
+    "gstreamer-orc"
+  ],
+  "Objconv_jll": [
+    "objconv"
+  ],
+  "OpenBLAS_jll": [
+    "openblas-ilp64"
+  ],
+  "OpenCV_jll": [
+    "libopencv"
+  ],
+  "OpenColorIO_jll": [
+    "libopencolorio",
+    "opencolorio-tools"
+  ],
+  "OpenFAST_jll": [
+    "openfast"
+  ],
+  "OpenFOAM_jll": [
+    "openfoam"
+  ],
+  "OpenImageIO_jll": [
+    "libopenimageio",
+    "openimageio-tools"
+  ],
+  "OpenJPH_jll": [
+    "openjph"
+  ],
+  "OpenJpeg_jll": [
+    "openjpeg"
+  ],
+  "OpenLibm_jll": [
+    "openlibm"
+  ],
+  "OpenMPI_jll": [
+    "openmpi"
+  ],
+  "OpenModelica_jll": [
+    "openmodelica-omc"
+  ],
+  "OpenSSH_jll": [
+    "openssh"
+  ],
+  "OpenSSL_jll": [
+    "openssl"
+  ],
+  "OpenSlide_jll": [
+    "openslide"
+  ],
+  "OpenSpecFun_jll": [
+    "openspecfun"
+  ],
+  "OpenUSD_jll": [
+    "openusd"
+  ],
+  "P4est_jll": [
+    "p4est"
+  ],
+  "PAPI_jll": [
+    "papi"
+  ],
+  "PARI_jll": [
+    "pari"
+  ],
+  "PARMETIS_jll": [
+    "parmetis"
+  ],
+  "PCL_jll": [
+    "pcl"
+  ],
+  "PCRE2_jll": [
+    "pcre2"
+  ],
+  "PDAL_jll": [
+    "pdal"
+  ],
+  "PGPLOT_jll": [
+    "pgplot"
+  ],
+  "PPL_jll": [
+    "ppl"
+  ],
+  "PRIMA_jll": [
+    "prima"
+  ],
+  "PROJ_jll": [
+    "proj"
+  ],
+  "PTSCOTCH_jll": [
+    "libptscotch"
+  ],
+  "PaStiX_jll": [
+    "pastix"
+  ],
+  "Packmol_jll": [
+    "packmol"
+  ],
+  "Pango_jll": [
+    "libpango"
+  ],
+  "Pangomm_jll": [
+    "pangomm-2.48"
+  ],
+  "Patchelf_jll": [
+    "patchelf"
+  ],
+  "Perl_jll": [
+    "perl"
+  ],
+  "Pixman_jll": [
+    "pixman"
+  ],
+  "Poppler_jll": [
+    "poppler"
+  ],
+  "Popt_jll": [
+    "popt"
+  ],
+  "PortMidi_jll": [
+    "portmidi"
+  ],
+  "PulseAudio_jll": [
+    "pulseaudio-client",
+    "pulseaudio-daemon"
+  ],
+  "Python_jll": [
+    "python"
+  ],
+  "Qhull_jll": [
+    "qhull"
+  ],
+  "Qt_jll": [
+    "qt-main"
+  ],
+  "QuantLib_jll": [
+    "quantlib"
+  ],
+  "RE2_jll": [
+    "re2"
+  ],
+  "ROOT_jll": [
+    "root_base"
+  ],
+  "Randompack_jll": [
+    "librandompack"
+  ],
+  "Rclone_jll": [
+    "rclone"
+  ],
+  "ReadStat_jll": [
+    "readstat"
+  ],
+  "Readline_jll": [
+    "readline"
+  ],
+  "RichDEM_jll": [
+    "richdem"
+  ],
+  "RocksDB_jll": [
+    "rocksdb"
+  ],
+  "S2Geography_jll": [
+    "s2geography"
+  ],
+  "S2Geometry_jll": [
+    "s2geometry"
+  ],
+  "SCALAPACK_jll": [
+    "scalapack"
+  ],
+  "SCIP_jll": [
+    "scip"
+  ],
+  "SCOTCH_jll": [
+    "libscotch"
+  ],
+  "SDL2_gfx_jll": [
+    "sdl2_gfx"
+  ],
+  "SDL2_image_jll": [
+    "sdl2_image"
+  ],
+  "SDL2_jll": [
+    "sdl2"
+  ],
+  "SDL2_mixer_jll": [
+    "sdl2_mixer"
+  ],
+  "SDL2_net_jll": [
+    "sdl2_net"
+  ],
+  "SDL2_ttf_jll": [
+    "sdl2_ttf"
+  ],
+  "SFML_jll": [
+    "sfml"
+  ],
+  "SIRIUS_jll": [
+    "sirius"
+  ],
+  "SLEEF_jll": [
+    "sleef"
+  ],
+  "SLICOT_jll": [
+    "slicot"
+  ],
+  "SQLite_jll": [
+    "sqlite"
+  ],
+  "SassC_jll": [
+    "sassc"
+  ],
+  "SentencePiece_jll": [
+    "libsentencepiece",
+    "sentencepiece-spm"
+  ],
+  "Shaderc_jll": [
+    "shaderc"
+  ],
+  "ShapeLib_jll": [
+    "shapelib"
+  ],
+  "ShellCheck_jll": [
+    "shellcheck"
+  ],
+  "Singular_jll": [
+    "singular"
+  ],
+  "Sol2_jll": [
+    "sol2"
+  ],
+  "SpFFT_jll": [
+    "spfft"
+  ],
+  "SpeexDSP_jll": [
+    "speexdsp"
+  ],
+  "StableHLO_jll": [
+    "stablehlo"
+  ],
+  "SuiteSparse_jll": [
+    "libamd",
+    "libbtf",
+    "libcamd",
+    "libccolamd",
+    "libcholmod",
+    "libcolamd",
+    "libklu",
+    "libldl",
+    "librbio",
+    "libspqr",
+    "libsuitesparseconfig",
+    "libumfpack"
+  ],
+  "Sundials_jll": [
+    "sundials"
+  ],
+  "SuperLU_jll": [
+    "superlu"
+  ],
+  "SymEngine_jll": [
+    "symengine"
+  ],
+  "TCLAP_jll": [
+    "tclap"
+  ],
+  "Tar_jll": [
+    "tar"
+  ],
+  "TauDEM_jll": [
+    "taudem"
+  ],
+  "Tcl_jll": [
+    "libtcl"
+  ],
+  "Tesseract_jll": [
+    "tesseract"
+  ],
+  "Thrift_jll": [
+    "libthrift",
+    "thrift-compiler"
+  ],
+  "TinyXML_jll": [
+    "tinyxml"
+  ],
+  "Tk_jll": [
+    "tk"
+  ],
+  "Tokei_jll": [
+    "tokei"
+  ],
+  "Trilinos_jll": [
+    "trilinos"
+  ],
+  "Typst_jll": [
+    "typst"
+  ],
+  "UCC_jll": [
+    "ucc"
+  ],
+  "UCX_jll": [
+    "ucx"
+  ],
+  "Unicorn_jll": [
+    "unicorn"
+  ],
+  "VDT_jll": [
+    "vdt"
+  ],
+  "VIGRA_jll": [
+    "libvigra"
+  ],
+  "VLFeat_jll": [
+    "vlfeat"
+  ],
+  "VOLK_jll": [
+    "volk"
+  ],
+  "VTK_jll": [
+    "vtk-base"
+  ],
+  "Verilator_jll": [
+    "verilator"
+  ],
+  "Vim_jll": [
+    "vim"
+  ],
+  "Wayland_jll": [
+    "wayland"
+  ],
+  "Woff2_jll": [
+    "woff2"
+  ],
+  "X13as_jll": [
+    "x13as"
+  ],
+  "XGBoost_jll": [
+    "libxgboost"
+  ],
+  "XRootD_jll": [
+    "libxrootd-devel",
+    "xrootd-cli"
+  ],
+  "XZ_jll": [
+    "liblzma",
+    "liblzma-devel",
+    "liblzma-static",
+    "xz-tools"
+  ],
+  "YAC_jll": [
+    "yac"
+  ],
+  "YAJL_jll": [
+    "yajl"
+  ],
+  "Yosys_jll": [
+    "yosys"
+  ],
+  "Zellij_jll": [
+    "zellij"
+  ],
+  "Zenith_jll": [
+    "zenith"
+  ],
+  "Zenohd_jll": [
+    "zenohd"
+  ],
+  "ZeroMQ_jll": [
+    "zeromq"
+  ],
+  "Zlib_jll": [
+    "libzlib"
+  ],
+  "Zstd_jll": [
+    "zstd"
+  ],
+  "armadillo_jll": [
+    "armadillo"
+  ],
+  "asio_jll": [
+    "asio"
+  ],
+  "assimp_jll": [
+    "assimp"
+  ],
+  "autoconf_jll": [
+    "autoconf"
+  ],
+  "automake_jll": [
+    "automake"
+  ],
+  "bat_jll": [
+    "bat"
+  ],
+  "biome_jll": [
+    "biome"
+  ],
+  "blake3_jll": [
+    "libblake3"
+  ],
+  "blaspp_jll": [
+    "blaspp"
+  ],
+  "blis_jll": [
+    "blis"
+  ],
+  "bliss_jll": [
+    "bliss"
+  ],
+  "boost_jll": [
+    "libboost"
+  ],
+  "bottom_jll": [
+    "bottom"
+  ],
+  "brotli_jll": [
+    "brotli-bin",
+    "libbrotlicommon",
+    "libbrotlidec",
+    "libbrotlienc"
+  ],
+  "capnproto_jll": [
+    "capnproto"
+  ],
+  "casacore_jll": [
+    "casacore"
+  ],
+  "cddlib_jll": [
+    "cddlib"
+  ],
+  "cliquer_jll": [
+    "cliquer"
+  ],
+  "cminpack_jll": [
+    "cminpack"
+  ],
+  "cmocka_jll": [
+    "cmocka"
+  ],
+  "coreutils_jll": [
+    "coreutils"
+  ],
+  "cppcheck_jll": [
+    "cppcheck"
+  ],
+  "crun_jll": [
+    "crun"
+  ],
+  "cuQuantum_jll": [
+    "cudensitymat",
+    "cupauliprop",
+    "custabilizer",
+    "custatevec",
+    "cutensornet"
+  ],
+  "cufinufft_jll": [
+    "libcufinufft"
+  ],
+  "czmq_jll": [
+    "czmq"
+  ],
+  "datamash_jll": [
+    "datamash"
+  ],
+  "dav1d_jll": [
+    "dav1d"
+  ],
+  "demumble_jll": [
+    "demumble"
+  ],
+  "dftd4_jll": [
+    "dftd4"
+  ],
+  "diffutils_jll": [
+    "diffutils"
+  ],
+  "duf_jll": [
+    "duf"
+  ],
+  "eccodes_jll": [
+    "eccodes"
+  ],
+  "esbuild_jll": [
+    "esbuild"
+  ],
+  "fast_float_jll": [
+    "fast_float"
+  ],
+  "fd_jll": [
+    "fd-find"
+  ],
+  "file_jll": [
+    "file"
+  ],
+  "finufft_jll": [
+    "libfinufft"
+  ],
+  "flatbuffers_jll": [
+    "flatbuffers"
+  ],
+  "fplll_jll": [
+    "fplll"
+  ],
+  "fzf_jll": [
+    "fzf"
+  ],
+  "gawk_jll": [
+    "gawk"
+  ],
+  "gflags_jll": [
+    "gflags"
+  ],
+  "gitoxide_jll": [
+    "gitoxide"
+  ],
+  "glog_jll": [
+    "glog"
+  ],
+  "glslang_jll": [
+    "glslang"
+  ],
+  "gmime_jll": [
+    "gmime"
+  ],
+  "gmsh_jll": [
+    "gmsh"
+  ],
+  "gperf_jll": [
+    "gperf"
+  ],
+  "gperftools_jll": [
+    "gperftools"
+  ],
+  "grep_jll": [
+    "grep"
+  ],
+  "hackrf_jll": [
+    "libhackrf",
+    "libhackrf0"
+  ],
+  "hidapi_jll": [
+    "libhidapi"
+  ],
+  "hiredis_jll": [
+    "libhiredis"
+  ],
+  "hub_jll": [
+    "hub"
+  ],
+  "hyperfine_jll": [
+    "hyperfine"
+  ],
+  "igraph_jll": [
+    "igraph"
+  ],
+  "iperf_jll": [
+    "iperf"
+  ],
+  "jd_jll": [
+    "jd"
+  ],
+  "jemalloc_jll": [
+    "libjemalloc"
+  ],
+  "jq_jll": [
+    "jq"
+  ],
+  "juliaup_jll": [
+    "juliaup"
+  ],
+  "kalign_jll": [
+    "kalign"
+  ],
+  "lapackpp_jll": [
+    "lapackpp"
+  ],
+  "lazygit_jll": [
+    "lazygit"
+  ],
+  "less_jll": [
+    "less"
+  ],
+  "libadwaita_jll": [
+    "libadwaita"
+  ],
+  "libaec_jll": [
+    "libaec"
+  ],
+  "libass_jll": [
+    "libass"
+  ],
+  "libavif_jll": [
+    "libavif"
+  ],
+  "libcap_jll": [
+    "libcap"
+  ],
+  "libcbor_jll": [
+    "libcbor"
+  ],
+  "libcint_jll": [
+    "libcint"
+  ],
+  "libde265_jll": [
+    "libde265"
+  ],
+  "libdecor_jll": [
+    "libdecor"
+  ],
+  "libdeflate_jll": [
+    "libdeflate"
+  ],
+  "libdrm_jll": [
+    "libdrm"
+  ],
+  "libedit_jll": [
+    "libedit"
+  ],
+  "libevdev_jll": [
+    "libevdev"
+  ],
+  "libevent_jll": [
+    "libevent"
+  ],
+  "libexif_jll": [
+    "libexif"
+  ],
+  "libfabric_jll": [
+    "libfabric-devel",
+    "libfabric1"
+  ],
+  "libfyaml_jll": [
+    "libfyaml"
+  ],
+  "libharu_jll": [
+    "libharu"
+  ],
+  "libheif_jll": [
+    "libheif"
+  ],
+  "libidn2_jll": [
+    "libidn2"
+  ],
+  "libiio_jll": [
+    "libiio-c",
+    "libiio-devel"
+  ],
+  "libimagequant_jll": [
+    "libimagequant"
+  ],
+  "libinput_jll": [
+    "libinput"
+  ],
+  "liblsl_jll": [
+    "liblsl"
+  ],
+  "libmicrohttpd_jll": [
+    "libmicrohttpd"
+  ],
+  "libmodplug_jll": [
+    "libmodplug"
+  ],
+  "libmseed_jll": [
+    "libmseed"
+  ],
+  "libnl_jll": [
+    "libnl"
+  ],
+  "libosmium_jll": [
+    "libosmium"
+  ],
+  "libpcap_jll": [
+    "libpcap"
+  ],
+  "libpng_jll": [
+    "libpng"
+  ],
+  "libpostal_jll": [
+    "libpostal"
+  ],
+  "libpsl_jll": [
+    "libpsl"
+  ],
+  "librdkafka_jll": [
+    "librdkafka"
+  ],
+  "librealsense_jll": [
+    "librealsense"
+  ],
+  "librttopo_jll": [
+    "librttopo"
+  ],
+  "libsass_jll": [
+    "libsass-native"
+  ],
+  "libseccomp_jll": [
+    "libseccomp"
+  ],
+  "libsemigroups_jll": [
+    "libsemigroups"
+  ],
+  "libserialport_jll": [
+    "libserialport"
+  ],
+  "libsigcpp_jll": [
+    "sigcpp-3.0"
+  ],
+  "libsixel_jll": [
+    "libsixel"
+  ],
+  "libsndfile_jll": [
+    "libsndfile"
+  ],
+  "libsodium_jll": [
+    "libsodium"
+  ],
+  "libspatialite_jll": [
+    "libspatialite"
+  ],
+  "libssh_jll": [
+    "libssh"
+  ],
+  "libsvm_jll": [
+    "libsvm"
+  ],
+  "libtasn1_jll": [
+    "libtasn1"
+  ],
+  "libtirpc_jll": [
+    "libtirpc"
+  ],
+  "libunistring_jll": [
+    "libunistring"
+  ],
+  "libusb_jll": [
+    "libusb"
+  ],
+  "libva_jll": [
+    "libva"
+  ],
+  "libvorbis_jll": [
+    "libvorbis"
+  ],
+  "libwebp_jll": [
+    "libwebp"
+  ],
+  "libwebsockets_jll": [
+    "libwebsockets"
+  ],
+  "libxcrypt_jll": [
+    "libxcrypt"
+  ],
+  "libzenohc_jll": [
+    "libzenohc"
+  ],
+  "libzip_jll": [
+    "libzip"
+  ],
+  "lrslib_jll": [
+    "lrslib"
+  ],
+  "mdbtools_jll": [
+    "mdbtools"
+  ],
+  "mimalloc_jll": [
+    "mimalloc"
+  ],
+  "mold_jll": [
+    "mold"
+  ],
+  "mpg123_jll": [
+    "mpg123"
+  ],
+  "mpv_jll": [
+    "mpv"
+  ],
+  "mtdev_jll": [
+    "mtdev"
+  ],
+  "multicharge_jll": [
+    "multicharge"
+  ],
+  "muparser_jll": [
+    "muparser"
+  ],
+  "nPth_jll": [
+    "npth"
+  ],
+  "nanoarrow_jll": [
+    "libnanoarrow"
+  ],
+  "nauty_jll": [
+    "nauty"
+  ],
+  "neper_jll": [
+    "neper"
+  ],
+  "ngspice_jll": [
+    "ngspice-exe",
+    "ngspice-lib"
+  ],
+  "nlohmann_json_jll": [
+    "nlohmann_json"
+  ],
+  "nng_jll": [
+    "nng"
+  ],
+  "normaliz_jll": [
+    "normaliz"
+  ],
+  "ntl_jll": [
+    "ntl"
+  ],
+  "oneDNN_jll": [
+    "onednn"
+  ],
+  "opam_jll": [
+    "opam"
+  ],
+  "open62541_jll": [
+    "open62541"
+  ],
+  "openbabel_jll": [
+    "openbabel"
+  ],
+  "opusfile_jll": [
+    "opusfile"
+  ],
+  "pandoc_jll": [
+    "pandoc"
+  ],
+  "patch_jll": [
+    "patch"
+  ],
+  "pdfcpu_jll": [
+    "pdfcpu"
+  ],
+  "peco_jll": [
+    "peco"
+  ],
+  "pigz_jll": [
+    "pigz"
+  ],
+  "pixi_jll": [
+    "pixi"
+  ],
+  "pkgconf_jll": [
+    "pkgconf"
+  ],
+  "pocl_jll": [
+    "pocl-core"
+  ],
+  "primecount_jll": [
+    "primecount"
+  ],
+  "protozero_jll": [
+    "protozero"
+  ],
+  "prrte_jll": [
+    "prrte"
+  ],
+  "pugixml_jll": [
+    "pugixml"
+  ],
+  "qpOASES_jll": [
+    "qpoases"
+  ],
+  "quarto_jll": [
+    "quarto"
+  ],
+  "quickfix_jll": [
+    "libquickfix"
+  ],
+  "qwt_jll": [
+    "qwt"
+  ],
+  "rapidjson_jll": [
+    "rapidjson"
+  ],
+  "re2c_jll": [
+    "re2c"
+  ],
+  "resvg_jll": [
+    "resvg"
+  ],
+  "ripgrep_jll": [
+    "ripgrep"
+  ],
+  "rocminfo_jll": [
+    "rocminfo"
+  ],
+  "rsync_jll": [
+    "rsync"
+  ],
+  "rubberband_jll": [
+    "rubberband"
+  ],
+  "ruby_jll": [
+    "ruby"
+  ],
+  "s5cmd_jll": [
+    "s5cmd"
+  ],
+  "sccache_jll": [
+    "sccache"
+  ],
+  "seatd_jll": [
+    "seatd"
+  ],
+  "sed_jll": [
+    "sed"
+  ],
+  "simdjson_jll": [
+    "simdjson"
+  ],
+  "simdutf_jll": [
+    "simdutf"
+  ],
+  "snappy_jll": [
+    "snappy"
+  ],
+  "soapysdr_jll": [
+    "soapysdr"
+  ],
+  "spdlog_jll": [
+    "spdlog"
+  ],
+  "spglib_jll": [
+    "spglib"
+  ],
+  "spla_jll": [
+    "spla"
+  ],
+  "sshpass_jll": [
+    "sshpass"
+  ],
+  "strace_jll": [
+    "strace"
+  ],
+  "tblis_jll": [
+    "tblis"
+  ],
+  "tectonic_jll": [
+    "tectonic"
+  ],
+  "teensy_loader_cli_jll": [
+    "teensy_loader_cli"
+  ],
+  "tippecanoe_jll": [
+    "tippecanoe"
+  ],
+  "tmux_jll": [
+    "tmux"
+  ],
+  "unixODBC_jll": [
+    "unixodbc"
+  ],
+  "unzip_jll": [
+    "unzip"
+  ],
+  "wget_jll": [
+    "wget"
+  ],
+  "x264_jll": [
+    "x264"
+  ],
+  "x265_jll": [
+    "x265"
+  ],
+  "xrt_jll": [
+    "xilinx-runtime"
+  ],
+  "xsimd_jll": [
+    "xsimd"
+  ],
+  "xtensor_jll": [
+    "xtensor"
+  ],
+  "xtl_jll": [
+    "xtl"
+  ],
+  "xxHash_jll": [
+    "xxhash"
+  ],
+  "yaxt_jll": [
+    "yaxt"
+  ],
+  "zbar_jll": [
+    "zbar"
+  ],
+  "zed_jll": [
+    "zed"
+  ],
+  "zfp_jll": [
+    "zfp"
+  ],
+  "zimg_jll": [
+    "zimg"
+  ]
+}
