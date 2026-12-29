@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through G are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase H will expand manifest coverage and test selected libraries.
+Phases A through G are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase H expands manifest coverage. Library trials are planned.
 
 ## A. First replay
 
@@ -83,4 +83,4 @@ Start with recent builds that could supply missing products. Use project evidenc
 - [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) Check exact file ownership, library interfaces and dependencies for common candidates.
 - [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) Compare native and candidate libraries in isolated Julia workloads.
 
-H2 and H3 can start after H1. H4 uses the H3 results. H5 needs H4 evidence. Runtime trials require an explicit opt-in. A successful trial still requires a separate approval for reuse within its tested scope.
+The [H1 batch](docs/priority-batches.md) is available for offline replay. H2 through H5 are planned. H2 and H3 can proceed independently. H4 uses the H3 results. H5 needs H4 evidence. Runtime trials require an explicit opt-in. A successful trial still requires a separate approval for reuse within its tested scope.

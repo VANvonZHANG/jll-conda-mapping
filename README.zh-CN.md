@@ -26,6 +26,8 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 [归属查询](docs/discovery-refresh.md)在首批 32 个归档中读到 16 份现代格式清单。[历史批次](docs/historical-batches.md)另读到 4 份旧版本清单。两批合计 20 个旧格式归档，均未发起请求。可[离线查询提供者](docs/providers.md)。定时任务的范围和批准记录均未改变。
 
+[首批优先读取](docs/priority-batches.md)新增了 32 份近期构建清单。与试读结果合并后，在固定的 General 扫描结果中，4,947 个产品有 92 个找到了候选路径，涉及 30 个 JLL。运行兼容性和复用批准仍待核实。
+
 ## 重放映射
 
 在安装了 Pixi、GNU readelf 和 C 编译器的 Linux x86-64 上，从仓库根目录运行以下命令。
@@ -38,6 +40,7 @@ pixi run --locked qualify
 pixi run --locked projects
 pixi run --locked compare-projects
 pixi run --locked conda-census
+pixi run --locked manifest-batch --replay priority
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 

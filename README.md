@@ -26,6 +26,8 @@ The [Conda census](docs/conda-census.md) counts 844,318 listed archives in conda
 
 [Discovery](docs/discovery-refresh.md) has read 16 modern manifests from a 32-archive batch. The [historical batch](docs/historical-batches.md) adds four older manifests separately. The 20 legacy archives across both batches received no requests. [Query owners](docs/providers.md) offline. The scheduled scope and approvals are unchanged.
 
+The [first priority batch](docs/priority-batches.md) adds 32 recent manifests. With the pilot, they identify candidate paths for 92 of 4,947 products across 30 JLLs in the frozen General scan. These path declarations leave runtime compatibility and approval open.
+
 ## Replay the mappings
 
 On Linux x86-64, run these commands from the repository root with Pixi, GNU readelf and a C compiler installed.
@@ -38,6 +40,7 @@ pixi run --locked qualify
 pixi run --locked projects
 pixi run --locked compare-projects
 pixi run --locked conda-census
+pixi run --locked manifest-batch --replay priority
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 

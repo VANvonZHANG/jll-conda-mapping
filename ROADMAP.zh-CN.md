@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 G 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。H 阶段计划扩大清单覆盖范围，并验证选定的动态库。
+A 至 G 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。H 阶段开始扩大清单覆盖范围，动态库试验仍在计划中。
 
 ## A. 首次重放
 
@@ -83,4 +83,4 @@ A 至 G 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 - [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) 核对常用候选构建的确切文件归属、动态库接口和依赖。
 - [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) 在隔离的 Julia 工作负载中对照原生库与候选库。
 
-H1 完成后，H2 和 H3 可以并行。H4 根据 H3 的结果选取候选。H5 需要 H4 的证据。运行试验需要显式启用。即使试验通过，也要单独批准才能在测试范围内复用。
+[H1 首批清单](docs/priority-batches.md)可离线重放。H2 至 H5 仍在计划中。H2 和 H3 可以并行。H4 根据 H3 的结果选取候选。H5 需要 H4 的证据。运行试验需要显式启用。即使试验通过，也要单独批准才能在测试范围内复用。
