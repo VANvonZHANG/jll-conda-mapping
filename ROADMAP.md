@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through G are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase H expands manifest coverage. Library trials are planned.
+Phase H expanded manifest coverage and tested one library pair. The [project checks](docs/projects.md) preserve the original locks for five projects. No project workload has run and no reuse has been approved.
 
 ## A. First replay
 
@@ -83,4 +83,4 @@ Start with recent builds that could supply missing products. Use project evidenc
 - [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) Check exact file ownership, library interfaces and dependencies for common candidates.
 - [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) Compare native and candidate libraries in isolated Julia workloads.
 
-The [campaign and coverage report](docs/campaign.md) replay the pilot and all three priority pages. The [static comparison](docs/qualification.md) checks H3 candidates against pinned evidence. The [Julia trial](docs/trial.md) accepts only a pinned H4 pair. Synthetic controls ran. The mapped pair remains untested. Runtime trials require an explicit opt-in. A successful trial still requires a separate approval for reuse within its tested scope.
+The [campaign and coverage report](docs/campaign.md) replay the pilot and all three priority pages. The [static comparison](docs/qualification.md) checks H3 candidates against pinned evidence. The [Julia trial](docs/trial.md) recorded a passing round trip and malformed frame rejection for both libraries in one pinned `libzstd` pair. The project lock requests a different JLL release. Runtime trials require an explicit opt-in. A successful trial still requires a separate approval for reuse within its tested scope.
