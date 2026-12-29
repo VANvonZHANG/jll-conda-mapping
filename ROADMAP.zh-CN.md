@@ -83,4 +83,4 @@ A 至 G 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 - [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) 核对常用候选构建的确切文件归属、动态库接口和依赖。
 - [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) 在隔离的 Julia 工作负载中对照原生库与候选库。
 
-[清单采集与覆盖报告](docs/campaign.md)可离线重放试读批次和全部三页优先构建。H4 根据 H3 的结果选取候选。H5 需要 H4 的证据。运行试验需要显式启用。即使试验通过，也要单独批准才能在测试范围内复用。
+[清单采集与覆盖报告](docs/campaign.md)可离线重放试读批次和全部三页优先构建。[静态比对](docs/qualification.md)用固定证据核对 H3 候选。[Julia 对照试验](docs/trial.md)只接受固定的 H4 比对组合。已运行合成对照，真实库组合尚未试验。运行试验需要显式启用。即使试验通过，也要单独批准才能在测试范围内复用。
