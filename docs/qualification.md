@@ -56,3 +56,13 @@ pixi run --locked assess 3161d3a3-bdf6-5164-811a-617609db77b4 1.5.7+2 \
 
 The result is `Incompatible` for this interface comparison. See the
 [assessment guide](evidence.md) for the exact scope and missing evidence rules.
+
+## Check project demand against measured pairs
+
+Run `pixi run --locked exact` offline. Use repeated `--batch DIR` arguments to replace the [four default batches](campaign.md). The command ranks each JLL UUID and library name by the number of distinct projects that request it. It includes libraries with a General path match and at least two projects. It also includes requested libraries with a previous comparison, so the one-project Zstd counterexample stays visible.
+
+The default report lists 67 libraries and 299 project, environment and library combinations. Of those combinations, 111 have a verified owner chain. All 299 lack a static report for the exact selection. For example, the project lock uses Zstd_jll 1.5.7+1. A result for 1.5.7+2 cannot transfer even when the Conda archive matches.
+
+Each [binding](../qualification/bindings.json) maps the scope digest to the digest of the scope, ordered owner chain, report digest and findings digest. A changed intermediate link invalidates the binding even if it reaches the same file. Review changes to all four inputs before updating a binding. The file hashes describe past archive observations. Offline replay checks the recorded metadata only.
+
+Three prior pairs pass the file, interface and dependency checks. One fails the interface check. These results cover individual libraries. General declarations lack verified chains, and none of these results grants permission to reuse a build.

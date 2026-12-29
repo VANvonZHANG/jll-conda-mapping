@@ -28,6 +28,8 @@ The [Conda census](docs/conda-census.md) counts 844,318 listed archives in conda
 
 The [manifest campaign](docs/campaign.md) read all 65 priority builds. With the pilot, they identify paths for 94 of 4,947 products across 32 JLLs in the frozen General scan. One build declares all requested products for each of 25 JLLs. The other seven have partial matches. Runtime compatibility and approval remain unchecked.
 
+[Exact comparisons](docs/qualification.md#check-project-demand-against-measured-pairs) cover 67 requested libraries. All 299 project and environment observations lack a static report for the exact combination.
+
 ## Replay the mappings
 
 On Linux x86-64, run these commands from the repository root with Pixi, GNU readelf and a C compiler installed.
@@ -43,6 +45,7 @@ pixi run --locked conda-census
 pixi run --locked manifest-batch --replay priority
 pixi run --locked campaign
 pixi run --locked coverage
+pixi run --locked exact
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
