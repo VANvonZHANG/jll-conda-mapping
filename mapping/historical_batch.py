@@ -6,26 +6,14 @@ from pathlib import Path
 
 from . import conda_census, history, manifest_batch
 from .batches import run_batch, selection_digest
-from .discovery_refresh import ROOT as DISCOVERY, pinned_products
+from .discovery_refresh import ROOT as DISCOVERY
 from .metadata_cache import READER_VERSION
 from .pilot import LIMITS
-from .providers import general_report, project_report
+from .priority import pinned_products, priorities, products
+from .providers import general_report
 from .publish import encode
 from .refresh import read_json, read_stage, stage
 from .select_builds import compact, digest, load_selection
-
-
-def products(report):
-    return {(uuid, hit["product"]) for uuid, row in report["rows"].items() for hit in row["declared"]}
-
-
-def priorities(current):
-    covered = {(r["name"], m["product"]) for r in current["rows"].values() for m in r["declared"]}
-    builds = read_json("projects/inputs.json")["builds"]
-    return sorted({builds[hit["owner"]]["name"]
-                   for project in project_report()["projects"].values() for env in project.values()
-                   for row in env["rows"] for hit in row["declared"]
-                   if (row["name"], hit["product"]) not in covered})
 
 
 def snapshot(selection, current, scans, evidence, pins, rows, stats):
@@ -82,8 +70,7 @@ def main():
     if bool(args.collect) != bool(args.work) or not args.collect and (args.index or args.request):
         parser.error("Use --work with --collect. Only collection supports --index and --request.")
     if args.collect:
-        manifest_batch.separate_work(args.work, args.collect, manifest_batch.ROOT, DISCOVERY,
-                                     Path("history"), Path("census"), *args.prior)
+        manifest_batch.separate_work(args.work, args.collect, *args.prior)
     selection, builds = load_selection()
     releases = read_json("census/linux-64/releases.json")
     scans = pinned_products(DISCOVERY)

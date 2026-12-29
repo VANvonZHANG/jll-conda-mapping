@@ -2,7 +2,7 @@
 
 [简体中文](ROADMAP.zh-CN.md) · [Overview](README.md)
 
-Phases A through F are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase G expands Conda discovery beyond the sample.
+Phases A through G are on the default branch. The [project checks](docs/projects.md) preserve the original locks for five projects. Approvals and runtime checks remain open. Phase H expands manifest coverage. Library trials are planned.
 
 ## A. First replay
 
@@ -70,3 +70,17 @@ Select recent variants and historical locks first. Measure the cost of a small s
 - [G5 · #48](https://github.com/VANvonZHANG/jll-conda-mapping/issues/48) Index declared providers by product path and SONAME
 - [G6 · #49](https://github.com/VANvonZHANG/jll-conda-mapping/issues/49) Reconcile channel changes and replay coverage offline
 - [G7 · #50](https://github.com/VANvonZHANG/jll-conda-mapping/issues/50) Backfill historical variants within the measured budget
+
+## H. Expand manifest coverage and test library reuse
+
+The [G selection](docs/conda-census.md#select-builds) contains 108,867 archives. Four lack usable transport identities. Of the remaining 108,863, 30,944 use the unsupported legacy format. The [pilot](docs/manifest-pilot.md) read 16 modern manifests. Keep historical observations separate.
+
+Start with recent builds that could supply missing products. Use project evidence to order the work. Count a candidate only when its declared path matches a JLL request. Stop at the agreed limits and review the results before expanding the scheduled scan.
+
+- [H1 · #59](https://github.com/VANvonZHANG/jll-conda-mapping/issues/59) Read a bounded batch of recent builds for uncovered JLL products.
+- [H2 · #60](https://github.com/VANvonZHANG/jll-conda-mapping/issues/60) Resume across batches and account for the total cost, including interruptions and retries.
+- [H3 · #61](https://github.com/VANvonZHANG/jll-conda-mapping/issues/61) Measure candidate coverage per JLL and product. Report conflicts and gaps.
+- [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) Check exact file ownership, library interfaces and dependencies for common candidates.
+- [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) Compare native and candidate libraries in isolated Julia workloads.
+
+The [H1 batch](docs/priority-batches.md) is available for offline replay. H2 through H5 are planned. H2 and H3 can proceed independently. H4 uses the H3 results. H5 needs H4 evidence. Runtime trials require an explicit opt-in. A successful trial still requires a separate approval for reuse within its tested scope.

@@ -6,32 +6,14 @@ from collections import Counter
 from pathlib import Path
 
 from . import conda_census, delta, manifest_batch
+from .priority import pinned_products, product_snapshot
 from .provider_cli import combined
 from .providers import general_report, project_report
 from .publish import encode
 from .refresh import read_json, read_stage, stage
-from .select_builds import compact, digest, load_selection
+from .select_builds import digest, load_selection
 
 ROOT = Path("discovery")
-
-
-def product_snapshot(scans):
-    products = {uuid: {key: row["jll"][key] for key in ("name", "products", "source_tree")}
-                for uuid, row in scans["scans"].items() if "jll" in row}
-    return compact(products)
-
-
-def pinned_products(root):
-    blob = (root / "products.json").read_bytes()
-    report = read_json(root / "coverage.json")
-    data = json.loads(blob)
-    if compact(data) != blob or digest(blob) != report["products_sha256"]:
-        raise ValueError("Invalid frozen product queries")
-    revision = report["general"]["general_commit"]
-    live = read_json("data/scans.json")
-    if revision == live["general_commit"] and product_snapshot(live) != blob:
-        raise ValueError("Queries differ from the recorded General revision")
-    return {"general_commit": revision, "scans": {k: {"jll": v} for k, v in data.items()}}
 
 
 def coverage(selection, pins, rows, files, scans):

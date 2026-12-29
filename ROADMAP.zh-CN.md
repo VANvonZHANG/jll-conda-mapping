@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 F 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。G 阶段将 Conda 发现范围从抽样扩大到整个目标子目录。
+A 至 G 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。H 阶段开始扩大清单覆盖范围，动态库试验仍在计划中。
 
 ## A. 首次重放
 
@@ -70,3 +70,17 @@ A 至 F 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 - [G5 · #48](https://github.com/VANvonZHANG/jll-conda-mapping/issues/48) 按产品路径和 SONAME 反查声明中的提供者
 - [G6 · #49](https://github.com/VANvonZHANG/jll-conda-mapping/issues/49) 处理渠道变动，离线重放覆盖结果
 - [G7 · #50](https://github.com/VANvonZHANG/jll-conda-mapping/issues/50) 在实测预算内回填历史变体
+
+## H. 扩大清单覆盖范围并验证动态库复用
+
+[G 阶段的选择结果](docs/conda-census.md#select-builds)包含 108,867 个归档。其中 4 个缺少读取器可用的归档标识。其余 108,863 个中有 30,944 个使用暂不支持的旧格式。[试读](docs/manifest-pilot.md)已取得 16 份现代格式清单。历史版本的观察结果单独统计。
+
+先读取可能提供缺失文件的近期构建。用项目证据决定读取顺序，只有声明路径匹配 JLL 需求时才计入候选。达到预算上限就停止，审查结果后再决定是否扩大定时扫描范围。
+
+- [H1 · #59](https://github.com/VANvonZHANG/jll-conda-mapping/issues/59) 针对尚未匹配的 JLL 产品，限量读取一批近期构建的清单。
+- [H2 · #60](https://github.com/VANvonZHANG/jll-conda-mapping/issues/60) 支持跨批次续读，累计统计中断和重试在内的总开销。
+- [H3 · #61](https://github.com/VANvonZHANG/jll-conda-mapping/issues/61) 按 JLL 和产品统计候选覆盖情况，列出冲突和缺口。
+- [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) 核对常用候选构建的确切文件归属、动态库接口和依赖。
+- [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) 在隔离的 Julia 工作负载中对照原生库与候选库。
+
+[H1 首批清单](docs/priority-batches.md)可离线重放。H2 至 H5 仍在计划中。H2 和 H3 可以并行。H4 根据 H3 的结果选取候选。H5 需要 H4 的证据。运行试验需要显式启用。即使试验通过，也要单独批准才能在测试范围内复用。
