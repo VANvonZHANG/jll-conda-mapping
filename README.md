@@ -10,6 +10,8 @@ For example, the [Wflow.jl lockfile](https://github.com/Deltares/Wflow.jl/blob/5
 
 Start with the [name table](mappings/v1/conda-forge.json), [exact index](mappings/v1/index.json) and [coverage report](mappings/v1/coverage.json). The [query guide](docs/queries.md) explains JLL, build and product lookups at a pinned revision.
 
+The [offline survey](docs/survey.md) found [516 candidate JLLs](survey/conda-forge.json) among 642 with a same-name Conda package. A single build declares all paths for 427, multiple packages together cover 13 and 76 have partial matches. Check [individual results](survey/results.json) with `pixi run --locked survey --jll HarfBuzz_jll`. These path matches carry no compatibility or reuse approval.
+
 The [online refresh](docs/refresh.md) checks the latest stable release of each JLL in General and looks for new builds of [sampled packages](docs/channel.md). Coverage counts current releases separately from historical examples. Most channel builds and older JLL versions remain unscanned. [Manual rules](docs/rules.md) preserve the automatic finding and the reason for each change. The [maintenance workflow](.github/workflows/refresh.yml) checks daily and rechecks new Conda listings weekly. Only verified changes produce a commit.
 
 [Compatibility evidence](docs/evidence.md) covers exact releases, builds and product combinations. Runtime evidence also identifies the Julia build, environment, caller and workload. Passing a check confers no approval. Replay the [Zstd and Libiconv comparisons](docs/qualification.md) offline.
@@ -47,6 +49,7 @@ pixi run --locked conda-census
 pixi run --locked manifest-batch --replay priority
 pixi run --locked campaign
 pixi run --locked coverage
+pixi run --locked survey
 pixi run --locked exact
 pixi run --locked trial
 pixi run --locked trial --recorded
