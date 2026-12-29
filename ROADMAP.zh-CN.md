@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md) · [项目说明](README.zh-CN.md)
 
-A 至 G 阶段已合入主分支。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。批准和运行验证仍待完成。H 阶段开始扩大清单覆盖范围，动态库试验仍在计划中。
+H 阶段扩大了清单覆盖范围，并实测了一组动态库。[项目复查](docs/projects.md)保留了五个项目的原始锁定结果。尚未运行项目工作负载，也没有批准任何复用。
 
 ## A. 首次重放
 
@@ -83,4 +83,4 @@ A 至 G 阶段已合入主分支。[项目复查](docs/projects.md)保留了五�
 - [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) 核对常用候选构建的确切文件归属、动态库接口和依赖。
 - [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) 在隔离的 Julia 工作负载中对照原生库与候选库。
 
-[清单采集与覆盖报告](docs/campaign.md)可离线重放试读批次和全部三页优先构建。[静态比对](docs/qualification.md)用固定证据核对 H3 候选。[Julia 对照试验](docs/trial.md)只接受固定的 H4 比对组合。已运行合成对照，真实库组合尚未试验。运行试验需要显式启用。即使试验通过，也要单独批准才能在测试范围内复用。
+[清单采集与覆盖报告](docs/campaign.md)可离线重放试读批次和全部三页优先构建。[静态比对](docs/qualification.md)用固定证据核对 H3 候选。[Julia 对照试验](docs/trial.md)实测了一组固定的 `libzstd`，两份库都通过了压缩解压测试并拒绝了损坏帧。项目锁定的是另一个 JLL 版本。运行试验需要显式启用。即使试验通过，也要单独批准才能在测试范围内复用。

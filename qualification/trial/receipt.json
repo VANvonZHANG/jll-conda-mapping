@@ -1,0 +1,13 @@
+{
+  "archives": {
+    "native": {
+      "body_bytes": 680429,
+      "sha256": "b01bec98171e4072ff2783cc9800998f827310b6c6dde9114710983f678dfa26"
+    },
+    "provider": {
+      "body_bytes": 601301,
+      "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60"
+    }
+  },
+  "report_sha256": "2cfddd5a3f9eff395782a768a3e7984e21f5f78e6b889615e893c463b49e565a"
+}

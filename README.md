@@ -28,7 +28,9 @@ The [Conda census](docs/conda-census.md) counts 844,318 listed archives in conda
 
 The [manifest campaign](docs/campaign.md) read all 65 priority builds. With the pilot, they identify paths for 94 of 4,947 products across 32 JLLs in the frozen General scan. One build declares all requested products for each of 25 JLLs. The other seven have partial matches. Runtime compatibility and approval remain unchecked.
 
-[Exact comparisons](docs/qualification.md#check-project-demand-against-measured-pairs) cover 67 requested libraries. All 299 project and environment observations lack a static report for the exact combination. The [Julia trial](docs/trial.md) needs explicit permission and matching local files. Only synthetic libraries have run.
+[Exact comparisons](docs/qualification.md#check-project-demand-against-measured-pairs) cover 67 requested libraries. All 299 project and environment observations lack a static report for the exact combination.
+
+In one [isolated Julia trial](docs/trial.md), both the Zstd_jll 1.5.7+2 and conda-forge zstd 1.5.7 hb78ec9c_7 libraries recovered the same message and rejected a malformed frame. The project lock uses 1.5.7+1, which remains untested. Replay the record offline with `--recorded`. Running another trial requires explicit permission.
 
 ## Replay the mappings
 
@@ -47,6 +49,7 @@ pixi run --locked campaign
 pixi run --locked coverage
 pixi run --locked exact
 pixi run --locked trial
+pixi run --locked trial --recorded
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
