@@ -28,7 +28,7 @@ Julia JLL 需要的文件由哪个 conda-forge 构建提供？本项目按动态
 
 [清单采集](docs/campaign.md)已读完 65 个优先构建。与试读结果合并后，固定的 General 扫描中，4,947 个产品有 94 个找到了候选路径，涉及 32 个 JLL。其中 25 个 JLL 各有一个构建声明了全部所需产品，其余 7 个只匹配了一部分。运行兼容性和复用批准仍待核实。
 
-[精确比对](docs/qualification.md#check-project-demand-against-measured-pairs)涵盖 67 个库。按项目、环境和库划分的 299 条记录都缺少与该组合完全相符的静态报告。
+[精确比对](docs/qualification.md#check-project-demand-against-measured-pairs)涵盖 67 个库。按项目、环境和库划分的 299 条记录都缺少与该组合完全相符的静态报告。 [Julia 对照试验](docs/trial.md)需要显式启用，并提供与证据一致的本地文件。目前只运行了合成测试库。
 
 ## 重放映射
 
@@ -46,6 +46,7 @@ pixi run --locked manifest-batch --replay priority
 pixi run --locked campaign
 pixi run --locked coverage
 pixi run --locked exact
+pixi run --locked trial
 git diff --exit-code -- sample/candidates.json mappings/v1
 ```
 
