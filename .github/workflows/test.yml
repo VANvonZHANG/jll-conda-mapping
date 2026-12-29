@@ -29,6 +29,7 @@ jobs:
       - run: pixi run --locked manifest-pilot
       - run: pixi run --locked manifest-batch
       - run: pixi run --locked manifest-batch --replay priority
+      - run: pixi run --locked campaign
       - run: pixi run --locked providers
       - run: pixi run --locked discovery-refresh
       - run: pixi run --locked history-batch

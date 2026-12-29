@@ -85,9 +85,9 @@ def replay(root, selection, builds):
 
 def separate_work(work, destination, *prior):
     snapshots = (ROOT, Path("census"), Path("discovery"), Path("history"), Path("priority"),
-                 Path("projects/comparison"), *prior)
+                 Path("projects/comparison"), Path("campaign"), *prior)
     target = destination.resolve()
-    if any(root.resolve() in target.parents for root in snapshots):
+    if any(target.is_relative_to(root.resolve()) for root in snapshots):
         raise ValueError("Choose a destination outside existing snapshots")
     location = work.resolve()
     for root in (target, *snapshots):

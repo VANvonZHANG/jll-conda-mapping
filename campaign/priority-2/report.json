@@ -1,0 +1,40 @@
+{
+  "batch_sha256": "d0e50168f761ce035d47659237b15807fac9be4ed80d6d8514fe48ea9ba291e5",
+  "counts": {
+    "empty": 0,
+    "failed": 0,
+    "listings": 1,
+    "queued": 0,
+    "unsupported": 0
+  },
+  "declarations_sha256": "d102b71461696e397eb62bc57039f7797085a9793987384e751412c23293d5bc",
+  "format": 1,
+  "page": {
+    "priority": 2
+  },
+  "priority": {
+    "approval": "unchecked",
+    "eligible_builds": 65,
+    "eligible_providers": 34,
+    "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+    "hints_sha256": "df6b1f18c0914700ba87418d41a1bff92c3a0aaaf11bc156d0bae96a483bf56c",
+    "marginal_products": [
+      [
+        "e33a78d0-f292-5ffc-b300-72abe9b543c8",
+        "libhwloc"
+      ],
+      [
+        "e33a78d0-f292-5ffc-b300-72abe9b543c8",
+        "lstopo_no_graphics"
+      ]
+    ],
+    "pilot_sha256": "0aa011fc8e42ef8719422e1e056d3f6cb40c34efcdcfcfc9d2c6ce587223a4f1",
+    "policy": 1,
+    "prior_matches": 2,
+    "products": 4947,
+    "products_sha256": "77e2bc78eb1aa842fdf259f61a53e03c5555c4a6de1a0446d1a8d9f41ad05840",
+    "provider_hints": 43
+  },
+  "reader_version": 1,
+  "selection_sha256": "114294b0529cc2e3ec513c204ac0c9a08be25710608c92c5de427b06093fc92a"
+}

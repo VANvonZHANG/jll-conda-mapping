@@ -68,7 +68,7 @@ def _save(path, data, meter, fd):
     os.fsync(fd)
 
 
-def _read(build, cache, meter, sleep, stats):
+def _read(build, cache, meter, sleep, stats, pause_on_throttle):
     for delay in (1, 2, None):
         result, hit = meter.read(build, cache)
         if isinstance(result, Listing):
@@ -76,6 +76,8 @@ def _read(build, cache, meter, sleep, stats):
             return {"paths": result.paths}
         transient = re.fullmatch(r"HTTP (429|5[0-9]{2})", result.reason)
         timeout = "timed out" in result.reason.lower() or result.reason.lower() in {"timeout", "timeouterror"}
+        if pause_on_throttle and delay is None and result.reason == "HTTP 429":
+            raise BudgetStop("HTTP 429")
         if delay is None or not (transient or timeout):
             return {"reason": reason(result.reason)}
         if meter.cost()["requests"] == meter.limits()["requests"]:
@@ -106,7 +108,7 @@ def _lock_and_measure(fd, workdir, meter):
     return existing
 
 
-def run_batch(builds, workdir: Path, limits, *, meter_factory=Meter, sleep=time.sleep):
+def run_batch(builds, workdir: Path, limits, *, meter_factory=Meter, sleep=time.sleep, pause_on_throttle=False):
     """Return completed declarations and costs. Missing digests remain queued."""
     selection = selection_digest(builds)
     version = metadata_cache.READER_VERSION
@@ -133,7 +135,7 @@ def run_batch(builds, workdir: Path, limits, *, meter_factory=Meter, sleep=time.
                 row = _resume(checkpoint, identity, build, cache, meter)
                 stats["resumed"] += 1
             else:
-                row = _read(build, cache, meter, sleep, stats)
+                row = _read(build, cache, meter, sleep, stats, pause_on_throttle)
                 _save(checkpoint, _checkpoint(identity, row), meter, fd)
             declarations[digest] = row
     except BudgetStop as stop:
