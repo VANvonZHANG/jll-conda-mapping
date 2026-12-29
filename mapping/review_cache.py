@@ -2,37 +2,14 @@
 
 import fcntl
 import json
-import os
 import re
-import tempfile
-from contextlib import contextmanager
 from datetime import UTC
 from pathlib import Path
 
 from .evidence import digest
+from .local_state import locked, replace_json
 from .publish import encode
 from .review import verify_bundle
-
-
-@contextmanager
-def _locked(directory, mode):
-    fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
-    try:
-        fcntl.flock(fd, mode)
-        yield fd
-    finally:
-        os.close(fd)
-
-
-def _replace(path, value, directory_fd):
-    with tempfile.TemporaryDirectory(dir=path.parent) as scratch:
-        temporary = Path(scratch) / path.name
-        with temporary.open("wb") as stream:
-            stream.write(encode(value))
-            stream.flush()
-            os.fsync(stream.fileno())
-        os.replace(temporary, path)
-        os.fsync(directory_fd)
 
 
 def _read(path):
@@ -87,7 +64,7 @@ def sync(root, bundle, policy, now):
     failures = sorted(digest(f) for f in bundle["evidence"]["findings"] if f["result"] == "fail")
     directory = Path(root) / digest(policy["origin"])
     directory.mkdir(parents=True, exist_ok=True, mode=0o700)
-    with _locked(directory, fcntl.LOCK_EX) as fd:
+    with locked(directory, fcntl.LOCK_EX) as fd:
         previous = _checkpoint(directory)
         if previous is not None:
             _check_update(previous["payload"], payload)
@@ -96,8 +73,8 @@ def sync(root, bundle, policy, now):
             if previous["last_sync"] > stamp:
                 raise ValueError("Clock precedes the previous sync")
         state = {"payload": payload, "last_sync": stamp, "failures": failures}
-        _replace(directory / "checkpoint.json", {"state": state, "digest": digest(state)}, fd)
-        _replace(directory / f"{snapshot_id}.json", bundle, fd)
+        replace_json(directory / "checkpoint.json", {"state": state, "digest": digest(state)}, fd)
+        replace_json(directory / f"{snapshot_id}.json", bundle, fd)
     return snapshot_id
 
 
@@ -115,7 +92,7 @@ def inspect(root, snapshot_id, approval_id, policy, now):
         return payload
 
     try:
-        with _locked(directory, fcntl.LOCK_SH):
+        with locked(directory, fcntl.LOCK_SH):
             state = _checkpoint(directory)
             if state is None:
                 return {**result, "status": "OfflineMiss"}
