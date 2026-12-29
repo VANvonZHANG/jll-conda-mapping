@@ -33,3 +33,13 @@ git ls-files -s campaign | awk '{print $2}' | git cat-file --batch-check='%(obje
 ```
 
 Page one adds libXext and libXfixes to the pilot and page zero. Page two adds no distinct product. This completes the priority list. The remaining 77,838 modern archives include 358 exact locks. Stop here until another scope and budget are approved.
+
+## Measure coverage offline
+
+Run `pixi run --locked coverage` for the pilot and all three priority pages. To compare the earlier result, run `pixi run --locked coverage --batch manifests --batch priority`. The report checks a fresh rebuild against an incremental update of the pilot shards. It pins the General revision, product queries, selection and resulting shards. Historical batches have a [separate replay](historical-batches.md).
+
+The four batches contain 81 modern listings and 16 unsupported archives. Of 4,947 distinct products in the frozen scan, 94 have a path or SONAME alternative. Of 1,959 JLLs, 25 have declarations for every requested product, seven have partial matches, 940 have no matches and 987 have no product queries. All 25 also have a single build that declares every product. The report counts a union across builds separately because variants can conflict.
+
+Read each UUID's `owners` by product. Alternative paths in the same archive count once. For 60 products across 19 JLLs, more than one archive declares a match. This includes alternative builds of one package. No declaration proves compatibility, resolves a link or selects a working environment.
+
+The report replays five project locks in six environments. The verified inventory still has 47 complete and 18 partial rows among 482 external JLL rows. Its 118 unchecked rows and zero confirmed approvals remain separate from the declaration counts. The priority sample targets known gaps. It cannot estimate a channel-wide hit rate.

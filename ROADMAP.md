@@ -83,4 +83,4 @@ Start with recent builds that could supply missing products. Use project evidenc
 - [H4 · #62](https://github.com/VANvonZHANG/jll-conda-mapping/issues/62) Check exact file ownership, library interfaces and dependencies for common candidates.
 - [H5 · #63](https://github.com/VANvonZHANG/jll-conda-mapping/issues/63) Compare native and candidate libraries in isolated Julia workloads.
 
-The [H1 batch](docs/priority-batches.md) is available for offline replay. H2 through H5 are planned. H2 and H3 can proceed independently. H4 uses the H3 results. H5 needs H4 evidence. Runtime trials require an explicit opt-in. A successful trial still requires a separate approval for reuse within its tested scope.
+The [campaign and coverage report](docs/campaign.md) replay the pilot and all three priority pages. H4 uses the H3 results. H5 needs H4 evidence. Runtime trials require an explicit opt-in. A successful trial still requires a separate approval for reuse within its tested scope.
