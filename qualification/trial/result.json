@@ -1,0 +1,104 @@
+{
+  "approval": "unchecked",
+  "finding": {
+    "check": "runtime",
+    "method": "isolated-julia-libzstd-round-trip",
+    "observed_at": "2026-12-29T05:19:59Z",
+    "reason": "Both arms passed",
+    "report_sha256": "2cfddd5a3f9eff395782a768a3e7984e21f5f78e6b889615e893c463b49e565a",
+    "result": "pass",
+    "runtime": {
+      "caller": "zstd_probe.jl f603373840233e47c9e05045216ac19a92218365a75129b6302f50884caf69c9",
+      "environment": "12b600bccf6d0172de77b0b1760e469fd95f751a3c7992649a56418e92e4f465",
+      "julia_build": "29f46828c4d8678b09a77eccd5f061691546964f1fc1db98af8e68d6ddb3630a",
+      "julia_distribution": "Julia 1.12.7",
+      "workload": "Zstd level 1 round trip and malformed frame rejection"
+    },
+    "scope": {
+      "jll": {
+        "artifact_tree": "46f066e0d9925de14f970beba5788ffad21e4adc",
+        "name": "Zstd_jll",
+        "platform": "x86_64-linux-gnu",
+        "source_tree": "576e03404e47aaeb64557d3054d5daef9de85dc2",
+        "uuid": "3161d3a3-bdf6-5164-811a-617609db77b4",
+        "version": "1.5.7+2"
+      },
+      "products": [
+        {
+          "build": {
+            "build": "hb78ec9c_7",
+            "channel": "conda-forge",
+            "depends": [
+              "__glibc >=2.17,<3.0.a0",
+              "libzlib >=1.3.2,<2.0a0"
+            ],
+            "name": "zstd",
+            "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60",
+            "subdir": "linux-64",
+            "url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda",
+            "version": "1.5.7"
+          },
+          "kind": "library",
+          "name": "libzstd",
+          "path": "lib/libzstd.so",
+          "provider_path": "lib/libzstd.so"
+        }
+      ]
+    },
+    "sources": [
+      "https://github.com/JuliaBinaryWrappers/Zstd_jll.jl/releases/download/Zstd-v1.5.7+2/Zstd.v1.5.7.x86_64-linux-gnu.tar.gz",
+      "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.5.7-hb78ec9c_7.conda"
+    ]
+  },
+  "report": {
+    "observed_at": "2026-12-29T05:19:59Z",
+    "plan": {
+      "binding": "7105cf93478fb6093145a38733cca98d9381a76e2b8e6acceded815a4e36b97a",
+      "environment": {
+        "caller": "f603373840233e47c9e05045216ac19a92218365a75129b6302f50884caf69c9",
+        "input": "5bcd857bd8c1c23bdaefd4ab90817bf82cccc393860786236f3cea5626daddae",
+        "julia": {
+          "executable": "582718c20c563d824b88a08e2a9d0afcf5015b3053f425697cecc79ec4e9ea36",
+          "libjulia": "59edaa8de00fcac7309a3589e387cde9d44d9a741c4cbc0a055be209883e3ded",
+          "sysimage": "03041fa63edac21123a7d4ced06364243c5b9653f4ceb6ba618f69876eefa66f"
+        },
+        "libc": [
+          "glibc",
+          "2.36"
+        ],
+        "machine": "x86_64",
+        "runner": "289f6a5f7a99c8648bef3b1b7f9b1709ae2c7f1599f5faf2c42700e7a03e1c1d",
+        "system": "Linux"
+      },
+      "files": {
+        "native": "bf316d4b6c231e4823113e66a51154f4ca9ee2fc2e44116f58f62671b43209f3",
+        "provider": "b0e2bad8c117a3ad7d344d7924272d12b8e363956efb91b5074e43d4e201a08d"
+      },
+      "provider_archive_bytes": 601301,
+      "workload": "Zstd level 1 round trip and malformed frame rejection"
+    },
+    "runs": {
+      "native": {
+        "julia_version": "1.12.7",
+        "loaded_sha256": "bf316d4b6c231e4823113e66a51154f4ca9ee2fc2e44116f58f62671b43209f3",
+        "negative_rejected": true,
+        "output_sha256": "5bcd857bd8c1c23bdaefd4ab90817bf82cccc393860786236f3cea5626daddae",
+        "status": "ok"
+      },
+      "provider": {
+        "julia_version": "1.12.7",
+        "loaded_sha256": "b0e2bad8c117a3ad7d344d7924272d12b8e363956efb91b5074e43d4e201a08d",
+        "negative_rejected": true,
+        "output_sha256": "5bcd857bd8c1c23bdaefd4ab90817bf82cccc393860786236f3cea5626daddae",
+        "status": "ok"
+      }
+    },
+    "transfer": {
+      "body_bytes": 0,
+      "reader_requests": 0,
+      "savings_bytes": null
+    }
+  },
+  "report_sha256": "2cfddd5a3f9eff395782a768a3e7984e21f5f78e6b889615e893c463b49e565a",
+  "status": "Verified"
+}
