@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from mapping import exact, trial
 from mapping.evidence import digest
+from mapping.refresh import read_json
 from mapping.review_cache import sync
 from test_review_cache import APPROVAL, NOW, POLICY, REVOKE, TARGET, bundle, verify
 
@@ -110,3 +111,49 @@ class Trial(unittest.TestCase):
             self.assertEqual(trial.decision(*args), "Unknown")
             sync(self.root, bundle(2, revocations=[REVOKE]), POLICY, NOW)
             self.assertEqual(trial.decision(*args), "Revoked")
+
+    def test_recorded_trial_is_offline_and_cannot_review_or_execute(self):
+        with patch("mapping.trial.environment", side_effect=AssertionError), \
+                patch("sys.argv", ["trial", "--recorded"]), redirect_stdout(io.StringIO()) as log:
+            trial.main()
+        result = json.loads(log.getvalue())
+        self.assertEqual(result["recorded_status"], "Verified")
+        self.assertEqual(result["archive_body_bytes"], {"native": 680429, "provider": 601301})
+        self.assertEqual(result["total_archive_body_bytes"], 1281730)
+        self.assertEqual(result["local_environment"], "unchecked")
+        self.assertEqual(result["approval"], "unchecked")
+        self.assertIsNone(result["savings_bytes"])
+        for options in (["--julia", "julia"], ["--execute"], ["--replay", "file"],
+                        ["--review", "cache", "policy", "snapshot", "approval"]):
+            with patch("sys.argv", ["trial", "--recorded", *options]), patch("sys.stderr", io.StringIO()), \
+                    self.assertRaises(SystemExit) as rejected:
+                trial.main()
+            self.assertEqual(rejected.exception.code, 2)
+        self.probe.assert_not_called()
+
+    def test_recorded_trial_rejects_drift_in_workload_receipt_and_observations(self):
+        saved = read_json("qualification/trial/result.json")
+        receipt = read_json("qualification/trial/receipt.json")
+        with patch("mapping.julia_probe.MESSAGE", b"new workload"), self.assertRaises(ValueError):
+            trial.recorded(self.pair, saved, receipt)
+        with patch.dict(receipt["archives"]["native"], body_bytes=680430), self.assertRaises(ValueError):
+            trial.recorded(self.pair, saved, receipt)
+        with patch.dict(self.pair["report"]["provider"], sha256="0" * 64), self.assertRaises(ValueError):
+            trial.recorded(self.pair, saved, receipt)
+        for altered in ({}, dict(saved, approval="Approved"), dict(saved, report_sha256="0" * 64)):
+            with self.assertRaises(ValueError):
+                trial.recorded(self.pair, altered, receipt)
+        report = saved["report"]
+        report["runs"]["provider"]["loaded_sha256"] = "0" * 64
+        changed = trial.summarize(self.pair, report["plan"], report["runs"], report["observed_at"])
+        with self.assertRaises(ValueError):
+            trial.recorded(self.pair, changed, receipt)
+
+    def test_replay_rejects_self_consistent_but_impossible_observations(self):
+        self.runs["provider"]["reason"] = "Malformed frame accepted"
+        with self.assertRaises(ValueError):
+            trial.replay(self.pair, self.spec, self.summarized())
+        stopped = trial.summarize(self.pair, self.spec, {}, "2026-12-29T00:00:00Z",
+                                  stopped="Outside the Linux x86-64 glibc target")
+        with self.assertRaises(ValueError):
+            trial.replay(self.pair, self.spec, stopped)
