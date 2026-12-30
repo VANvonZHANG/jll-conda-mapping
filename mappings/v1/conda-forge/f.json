@@ -1569,20 +1569,20 @@
           "name": "MLX_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "4a65ecfc81fec5015efe7dfba0470b9173d2f74e",
-          "source_url": "https://storage.julialang.net/package/f64cf55a-5a53-5b8c-8e0c-ce6c538bc415/4a65ecfc81fec5015efe7dfba0470b9173d2f74e",
+          "source_tree": "30394523a3ef421612e55290c097636377524a69",
+          "source_url": "https://storage.julialang.net/package/f64cf55a-5a53-5b8c-8e0c-ce6c538bc415/30394523a3ef421612e55290c097636377524a69",
           "unresolved": "Unselected artifact variants: cxxstring_abi",
           "uuid": "f64cf55a-5a53-5b8c-8e0c-ce6c538bc415",
-          "version": "0.32.4+0"
+          "version": "0.32.4+1"
         },
         "providers": [],
         "reason": "Unselected artifact variants: cxxstring_abi",
         "status": "Unknown"
       },
-      "source_tree": "4a65ecfc81fec5015efe7dfba0470b9173d2f74e",
+      "source_tree": "30394523a3ef421612e55290c097636377524a69",
       "state": "pending",
       "uuid": "f64cf55a-5a53-5b8c-8e0c-ce6c538bc415",
-      "version": "0.32.4+0"
+      "version": "0.32.4+1"
     },
     "f6676dc9-6ae6-5380-b4ed-33bd8634dc70": {
       "name": "TMatrix_jll",
@@ -3417,6 +3417,6 @@
     }
   },
   "format": 1,
-  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
   "generator": "0.3.0"
 }

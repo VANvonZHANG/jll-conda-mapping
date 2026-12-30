@@ -2471,7 +2471,7 @@
       "record": {
         "jll": {
           "artifact": "rsync",
-          "artifact_tree": "d286055c274b3a6f9a6d41ac79406ff78feef32a",
+          "artifact_tree": "87c33d2e7238aac02ab3bcb2196954b31e2c5b5f",
           "declaration": "wrapper",
           "name": "rsync_jll",
           "platform": "x86_64-linux-gnu",
@@ -2482,19 +2482,19 @@
               "path": "bin/rsync"
             }
           ],
-          "source_tree": "192ea1416adf01a2279e0d3dfa55d83ecee55f83",
-          "source_url": "https://storage.julialang.net/package/191d6b87-264a-55f5-a0e2-c8fbce9a1ce0/192ea1416adf01a2279e0d3dfa55d83ecee55f83",
+          "source_tree": "06fafe1ada3bcb870918bd0d4b0739728bc074e8",
+          "source_url": "https://storage.julialang.net/package/191d6b87-264a-55f5-a0e2-c8fbce9a1ce0/06fafe1ada3bcb870918bd0d4b0739728bc074e8",
           "uuid": "191d6b87-264a-55f5-a0e2-c8fbce9a1ce0",
-          "version": "3.5.2+0"
+          "version": "3.5.3+0"
         },
         "providers": [],
         "reason": "No matching product in the sampled builds",
         "status": "Unknown"
       },
-      "source_tree": "192ea1416adf01a2279e0d3dfa55d83ecee55f83",
+      "source_tree": "06fafe1ada3bcb870918bd0d4b0739728bc074e8",
       "state": "applicable",
       "uuid": "191d6b87-264a-55f5-a0e2-c8fbce9a1ce0",
-      "version": "3.5.2+0"
+      "version": "3.5.3+0"
     },
     "19a9678b-966c-568e-9f2e-41ceac70c829": {
       "name": "GAP_pkg_io_jll",
@@ -3583,6 +3583,6 @@
     }
   },
   "format": 1,
-  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
   "generator": "0.3.0"
 }

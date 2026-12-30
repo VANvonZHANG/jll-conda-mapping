@@ -1,17 +1,17 @@
 {
-  "applicable": 972,
+  "applicable": 973,
   "candidate": 18,
   "complete": 13,
   "conda_builds": 51,
   "format": 1,
-  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
   "generator": "0.3.0",
   "historical_records": 4,
   "inapplicable": 30,
-  "no_match": 954,
+  "no_match": 955,
   "partial_only": 5,
   "pending": 958,
   "platform": "x86_64-linux-gnu",
-  "registered": 1960,
+  "registered": 1961,
   "unscanned": 0
 }

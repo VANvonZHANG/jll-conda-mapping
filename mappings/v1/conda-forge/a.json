@@ -1565,20 +1565,20 @@
           "name": "Libxc_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "94f7feffa99688628909494a890581fe3b6148dd",
-          "source_url": "https://storage.julialang.net/package/a56a6d9d-ad03-58af-ab61-878bf78270d6/94f7feffa99688628909494a890581fe3b6148dd",
+          "source_tree": "b19f3bbcd6a90070564de8b4f075f34a97765889",
+          "source_url": "https://storage.julialang.net/package/a56a6d9d-ad03-58af-ab61-878bf78270d6/b19f3bbcd6a90070564de8b4f075f34a97765889",
           "unresolved": "Unselected artifact variants: libgfortran_version",
           "uuid": "a56a6d9d-ad03-58af-ab61-878bf78270d6",
-          "version": "7.0.0+2"
+          "version": "7.2.2+0"
         },
         "providers": [],
         "reason": "Unselected artifact variants: libgfortran_version",
         "status": "Unknown"
       },
-      "source_tree": "94f7feffa99688628909494a890581fe3b6148dd",
+      "source_tree": "b19f3bbcd6a90070564de8b4f075f34a97765889",
       "state": "pending",
       "uuid": "a56a6d9d-ad03-58af-ab61-878bf78270d6",
-      "version": "7.0.0+2"
+      "version": "7.2.2+0"
     },
     "a57801af-bae8-5e4f-8e8f-29311cdfcb20": {
       "name": "cimCTE_jll",
@@ -3005,6 +3005,37 @@
       "state": "inapplicable",
       "uuid": "a83860b7-747b-57cf-bf1f-3e79990d037f",
       "version": "0.0.7+0"
+    },
+    "a853f4cb-50be-5248-99f8-a296c69dda2c": {
+      "name": "liboqs_shim_jll",
+      "record": {
+        "jll": {
+          "artifact": "liboqs_shim",
+          "artifact_tree": "212adad39888c8b0457d5c0ab837aeba300a5db2",
+          "declaration": "wrapper",
+          "name": "liboqs_shim_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "liboqsjulia",
+              "path": "lib/liboqsjulia.so",
+              "soname": "liboqsjulia.so"
+            }
+          ],
+          "source_tree": "38a301fd1b0f6d67e13ec3bd853798d63a88b5ab",
+          "source_url": "https://storage.julialang.net/package/a853f4cb-50be-5248-99f8-a296c69dda2c/38a301fd1b0f6d67e13ec3bd853798d63a88b5ab",
+          "uuid": "a853f4cb-50be-5248-99f8-a296c69dda2c",
+          "version": "0.1.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "38a301fd1b0f6d67e13ec3bd853798d63a88b5ab",
+      "state": "applicable",
+      "uuid": "a853f4cb-50be-5248-99f8-a296c69dda2c",
+      "version": "0.1.0+0"
     },
     "a867eb61-6e20-512e-ac9f-cfafa65876cc": {
       "name": "SFML_jll",
@@ -14379,6 +14410,6 @@
     }
   },
   "format": 1,
-  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
   "generator": "0.3.0"
 }

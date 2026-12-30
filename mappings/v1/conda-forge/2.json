@@ -865,20 +865,20 @@
           "name": "Libxc_GPU_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "a9cd46b984fc8a6ae768243daca78dca3d7aaa74",
-          "source_url": "https://storage.julialang.net/package/25af9330-9b41-55d4-a324-1a83c0a0a1ac/a9cd46b984fc8a6ae768243daca78dca3d7aaa74",
+          "source_tree": "9b367ff40dfb640186f0d01b4ae0b7b6931a6305",
+          "source_url": "https://storage.julialang.net/package/25af9330-9b41-55d4-a324-1a83c0a0a1ac/9b367ff40dfb640186f0d01b4ae0b7b6931a6305",
           "unresolved": "Unselected artifact variants: cuda, libgfortran_version",
           "uuid": "25af9330-9b41-55d4-a324-1a83c0a0a1ac",
-          "version": "7.0.0+4"
+          "version": "7.2.2+0"
         },
         "providers": [],
         "reason": "Unselected artifact variants: cuda, libgfortran_version",
         "status": "Unknown"
       },
-      "source_tree": "a9cd46b984fc8a6ae768243daca78dca3d7aaa74",
+      "source_tree": "9b367ff40dfb640186f0d01b4ae0b7b6931a6305",
       "state": "pending",
       "uuid": "25af9330-9b41-55d4-a324-1a83c0a0a1ac",
-      "version": "7.0.0+4"
+      "version": "7.2.2+0"
     },
     "25c75577-2a26-528c-a488-ab5b6e0c7170": {
       "name": "charon_jll",
@@ -2149,20 +2149,20 @@
           "name": "Mingw_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "08062983632d1ca28a7d2443f0bec8a8c7b6ad4a",
-          "source_url": "https://storage.julialang.net/package/2d94bacf-4d71-535d-a47c-45e808015115/08062983632d1ca28a7d2443f0bec8a8c7b6ad4a",
+          "source_tree": "c9a4fc6d9a9dbfa3c1087b87064fa1a1edfcebb1",
+          "source_url": "https://storage.julialang.net/package/2d94bacf-4d71-535d-a47c-45e808015115/c9a4fc6d9a9dbfa3c1087b87064fa1a1edfcebb1",
           "unresolved": "No artifact for the target platform",
           "uuid": "2d94bacf-4d71-535d-a47c-45e808015115",
-          "version": "11.0.1"
+          "version": "11.0.2"
         },
         "providers": [],
         "reason": "No artifact for the target platform",
         "status": "Unknown"
       },
-      "source_tree": "08062983632d1ca28a7d2443f0bec8a8c7b6ad4a",
+      "source_tree": "c9a4fc6d9a9dbfa3c1087b87064fa1a1edfcebb1",
       "state": "inapplicable",
       "uuid": "2d94bacf-4d71-535d-a47c-45e808015115",
-      "version": "11.0.1"
+      "version": "11.0.2"
     },
     "2db12af9-d9f4-5b21-b666-63f8a71d6323": {
       "name": "mlir_aie_jll",
@@ -2172,20 +2172,20 @@
           "name": "mlir_aie_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "1f10411fbe542b7f50beba4978fa35c7894c939f",
-          "source_url": "https://storage.julialang.net/package/2db12af9-d9f4-5b21-b666-63f8a71d6323/1f10411fbe542b7f50beba4978fa35c7894c939f",
+          "source_tree": "bc82bf06220b04bc9c0acfb1c992e4e4cf938979",
+          "source_url": "https://storage.julialang.net/package/2db12af9-d9f4-5b21-b666-63f8a71d6323/bc82bf06220b04bc9c0acfb1c992e4e4cf938979",
           "unresolved": "Unselected artifact variants: cxxstring_abi",
           "uuid": "2db12af9-d9f4-5b21-b666-63f8a71d6323",
-          "version": "1.5.0+2"
+          "version": "1.5.0+4"
         },
         "providers": [],
         "reason": "Unselected artifact variants: cxxstring_abi",
         "status": "Unknown"
       },
-      "source_tree": "1f10411fbe542b7f50beba4978fa35c7894c939f",
+      "source_tree": "bc82bf06220b04bc9c0acfb1c992e4e4cf938979",
       "state": "pending",
       "uuid": "2db12af9-d9f4-5b21-b666-63f8a71d6323",
-      "version": "1.5.0+2"
+      "version": "1.5.0+4"
     },
     "2db6ffa8-e38f-5e21-84af-90c45d0032cc": {
       "name": "libevdev_jll",
@@ -2930,6 +2930,6 @@
     }
   },
   "format": 1,
-  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
   "generator": "0.3.0"
 }

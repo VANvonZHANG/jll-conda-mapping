@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
   "generator": "0.3.0",
   "lookup": {
     "build": {
@@ -4868,6 +4868,9 @@
       ],
       "liboqs_jll": [
         "f73f08d5-36d9-596d-acf6-d5a4dbccad08"
+      ],
+      "liboqs_shim_jll": [
+        "a853f4cb-50be-5248-99f8-a296c69dda2c"
       ],
       "libosmium_jll": [
         "7f0a2ee1-9b43-5740-ae82-b54233cf7071"
@@ -20477,6 +20480,9 @@
       "lib/liboqs.so.10": [
         "f73f08d5-36d9-596d-acf6-d5a4dbccad08"
       ],
+      "lib/liboqsjulia.so": [
+        "a853f4cb-50be-5248-99f8-a296c69dda2c"
+      ],
       "lib/liborc-0.4.so": [
         "fb41591b-4dee-5dae-bf56-d83afd04fbc0"
       ],
@@ -22913,22 +22919,22 @@
   },
   "sha256": {
     "conda-forge.json": "2effa0877aa624362df663bf7c32cd57c8d540f1bfda8a2f148b886d686d218e",
-    "conda-forge/0.json": "633f260c7521b1787b0963a84d6fa2193cb94c5e514ad0aa74bae300392dab51",
-    "conda-forge/1.json": "3e8ba3fb7791bd5841d127105be1028ca62c3425286614f4b9d2eec6f473c8ce",
-    "conda-forge/2.json": "3f0b27d9bb3fa014f2305bdd0b0242ccc2c980f7a62572f5ed0149dd8e79d9c8",
-    "conda-forge/3.json": "0514d9ac28ee57479191d048ba3c5799f4aef36831de2c6b61f4700b8c53f3a8",
-    "conda-forge/4.json": "763b1288f5b52c83122a5779e0ba2e875eed180cee9dd5dd84ffb43c2a05d6fd",
-    "conda-forge/5.json": "9f79b4dc7b194e882076a55792ec4a3185c3d4c677e66e7c7277a2a2d4c4c1b4",
-    "conda-forge/6.json": "658cb153eb06a2e32b230aea65d0c386de34496da73fca7616211b0beb2f010a",
-    "conda-forge/7.json": "22b680341147ceccc9122f422fb09edccf58fad53abee3ee703f6b64a586516a",
-    "conda-forge/8.json": "71fb1cfaa8fd23dd7b312bd0af00348d2b6c2a928b809d2374bc6984e3a040c4",
-    "conda-forge/9.json": "2e1aff91b8d98339d2da358d6d6128e4049b590fb1004e0309950627064c280f",
-    "conda-forge/a.json": "7df9d2837cb53fa344f7149badf610e9da663b6c7f14998164a8073444126cb1",
-    "conda-forge/b.json": "83edc4eceb569d4e0b866139c2357a129a220db5eff3868313480031e4027053",
-    "conda-forge/c.json": "ad6875349f00ef64b48a22354fcc7ca5dec673f6310e9179589d3891489b9304",
-    "conda-forge/d.json": "4bcf1db87d64632a1fd86bd14cde3b349bce07e46bcfdc9e0009c381b3793b69",
-    "conda-forge/e.json": "0c9feb651f04356e54d93b50749da3810bb41f1b7e3e39b1777a6c8483f70180",
-    "conda-forge/f.json": "89d9549ac92e1b30cdb1d75af0d3dffaee84bc142d582aaa2d757b8333364840",
-    "coverage.json": "0d1b173d9d37666deecb414a72d11b42ecc51383a4befb09f9179c0cde7d1ef4"
+    "conda-forge/0.json": "55a0b5df1454998ea3f0bc21a5bfa65ec30b3fdb6f49fd22e325aabb11261da8",
+    "conda-forge/1.json": "df08504ef42baba7dd903135d6db671b440003dda5c8287efbb05261d90f9be1",
+    "conda-forge/2.json": "33177f8c900618c9d511d40196cce44bbb76e5ac42641b4ea815f0708a6468d8",
+    "conda-forge/3.json": "a0c96cd901f51878d3d13bb992e44aca5144f2916e69f810bf206e810d4d40ee",
+    "conda-forge/4.json": "5fa126f8067e020f897b5fdeb3107e0971b625eeb86c6ad1f8375f19bd1f3d6c",
+    "conda-forge/5.json": "6348a17fba277b3d437f6b2705670a6140317f39e76b9176e3ef1963e21b8a2c",
+    "conda-forge/6.json": "6a4f8f5b0c5ae1ef6ab9fc1546e736d8a1e8b50385e0acdcc53e076b3e839464",
+    "conda-forge/7.json": "1a198d39840336c22be76ccef6e0e4cd83000e01a5fa986bd65e7cefabddf742",
+    "conda-forge/8.json": "ec3b15e5e7f06bd96e3f22afa41da136e221c5e52d6a2818a1d8a0c5ece68976",
+    "conda-forge/9.json": "0cdebf3b0f205d0ada9c96e1c2f82c2c5880982d10ecdb336c15a10bc0b04557",
+    "conda-forge/a.json": "4cfe38da18e7eee0fe9a04c460b7c006714e2539e51fc9d47ac64ec6102bbd65",
+    "conda-forge/b.json": "3cca5a236156ab840d0b055f77f794fe550456981808d2db81776aba40a364cf",
+    "conda-forge/c.json": "a84e839e869fe36df1fe7fdd9f2f94f106a59c2f13103bff3e17bdc06e023f6b",
+    "conda-forge/d.json": "9e8e551fcb251440bc3078f6b68f262121a3c0b060d66269b9ca7f4634f0f62f",
+    "conda-forge/e.json": "65b1c8df703b1d8d3827d9c0a080d478b13cd16056379e21dd72acb3b5019a23",
+    "conda-forge/f.json": "a9d82d042870abdfedb6e4f61221e860da91b13ef0c6f98f3b8efeeb3e5445d9",
+    "coverage.json": "94e590c5bec0ea4e094b90f8c940ca7433cb06671feb4db9174d80d72561e5ad"
   }
 }

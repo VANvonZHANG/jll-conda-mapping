@@ -1714,17 +1714,11 @@
       "record": {
         "jll": {
           "artifact": "Netpbm",
-          "artifact_tree": "7d2afcfa3675d9e4ff84d983f4f53ab054cdb0a7",
+          "artifact_tree": "220c1ebf42818ed3e2c4c0c8100dc7af49a6109e",
           "declaration": "wrapper",
           "name": "Netpbm_jll",
           "platform": "x86_64-linux-gnu",
           "products": [
-            {
-              "kind": "library",
-              "name": "libnetpbm",
-              "path": "lib/libnetpbm.so",
-              "soname": "libnetpbm.so.11"
-            },
             {
               "kind": "executable",
               "name": "a411toppm",
@@ -3564,21 +3558,27 @@
               "kind": "executable",
               "name": "zeisstopnm",
               "path": "bin/zeisstopnm"
+            },
+            {
+              "kind": "library",
+              "name": "libnetpbm",
+              "path": "lib/libnetpbm.so",
+              "soname": "libnetpbm.so.11"
             }
           ],
-          "source_tree": "667aa9e40f16e4b4d3119afc1e92dc3ec754ba14",
-          "source_url": "https://storage.julialang.net/package/98999733-62a0-5dba-8ad6-4caa993b519a/667aa9e40f16e4b4d3119afc1e92dc3ec754ba14",
+          "source_tree": "5824c21482ed7c540b25116705f8bb0cdf2bd014",
+          "source_url": "https://storage.julialang.net/package/98999733-62a0-5dba-8ad6-4caa993b519a/5824c21482ed7c540b25116705f8bb0cdf2bd014",
           "uuid": "98999733-62a0-5dba-8ad6-4caa993b519a",
-          "version": "10.86.51+0"
+          "version": "10.86.52+0"
         },
         "providers": [],
         "reason": "No matching product in the sampled builds",
         "status": "Unknown"
       },
-      "source_tree": "667aa9e40f16e4b4d3119afc1e92dc3ec754ba14",
+      "source_tree": "5824c21482ed7c540b25116705f8bb0cdf2bd014",
       "state": "applicable",
       "uuid": "98999733-62a0-5dba-8ad6-4caa993b519a",
-      "version": "10.86.51+0"
+      "version": "10.86.52+0"
     },
     "98bd2d0b-bc7c-583a-ba54-7299b0ad0e7f": {
       "name": "llama_cpp_jll",
@@ -4549,7 +4549,7 @@
       "record": {
         "jll": {
           "artifact": "OpenSSH",
-          "artifact_tree": "185381e722f90806807a79c1cc91e66dc14aa802",
+          "artifact_tree": "81db8514b4ef90e01000b92693772fd3b8548071",
           "declaration": "wrapper",
           "name": "OpenSSH_jll",
           "platform": "x86_64-linux-gnu",
@@ -4590,19 +4590,19 @@
               "path": "bin/ssh-keyscan"
             }
           ],
-          "source_tree": "ee1c520aabde487eb82ae11815718dadb3214402",
-          "source_url": "https://storage.julialang.net/package/9bd350c2-7e96-507f-8002-3f2e150b4e1b/ee1c520aabde487eb82ae11815718dadb3214402",
+          "source_tree": "953ed54714b04a7aed2c6d409043e21bf2428d5a",
+          "source_url": "https://storage.julialang.net/package/9bd350c2-7e96-507f-8002-3f2e150b4e1b/953ed54714b04a7aed2c6d409043e21bf2428d5a",
           "uuid": "9bd350c2-7e96-507f-8002-3f2e150b4e1b",
-          "version": "10.6.2+0"
+          "version": "10.7.1+0"
         },
         "providers": [],
         "reason": "No matching product in the sampled builds",
         "status": "Unknown"
       },
-      "source_tree": "ee1c520aabde487eb82ae11815718dadb3214402",
+      "source_tree": "953ed54714b04a7aed2c6d409043e21bf2428d5a",
       "state": "applicable",
       "uuid": "9bd350c2-7e96-507f-8002-3f2e150b4e1b",
-      "version": "10.6.2+0"
+      "version": "10.7.1+0"
     },
     "9bdc8d4c-a601-5095-9993-2c2aa82463f6": {
       "name": "zbc2014_jll",
@@ -5536,6 +5536,6 @@
     }
   },
   "format": 1,
-  "general_commit": "f0cbb01670d5916391ae57c7fa19b4bd2710b48d",
+  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
   "generator": "0.3.0"
 }
