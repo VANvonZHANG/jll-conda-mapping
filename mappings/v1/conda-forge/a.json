@@ -1634,20 +1634,20 @@
           "name": "LLVMGPU_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "e4c6ed18b697dee2535ff4c24c0bcf55fa746ee9",
-          "source_url": "https://storage.julialang.net/package/a5c41ef1-0fc2-5e62-838b-0d6f5f7d5115/e4c6ed18b697dee2535ff4c24c0bcf55fa746ee9",
+          "source_tree": "98f2f93a7f0e1fb87d9aafd93f499a2eb3587922",
+          "source_url": "https://storage.julialang.net/package/a5c41ef1-0fc2-5e62-838b-0d6f5f7d5115/98f2f93a7f0e1fb87d9aafd93f499a2eb3587922",
           "unresolved": "Unselected artifact variants: cxxstring_abi",
           "uuid": "a5c41ef1-0fc2-5e62-838b-0d6f5f7d5115",
-          "version": "1.6.1+0"
+          "version": "1.6.3+0"
         },
         "providers": [],
         "reason": "Unselected artifact variants: cxxstring_abi",
         "status": "Unknown"
       },
-      "source_tree": "e4c6ed18b697dee2535ff4c24c0bcf55fa746ee9",
+      "source_tree": "98f2f93a7f0e1fb87d9aafd93f499a2eb3587922",
       "state": "pending",
       "uuid": "a5c41ef1-0fc2-5e62-838b-0d6f5f7d5115",
-      "version": "1.6.1+0"
+      "version": "1.6.3+0"
     },
     "a5c6f535-4255-5ca2-a466-0e519f119c46": {
       "name": "XGBoost_jll",
@@ -14410,6 +14410,6 @@
     }
   },
   "format": 1,
-  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
+  "general_commit": "5b94586deecc37dd2b312165bf11f048d84daa12",
   "generator": "0.3.0"
 }

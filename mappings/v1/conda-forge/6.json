@@ -4062,7 +4062,7 @@
       "record": {
         "jll": {
           "artifact": "plotato_ffi",
-          "artifact_tree": "0fde79ff2fd770b1d33a3220f1949ce227902029",
+          "artifact_tree": "6a4c98245fcb21534e929810f5cb89e426e89e51",
           "declaration": "wrapper",
           "name": "plotato_ffi_jll",
           "platform": "x86_64-linux-gnu",
@@ -4074,19 +4074,19 @@
               "soname": "libplotato_ffi.so"
             }
           ],
-          "source_tree": "97b136b99753028f4e618dfd6165685f5b77d8b3",
-          "source_url": "https://storage.julialang.net/package/6eab8174-1bfa-5242-8c86-19f223f192bc/97b136b99753028f4e618dfd6165685f5b77d8b3",
+          "source_tree": "87a54294871d3357b7726a09c274bef4e3216f57",
+          "source_url": "https://storage.julialang.net/package/6eab8174-1bfa-5242-8c86-19f223f192bc/87a54294871d3357b7726a09c274bef4e3216f57",
           "uuid": "6eab8174-1bfa-5242-8c86-19f223f192bc",
-          "version": "0.5.0+0"
+          "version": "0.9.0+0"
         },
         "providers": [],
         "reason": "No matching product in the sampled builds",
         "status": "Unknown"
       },
-      "source_tree": "97b136b99753028f4e618dfd6165685f5b77d8b3",
+      "source_tree": "87a54294871d3357b7726a09c274bef4e3216f57",
       "state": "applicable",
       "uuid": "6eab8174-1bfa-5242-8c86-19f223f192bc",
-      "version": "0.5.0+0"
+      "version": "0.9.0+0"
     },
     "6ebb71f1-8434-552f-b6b1-dc18babcca63": {
       "name": "GTK4_jll",
@@ -4305,6 +4305,6 @@
     }
   },
   "format": 1,
-  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
+  "general_commit": "5b94586deecc37dd2b312165bf11f048d84daa12",
   "generator": "0.3.0"
 }

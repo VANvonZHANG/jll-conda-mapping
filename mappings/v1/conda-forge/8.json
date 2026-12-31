@@ -3414,6 +3414,37 @@
       "uuid": "8ecac4f1-ae1f-5ff6-b30b-37d818d8e8b3",
       "version": "2.0.3+0"
     },
+    "8eff2080-dfa5-55ce-9f09-9d8d12b2a0cb": {
+      "name": "Ciro_jll",
+      "record": {
+        "jll": {
+          "artifact": "Ciro",
+          "artifact_tree": "27b98537e5820f5c9f01594c44d30548827f56fe",
+          "declaration": "wrapper",
+          "name": "Ciro_jll",
+          "platform": "x86_64-linux-gnu",
+          "products": [
+            {
+              "kind": "library",
+              "name": "libciro",
+              "path": "lib/libciro.so",
+              "soname": "libciro.so"
+            }
+          ],
+          "source_tree": "1a18c8e603cbe6ce3307cf3f3f8246675cf95291",
+          "source_url": "https://storage.julialang.net/package/8eff2080-dfa5-55ce-9f09-9d8d12b2a0cb/1a18c8e603cbe6ce3307cf3f3f8246675cf95291",
+          "uuid": "8eff2080-dfa5-55ce-9f09-9d8d12b2a0cb",
+          "version": "1.0.0+0"
+        },
+        "providers": [],
+        "reason": "No matching product in the sampled builds",
+        "status": "Unknown"
+      },
+      "source_tree": "1a18c8e603cbe6ce3307cf3f3f8246675cf95291",
+      "state": "applicable",
+      "uuid": "8eff2080-dfa5-55ce-9f09-9d8d12b2a0cb",
+      "version": "1.0.0+0"
+    },
     "8f1865be-045e-5c20-9c9f-bfbfb0764568": {
       "name": "ZeroMQ_jll",
       "record": {
@@ -3655,6 +3686,6 @@
     }
   },
   "format": 1,
-  "general_commit": "923b49019bf74caba1052b55aa353633c3648d88",
+  "general_commit": "5b94586deecc37dd2b312165bf11f048d84daa12",
   "generator": "0.3.0"
 }
