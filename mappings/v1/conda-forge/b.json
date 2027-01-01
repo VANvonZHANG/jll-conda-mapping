@@ -620,20 +620,20 @@
           "name": "GFortran_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "eb5e2a5e6038f8291b863fa361df4969162e162c",
-          "source_url": "https://storage.julialang.net/package/b3194422-466b-5d24-9364-7e770adc8712/eb5e2a5e6038f8291b863fa361df4969162e162c",
+          "source_tree": "d180e7abe8bcf1d61fa4e1d08801e98a103df866",
+          "source_url": "https://storage.julialang.net/package/b3194422-466b-5d24-9364-7e770adc8712/d180e7abe8bcf1d61fa4e1d08801e98a103df866",
           "unresolved": "Unselected artifact variants: target_arch, target_call_abi, target_libc, target_os, target_os_version",
           "uuid": "b3194422-466b-5d24-9364-7e770adc8712",
-          "version": "15.3.1"
+          "version": "15.3.2"
         },
         "providers": [],
         "reason": "Unselected artifact variants: target_arch, target_call_abi, target_libc, target_os, target_os_version",
         "status": "Unknown"
       },
-      "source_tree": "eb5e2a5e6038f8291b863fa361df4969162e162c",
+      "source_tree": "d180e7abe8bcf1d61fa4e1d08801e98a103df866",
       "state": "pending",
       "uuid": "b3194422-466b-5d24-9364-7e770adc8712",
-      "version": "15.3.1"
+      "version": "15.3.2"
     },
     "b348cf08-4407-5d37-b307-1564396f8b07": {
       "name": "GAP_pkg_json_jll",
@@ -4015,6 +4015,6 @@
     }
   },
   "format": 1,
-  "general_commit": "5b94586deecc37dd2b312165bf11f048d84daa12",
+  "general_commit": "11610b2eccfd302ff63cea61a8a4fb25215b3816",
   "generator": "0.3.0"
 }

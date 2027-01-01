@@ -1226,7 +1226,7 @@
       "record": {
         "jll": {
           "artifact": "GCC_support_libraries",
-          "artifact_tree": "926ac25f7c7bef790745a37ddec80c3f13ec65bb",
+          "artifact_tree": "45ead6e7aaf27acc58b31b27837b684c7e89bf0b",
           "declaration": "JLL.toml",
           "name": "GCC_support_libraries_jll",
           "platform": "x86_64-linux-gnu",
@@ -1238,20 +1238,20 @@
               "soname": "libgcc_s.so.1"
             }
           ],
-          "source_tree": "733086983c3afc6c48334bae1628d90d501ace83",
-          "source_url": "https://storage.julialang.net/package/465c4c53-7f13-5720-b733-07d6cbd50c3b/733086983c3afc6c48334bae1628d90d501ace83",
+          "source_tree": "6b0892955860c910cac709dd42ffc50740459bf8",
+          "source_url": "https://storage.julialang.net/package/465c4c53-7f13-5720-b733-07d6cbd50c3b/6b0892955860c910cac709dd42ffc50740459bf8",
           "upstream_version": "15.3.0",
           "uuid": "465c4c53-7f13-5720-b733-07d6cbd50c3b",
-          "version": "15.3.1"
+          "version": "15.3.2"
         },
         "providers": [],
         "reason": "No matching product in the sampled builds",
         "status": "Unknown"
       },
-      "source_tree": "733086983c3afc6c48334bae1628d90d501ace83",
+      "source_tree": "6b0892955860c910cac709dd42ffc50740459bf8",
       "state": "applicable",
       "uuid": "465c4c53-7f13-5720-b733-07d6cbd50c3b",
-      "version": "15.3.1"
+      "version": "15.3.2"
     },
     "466ed8ff-2df3-54fa-a5b0-f65ecab082ee": {
       "name": "manifold_jll",
@@ -1657,20 +1657,20 @@
           "name": "LibStdCxx_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "907f6c7b6461d824d1bf6743848969028112db28",
-          "source_url": "https://storage.julialang.net/package/476790bb-718c-51bf-8f54-ac0345b4adaf/907f6c7b6461d824d1bf6743848969028112db28",
+          "source_tree": "2c6b5089e9ae0a93dadb9d696e4378bad1d96e17",
+          "source_url": "https://storage.julialang.net/package/476790bb-718c-51bf-8f54-ac0345b4adaf/2c6b5089e9ae0a93dadb9d696e4378bad1d96e17",
           "unresolved": "Unselected artifact variants: sanitize",
           "uuid": "476790bb-718c-51bf-8f54-ac0345b4adaf",
-          "version": "15.3.1"
+          "version": "15.3.2"
         },
         "providers": [],
         "reason": "Unselected artifact variants: sanitize",
         "status": "Unknown"
       },
-      "source_tree": "907f6c7b6461d824d1bf6743848969028112db28",
+      "source_tree": "2c6b5089e9ae0a93dadb9d696e4378bad1d96e17",
       "state": "pending",
       "uuid": "476790bb-718c-51bf-8f54-ac0345b4adaf",
-      "version": "15.3.1"
+      "version": "15.3.2"
     },
     "477f73a3-ac25-53e9-8cc3-50b2fa2566f0": {
       "name": "libaec_jll",
@@ -3698,6 +3698,6 @@
     }
   },
   "format": 1,
-  "general_commit": "5b94586deecc37dd2b312165bf11f048d84daa12",
+  "general_commit": "11610b2eccfd302ff63cea61a8a4fb25215b3816",
   "generator": "0.3.0"
 }

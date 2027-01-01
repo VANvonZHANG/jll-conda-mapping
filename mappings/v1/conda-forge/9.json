@@ -1043,20 +1043,20 @@
           "name": "GCC_link_tools_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "b68aaf585b220d41b823e6ae671efd0ef953fb03",
-          "source_url": "https://storage.julialang.net/package/945d6cbe-18fe-53fc-b812-7fca3079953b/b68aaf585b220d41b823e6ae671efd0ef953fb03",
+          "source_tree": "a0364e7532e899820f7464eec6290ddb8a0b6b28",
+          "source_url": "https://storage.julialang.net/package/945d6cbe-18fe-53fc-b812-7fca3079953b/a0364e7532e899820f7464eec6290ddb8a0b6b28",
           "unresolved": "Unselected artifact variants: target_arch, target_call_abi, target_libc, target_os, target_os_version",
           "uuid": "945d6cbe-18fe-53fc-b812-7fca3079953b",
-          "version": "15.3.1"
+          "version": "15.3.2"
         },
         "providers": [],
         "reason": "Unselected artifact variants: target_arch, target_call_abi, target_libc, target_os, target_os_version",
         "status": "Unknown"
       },
-      "source_tree": "b68aaf585b220d41b823e6ae671efd0ef953fb03",
+      "source_tree": "a0364e7532e899820f7464eec6290ddb8a0b6b28",
       "state": "pending",
       "uuid": "945d6cbe-18fe-53fc-b812-7fca3079953b",
-      "version": "15.3.1"
+      "version": "15.3.2"
     },
     "946c7259-7191-581b-9320-f4a77977c88e": {
       "name": "JlrsLedger_jll",
@@ -3766,20 +3766,20 @@
           "name": "libsemigroups_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "51b9be30b5a054d923a23101b837057a38c4572b",
-          "source_url": "https://storage.julialang.net/package/99c76e05-e2a6-5e47-b69a-d74ec2f0d12c/51b9be30b5a054d923a23101b837057a38c4572b",
+          "source_tree": "3f882d7c7f93c452cf857beaff40f655ace47923",
+          "source_url": "https://storage.julialang.net/package/99c76e05-e2a6-5e47-b69a-d74ec2f0d12c/3f882d7c7f93c452cf857beaff40f655ace47923",
           "unresolved": "Unselected artifact variants: cxxstring_abi",
           "uuid": "99c76e05-e2a6-5e47-b69a-d74ec2f0d12c",
-          "version": "3.6.4+0"
+          "version": "3.7.0+0"
         },
         "providers": [],
         "reason": "Unselected artifact variants: cxxstring_abi",
         "status": "Unknown"
       },
-      "source_tree": "51b9be30b5a054d923a23101b837057a38c4572b",
+      "source_tree": "3f882d7c7f93c452cf857beaff40f655ace47923",
       "state": "pending",
       "uuid": "99c76e05-e2a6-5e47-b69a-d74ec2f0d12c",
-      "version": "3.6.4+0"
+      "version": "3.7.0+0"
     },
     "99cd48a0-e5ef-5127-87b5-832340e95dc5": {
       "name": "OSQP_MKL_jll",
@@ -4838,20 +4838,20 @@
           "name": "LibGFortran_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "0c8f660002f36cc68d9a7c44a4ecbd3509504042",
-          "source_url": "https://storage.julialang.net/package/9c9ced82-e2a6-5832-9acc-0c6924626766/0c8f660002f36cc68d9a7c44a4ecbd3509504042",
+          "source_tree": "5ba458f156f3ca4fdaf8b619c21fe39c3efc1dfd",
+          "source_url": "https://storage.julialang.net/package/9c9ced82-e2a6-5832-9acc-0c6924626766/5ba458f156f3ca4fdaf8b619c21fe39c3efc1dfd",
           "unresolved": "Unselected artifact variants: libgfortran_version",
           "uuid": "9c9ced82-e2a6-5832-9acc-0c6924626766",
-          "version": "15.3.1"
+          "version": "15.3.2"
         },
         "providers": [],
         "reason": "Unselected artifact variants: libgfortran_version",
         "status": "Unknown"
       },
-      "source_tree": "0c8f660002f36cc68d9a7c44a4ecbd3509504042",
+      "source_tree": "5ba458f156f3ca4fdaf8b619c21fe39c3efc1dfd",
       "state": "pending",
       "uuid": "9c9ced82-e2a6-5832-9acc-0c6924626766",
-      "version": "15.3.1"
+      "version": "15.3.2"
     },
     "9cc047cb-c261-5740-88fc-0cf96f7bdcc7": {
       "name": "Ipopt_jll",
@@ -5536,6 +5536,6 @@
     }
   },
   "format": 1,
-  "general_commit": "5b94586deecc37dd2b312165bf11f048d84daa12",
+  "general_commit": "11610b2eccfd302ff63cea61a8a4fb25215b3816",
   "generator": "0.3.0"
 }
