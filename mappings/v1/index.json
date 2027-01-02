@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "general_commit": "11610b2eccfd302ff63cea61a8a4fb25215b3816",
+  "general_commit": "a065448a28822e36129468255d12d67fee60dd12",
   "generator": "0.3.0",
   "lookup": {
     "build": {
@@ -22925,22 +22925,22 @@
   },
   "sha256": {
     "conda-forge.json": "2effa0877aa624362df663bf7c32cd57c8d540f1bfda8a2f148b886d686d218e",
-    "conda-forge/0.json": "9854784d5d3ded4f6c6a6773584e9c07382285f2210949cf9910fa126d98007c",
-    "conda-forge/1.json": "58ee22ec2aac8379c0e37d08be88f4e36f54b6140a87709533164d1d3e7f8fd0",
-    "conda-forge/2.json": "cd671465441b9f233f9f42968ccf3bec97327ad198a6cc3604970a2d93f81fd5",
-    "conda-forge/3.json": "39f63ac5e9e752d1f8bb77c64455836b9a74c9ad054d874e04b45f8b9159d1af",
-    "conda-forge/4.json": "3af7d5f1945041a10de74901635f11e03b7882f944ad84e33c82e495e3afc21e",
-    "conda-forge/5.json": "20281f44feff532e399c72f492113597541dafd0489a81bf0206227ea01c1410",
-    "conda-forge/6.json": "4a1903bfd9a18635d3ce1c7e4b0035dfb5a1708598b3c3ffe859323b74bc6de1",
-    "conda-forge/7.json": "12a7bf225fa0b83b7104e231ab6698b06d59c86ed860d8b23d66f9587a67a0ea",
-    "conda-forge/8.json": "d85ce39ff04f1af2c0b00d0927ae2f44d4cc838f69d947e92465f3ccba560e80",
-    "conda-forge/9.json": "117def14374fe5e6b56c88490f350cd3fff76b431077c6e54bf42db9ecd2b4f1",
-    "conda-forge/a.json": "2713b3249b6c2d4a687ef79824a540bf6207fd3efdeb1f03a5b25ab77313b7fc",
-    "conda-forge/b.json": "39ad495e7e154895db75961b416f020d8a0501083306e53be58e3174ed237e74",
-    "conda-forge/c.json": "0f33d679d8ba2c3db6724e6f4015d53dd93572a48310255542ea4b60b889ec7d",
-    "conda-forge/d.json": "832202897f7eb351e338ab627eb79d17a57de9c27ad0a090dbaf6e7fa28fe554",
-    "conda-forge/e.json": "79d4904f7ec545b12b2d6e079dfa02c04ca00d7cadbecff72ea1fb1f230a0a8a",
-    "conda-forge/f.json": "dfd0f4fe7d49fb934daba06227c790c49f4b33312fca52cd0f82bab72b040e94",
-    "coverage.json": "086f83a0d28fea1fc003d941e6fb06b6d5ee2896a6630894d00561c660a22474"
+    "conda-forge/0.json": "ee849cf58ecd9c4ecd30c2d156c984cc4351c09d8a500999fc8830989a514d0d",
+    "conda-forge/1.json": "c12078589715801dbd1e7479188e5e92d2751e87154dab824760c3538dc7c144",
+    "conda-forge/2.json": "49239473de2ca51875d0129c2f14525793e35976363a8ebbc475797666a0cb2b",
+    "conda-forge/3.json": "3eddfb59041d0526b8d209d99173a6c1fbe3c11b0c6c978cbceefd8428e64457",
+    "conda-forge/4.json": "7f841c86bab33313d17f71d9d1416f030b4a48f7b269cd145762643c00075ed4",
+    "conda-forge/5.json": "246990d81fe4f79d430ea1b1f0023c58d80956764bec5128b23f3657a5274b3c",
+    "conda-forge/6.json": "82eda5ff43fbbbb7d5b3d2a695d7b4a0edd78dd058256ea6887ca960d0bab8ed",
+    "conda-forge/7.json": "0e069e4b0e162e186a62863ccfc26645170d9ef2b8ad8220a3fc1da543f96c05",
+    "conda-forge/8.json": "187e089223339ff78538d60eba53c454d5883e17542a0aa973824f24903a398c",
+    "conda-forge/9.json": "d6620f197fa055dfb520f9504d6ddc0f9f44fd9aee74c841a0bc189a01e05caf",
+    "conda-forge/a.json": "2cc9cfb51ca844714124124dd245dd6a84e28ad9e12f3379f55253b550f11e57",
+    "conda-forge/b.json": "36651e0ba556bd5a493ed50c8a902d649f6b319c668c2fa13241e4fb04496ec0",
+    "conda-forge/c.json": "af6a3a63045980235cf1b47a4bb0ca344deb3f2d8625ce330d5c1d62839d98fb",
+    "conda-forge/d.json": "45c7e902b226f453e7e726d0638b119aefa8d48a0a47b9d4c45c4b1f94ea1d10",
+    "conda-forge/e.json": "83b3d9ed38b0b8904c642d8dd6f8ad5fa3a143a54d548828c3a907e0567d17ba",
+    "conda-forge/f.json": "243fe3adac2656e3008f2a36b64bd360082218445547e6b64588ac2a312cf5b5",
+    "coverage.json": "0aa20be08bad9eb8b30108eb26652c0d7db71269349ec669f95d8c2c20c832a2"
   }
 }

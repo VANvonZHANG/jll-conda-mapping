@@ -1131,25 +1131,25 @@
       "record": {
         "jll": {
           "artifact": "Xorg_xorgproto",
-          "artifact_tree": "d191f4e0d3cda05d29c7484acee79d1cdd75de3a",
+          "artifact_tree": "1b5784aa318bd6714142f0833e0baabb177cc1de",
           "declaration": "wrapper",
           "name": "Xorg_xorgproto_jll",
           "platform": "x86_64-linux-gnu",
           "products": [],
-          "source_tree": "f6c74771cd087a1f8055f9e4e877bad0615f1ff6",
-          "source_url": "https://storage.julialang.net/package/c4d99508-4286-5418-9131-c86396af500b/f6c74771cd087a1f8055f9e4e877bad0615f1ff6",
+          "source_tree": "9d83f2ebc61efcd4d165151c27b217b6871ab0b3",
+          "source_url": "https://storage.julialang.net/package/c4d99508-4286-5418-9131-c86396af500b/9d83f2ebc61efcd4d165151c27b217b6871ab0b3",
           "unresolved": "Incomplete or unsupported static declarations",
           "uuid": "c4d99508-4286-5418-9131-c86396af500b",
-          "version": "2026.1.0+0"
+          "version": "2026.2.0+0"
         },
         "providers": [],
         "reason": "Incomplete or unsupported static declarations",
         "status": "Unknown"
       },
-      "source_tree": "f6c74771cd087a1f8055f9e4e877bad0615f1ff6",
+      "source_tree": "9d83f2ebc61efcd4d165151c27b217b6871ab0b3",
       "state": "pending",
       "uuid": "c4d99508-4286-5418-9131-c86396af500b",
-      "version": "2026.1.0+0"
+      "version": "2026.2.0+0"
     },
     "c4dce911-e170-5107-8314-c7bdc6785395": {
       "name": "FFplay_jll",
@@ -3815,6 +3815,6 @@
     }
   },
   "format": 1,
-  "general_commit": "11610b2eccfd302ff63cea61a8a4fb25215b3816",
+  "general_commit": "a065448a28822e36129468255d12d67fee60dd12",
   "generator": "0.3.0"
 }
